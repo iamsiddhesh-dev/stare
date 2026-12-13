@@ -141,6 +141,9 @@ def run(args: argparse.Namespace, config: dict[str, Any], log: bool = True) -> d
         ids = json.loads((BENCH / "test_ids.json").read_text(encoding="utf-8"))["ids"]
     elif args.ids == "all":
         ids = list(range(1000))
+    elif args.ids == "rest":  # the 150 dev-sample ids outside the tune subset
+        sample = dev_ids(config)
+        ids = [i for i in sample["dev"] if i not in set(sample["tune"])]
     else:
         ids = dev_ids(config)[args.ids]
     if args.limit:
@@ -336,7 +339,7 @@ def main(argv: list[str] | None = None) -> None:
         help="kept for the interface; one call predicts both tasks, so both are always scored",
     )
     parser.add_argument("--split", choices=["dev", "test"], default="dev")
-    parser.add_argument("--ids", choices=["dev", "tune", "all"], default="dev")
+    parser.add_argument("--ids", choices=["dev", "tune", "rest", "all"], default="dev")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--tag", default="")
     parser.add_argument("--set", action="append", help="override a system parameter: key=value")
