@@ -12,6 +12,15 @@ make index        # Convention chunks (bge-small), training labels, TF-IDF index
 make eval         # replays bench/config.yaml eval_suite from bench/cache -> bench/results/dev.md
 ```
 
+The graph rows also need the graph in HydraDB (no API key: the Convention extraction replays
+from `bench/cache_build/`):
+
+```
+make up                    # HydraDB 0.5.0 in Docker
+make graph ARGS=--offline  # SelfGraph -> HydraDB, about 5 minutes, idempotent
+make tune-graph            # optional: the LLM-free graph tuning and ablation (about 9 minutes)
+```
+
 `make index-bge` (about 85 minutes on a 4-core laptop) adds the bge vectors of training
 paragraphs; only `make tune-retrieval`, the retriever comparison, needs them.
 
@@ -32,13 +41,17 @@ hashed, and looked up in `bench/cache/`. A missing entry is an error, not a sile
 | `results/runs.jsonl` | one line per real run: config, git sha, scores + CI, tokens, cost, latency. Append-only |
 | `results/retrieval_tuning.json` | LLM-free label-voting grid used to pick the RAG retriever and k |
 | `results/dev.md` | the table `make eval` regenerates |
+| `cache_build/` | the cached LLM answers of the graph build (Convention extraction, `gemini-3.1-flash-lite`) |
+| `results/graph_build.json` | graph build log: extraction calls and tokens, timings, node and edge counts |
+| `results/graph_tuning.json`, `results/graph_ablation.md` | LLM-free graph tuning grid and ablation table |
 
 ## How a run works
 
 1. Facts are cut to the same budget for every system (`facts_max_chars`, whole paragraphs
    first).
 2. The system builds its context block (none for `llm_only`; similar training cases with their
-   labels plus Convention paragraphs for `rag`).
+   labels plus Convention paragraphs for `rag`; for `graph`, candidate articles from a HydraDB
+traversal, each with its path, plus the same 5 similar cases as `rag`).
 3. One call to the pinned model (`gemini-3.5-flash-lite`, temperature 0, JSON mode) predicts
    both tasks: `alleged` (ECtHR-B) and `violated` (ECtHR-A, forced to be a subset of alleged).
 4. Scores use the LexGLUE convention: an extra "no label" column, `zero_division=0`.
