@@ -16,7 +16,6 @@ Steps (each is an upsert, so a rerun changes nothing):
 """
 
 import argparse
-import contextlib
 import json
 import re
 import time
@@ -47,17 +46,6 @@ ROOT = Path(__file__).resolve().parents[2]
 BUILD_LOG = ROOT / "bench" / "results" / "graph_build.json"
 CASE_BATCH = 500
 MIN_CONCEPT_CASES = 20  # a concept must appear in at least this many training cases to get a lift
-
-# Procedural law over time (Protocol dates verified in P0, see STATE.md).
-TIMELINE_SCHEMA = {
-    "relations": [
-        {
-            "type": "HAS_VALUE",
-            "from": {"types": ["Rule"], "max_count": 1},
-            "to": {"types": ["Value"]},
-        }
-    ]
-}
 
 
 def open_graph(llm=None, **options) -> SyncSelfGraph:
@@ -248,18 +236,14 @@ def step_rules() -> dict:
     ]
     with open_graph() as graph:
         graph.insert.facts({"relations": relations})
-    timeline = {
+    # Dated procedural rules (core/graph/timeline.py) first, then the protocols that changed them.
+    from core.graph import timeline
+
+    written = timeline.write()
+    protocols = {
         "entities": [
             {"id": "protocol:14", "type": "Protocol", "name": "Protocol No. 14"},
             {"id": "protocol:15", "type": "Protocol", "name": "Protocol No. 15"},
-            {"id": "rule:filing-limit", "type": "Rule", "name": "Time limit to apply to the Court"},
-            {"id": "value:six-months", "type": "Value", "name": "six months"},
-            {"id": "value:four-months", "type": "Value", "name": "four months"},
-            {
-                "id": "rule:significant-disadvantage",
-                "type": "Rule",
-                "name": "No significant disadvantage admissibility criterion",
-            },
         ],
         "relations": [
             {
@@ -274,25 +258,11 @@ def step_rules() -> dict:
                 "to_entity": "rule:filing-limit",
                 "event_time": "2021-08-01",
             },
-            {
-                "from_entity": "rule:filing-limit",
-                "type": "HAS_VALUE",
-                "to_entity": "value:six-months",
-                "event_time": "1953-09-03",
-            },
         ],
     }
-    with open_graph(schema=TIMELINE_SCHEMA, contradiction="supersede") as graph:
-        graph.insert.facts(timeline)
-        # Added after the six-month value, so supersede retires it from 2022-02-01 on; a rerun
-        # finds the four-month value already current and changes nothing.
-        current = graph.relations.iterate(from_entity="rule:filing-limit")
-        if "value:four-months" not in {r.to_entity for r in current}:
-            with contextlib.suppress(Exception):
-                graph.relations.create(
-                    "rule:filing-limit", "HAS_VALUE", "value:four-months", event_time="2022-02-01"
-                )
-    return {"accessory_articles": accessory, "accessory_edges": len(relations)}
+    with open_graph() as graph:
+        graph.insert.facts(protocols)
+    return {"accessory_articles": accessory, "accessory_edges": len(relations), **written}
 
 
 def counts() -> dict:
