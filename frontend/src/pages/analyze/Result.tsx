@@ -1,0 +1,233 @@
+import { useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { api } from '../../api'
+import type { AnalyzeRequest, AnalyzeResponse, Provision, VerifyDecision } from '../../api/types'
+import { Badge, Drawer } from '../../components/ui'
+import { articleName, cx, day } from '../../lib/format'
+import { prefersReducedMotion } from '../../lib/hooks'
+import { Detail, type Decision } from './Detail'
+import { Evidence } from './Evidence'
+import { FACTS_LIMIT, PACKS, headline, packName, shortTitle } from './shared'
+
+const USER = 'A. Novak'
+
+/** The answer with its citations, as plain text for a brief or an email. */
+function citedText(result: AnalyzeResponse, provisions: Provision[]): string {
+  const parts = provisions.map((p) => {
+    const state = p.status === 'likely' ? 'likely applies' : 'needs review'
+    return [`${articleName(p.id)}: ${p.title} (${state}, ${p.confidence} support)`, p.answer ?? p.graph?.path ?? ''].join('\n')
+  })
+  const sources = provisions.flatMap((p) => p.sources).map((s) => `[${s.n}] ${s.label}: ${s.text}`)
+  return [`Stare analysis of the matter, facts read on ${day(result.date)} (${packName(result.pack)})`, ...parts, 'Sources', ...sources].join('\n\n')
+}
+
+export function Result({ result, reviewFirst, onRerun, onNew }: {
+  result: AnalyzeResponse
+  reviewFirst: boolean
+  onRerun: (request: AnalyzeRequest) => void
+  onNew: () => void
+}) {
+  const { provisions, out_of_scope } = result
+  const first = (reviewFirst && provisions.find((p) => p.status === 'needs_review')) || provisions[0]
+  const [selected, setSelected] = useState(first?.id ?? out_of_scope[0]?.id)
+  const [decisions, setDecisions] = useState<Record<string, Decision>>({})
+  const [drawer, setDrawer] = useState(false)
+  const [edit, setEdit] = useState<AnalyzeRequest>({ facts: result.facts, date: result.date, pack: result.pack })
+  const [copied, setCopied] = useState<string | null>(null)
+  const [matterId, setMatterId] = useState(result.matter_id)
+  const [saving, setSaving] = useState(false)
+  const [problem, setProblem] = useState<string | null>(null)
+  const detail = useRef<HTMLElement>(null)
+
+  const provision = provisions.find((p) => p.id === selected)
+  const outside = out_of_scope.find((p) => p.id === selected)
+  const kept = provisions.filter((p) => decisions[p.id]?.decision !== 'removed')
+
+  const select = (id: string) => {
+    setSelected(id)
+    if (window.innerWidth < 1000) {
+      detail.current?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' })
+    }
+  }
+
+  const decide = async (id: string, decision: VerifyDecision, reason: string) => {
+    setProblem(null)
+    try {
+      const event = await api.verify(result.run_id, { provision_id: id, decision, reason: reason || undefined, by: USER })
+      setDecisions((d) => ({ ...d, [id]: { decision, at: event.at, by: event.by } }))
+    } catch {
+      setProblem('The decision could not be saved. Try again.')
+    }
+  }
+
+  const copy = async () => {
+    const numbers = kept.flatMap((p) => p.sources.map((s) => s.n))
+    try {
+      await navigator.clipboard.writeText(citedText(result, kept))
+      setCopied(numbers.length ? `Copied, with sources [${Math.min(...numbers)}]–[${Math.max(...numbers)}]` : 'Copied')
+    } catch {
+      setCopied('Copy was blocked by the browser')
+    }
+    setTimeout(() => setCopied(null), 2000)
+  }
+
+  const save = async () => {
+    setSaving(true)
+    setProblem(null)
+    try {
+      const words = result.facts.split(/\s+/).slice(0, 6).join(' ')
+      const matter = await api.createMatter({ title: `${words}…`, facts: result.facts, relevant_date: result.date, pack: result.pack, run_id: result.run_id })
+      setMatterId(matter.id)
+    } catch {
+      setProblem('The matter could not be saved. Try again.')
+    } finally {
+      setSaving(false)
+    }
+  }
+
+  return (
+    <section className="v" aria-label="Result">
+      <div className="mbar">
+        <div className="wrap mbar__in" style={{ maxWidth: 'none' }}>
+          <div className="mbar__facts">
+            <b>Facts</b>
+            <span>{result.facts}</span>
+          </div>
+          <div className="mbar__end">
+            <span className="chip">{day(result.date)}</span>
+            <span className="chip">{packName(result.pack)}</span>
+            <button className="btn btn--secondary btn--sm" type="button" onClick={() => setDrawer(true)}>
+              Edit facts
+            </button>
+            <button className="btn btn--ghost btn--sm" type="button" onClick={onNew}>
+              New analysis
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div className="wrap res" style={{ maxWidth: 1320 }}>
+        <aside className="res__side" aria-label="Provisions">
+          <h1>{headline(kept)}</h1>
+          <div className="plist" role="tablist" aria-label="Provisions, ranked">
+            {provisions.map((p) => (
+              <button key={p.id} type="button" className="pitem" role="tab" aria-selected={selected === p.id} onClick={() => select(p.id)}>
+                <b>{articleName(p.id)}</b>
+                {decisions[p.id]?.decision === 'removed' ? (
+                  <Badge tone="muted">Removed</Badge>
+                ) : p.status === 'likely' ? (
+                  <Badge tone="ok">Likely</Badge>
+                ) : (
+                  <Badge tone="warn">Review</Badge>
+                )}
+                <small>
+                  {shortTitle(p.title)} · {p.confidence}
+                </small>
+              </button>
+            ))}
+            {out_of_scope.map((p) => (
+              <button key={p.id} type="button" className="pitem pitem--out" role="tab" aria-selected={selected === p.id} onClick={() => select(p.id)}>
+                <b>{articleName(p.id)}</b>
+                <span className="badge badge--muted">Out of scope</span>
+                <small>Not ranked by this pack</small>
+              </button>
+            ))}
+          </div>
+          <div className="side-actions">
+            <button className="btn btn--secondary btn--sm" type="button" onClick={() => void copy()}>
+              {copied ?? 'Copy with citations'}
+            </button>
+            {matterId ? (
+              <Link className="btn btn--secondary btn--sm" to={`/app/matters/${matterId}`}>
+                Open matter
+              </Link>
+            ) : (
+              <button className="btn btn--secondary btn--sm" type="button" disabled={saving} onClick={() => void save()}>
+                {saving ? 'Saving…' : 'Save to matter'}
+              </button>
+            )}
+          </div>
+          {problem && (
+            <p className="small problem" role="alert">
+              {problem}
+            </p>
+          )}
+          <p className="small meta">
+            {result.model ?? 'Graph only, no language model'} · graph snapshot {day(result.graph_snapshot)} · {result.evidence_table[0]?.seeds ?? 50} similar cases read.
+            {matterId && (
+              <>
+                {' '}
+                <Link to={`/app/matters/${matterId}`}>Audit trail</Link>
+              </>
+            )}
+          </p>
+          {result.sample && <p className="small sample">Sample answer: this build is not connected to the engine yet, so it does not read your facts.</p>}
+        </aside>
+        <article className="detail" ref={detail} role="tabpanel">
+          {provision ? (
+            <Detail key={provision.id} provision={provision} date={result.date} decision={decisions[provision.id]} onDecide={(decision, reason) => void decide(provision.id, decision, reason)} />
+          ) : outside ? (
+            <>
+              <div className="d-head">
+                <div className="d-head__t">
+                  <h2>
+                    {articleName(outside.id)}: {outside.title}
+                  </h2>
+                  <span className="badge badge--muted">Out of scope</span>
+                </div>
+              </div>
+              <section className="d-sec">
+                <div className="out">{outside.note}</div>
+              </section>
+            </>
+          ) : (
+            <div className="out">No provision in this pack is supported by the facts. Add dates, detention periods and decisions, then analyze again.</div>
+          )}
+        </article>
+      </div>
+
+      <Evidence rows={result.evidence_table} selected={selected} />
+
+      <Drawer open={drawer} title="Edit the matter" onClose={() => setDrawer(false)}>
+        <form
+          className="drawer__b"
+          onSubmit={(e) => {
+            e.preventDefault()
+            setDrawer(false)
+            onRerun(edit)
+          }}
+        >
+          <div className="field">
+            <label htmlFor="d-facts">Facts of the matter</label>
+            <textarea className="textarea" id="d-facts" required maxLength={FACTS_LIMIT} value={edit.facts} onChange={(e) => setEdit({ ...edit, facts: e.target.value })} />
+          </div>
+          <div className="field">
+            <label htmlFor="d-date">Relevant date</label>
+            <input className="input" id="d-date" type="date" required value={edit.date} onChange={(e) => setEdit({ ...edit, date: e.target.value })} />
+            <span className="hint">The law is read as it stood on this day.</span>
+          </div>
+          <div className="field">
+            <label htmlFor="d-pack">Law pack</label>
+            <select className="select" id="d-pack" value={edit.pack} onChange={(e) => setEdit({ ...edit, pack: e.target.value as AnalyzeRequest['pack'] })}>
+              {PACKS.map((p) => (
+                <option key={p.value} value={p.value}>
+                  {p.label}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div className={cx('flex gap-2.5')}>
+            <span className="lift">
+              <button className="btn btn--primary" type="submit">
+                Analyze again
+              </button>
+            </span>
+            <button className="btn btn--ghost" type="button" onClick={() => setDrawer(false)}>
+              Cancel
+            </button>
+          </div>
+        </form>
+      </Drawer>
+    </section>
+  )
+}
