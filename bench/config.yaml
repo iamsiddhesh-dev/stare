@@ -72,4 +72,10 @@ eval_suite:
   - {tag: knn-vote, system: knn}
   - {tag: rag, system: rag, compare_to: llm-only}
   - {tag: graph-vote, system: graph_vote, compare_to: knn-vote}
+  # P2: the first graph freeze on the tune cases, then the final config on the 150 held-out ids
+  # ("rest" = dev sample minus tune), next to rag and llm-only on the same 150 (docs/adr/0010).
+  - {tag: graph-first-freeze, system: graph, ids: tune, set: {show: all}}
+  - {tag: llm-only-rest, system: llm_only, ids: rest}
+  - {tag: rag-rest, system: rag, ids: rest, compare_to: llm-only-rest}
+  - {tag: graph, system: graph, ids: rest, compare_to: rag-rest}
 
