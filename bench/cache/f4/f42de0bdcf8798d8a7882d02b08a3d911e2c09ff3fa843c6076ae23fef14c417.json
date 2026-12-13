@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The authorities failed to provide adequate medical care and proper conditions of detention for a severely ill applicant suffering from cancer and faecal incontinence.\",\n    \"5\": \"The applicant's pre-trial detention was extended based on standard formulas without sufficient justification of relevant and sufficient grounds throughout the period.\"\n  }\n}",
+ "prompt_tokens": 4068,
+ "completion_tokens": 117,
+ "latency_s": 1.609
+}

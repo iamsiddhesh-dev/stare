@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the unfairness of the civil and supervisory review proceedings concerning the ownership of her house.\",\n    \"P1-1\": \"The quashing of the final judgment in favor of the applicant and the subsequent seizure of her house constituted an interference with her peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 2531,
+ "completion_tokens": 124,
+ "latency_s": 0.953
+}

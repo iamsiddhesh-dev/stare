@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"10\", \"P1-1\"], \"violated\": [], \"rationale\": {\"6\": \"The applicant company complained about the unfairness of the tax proceedings and the refusal of the courts to examine witnesses.\", \"10\": \"The applicant company alleged that the tax proceedings and financial pressure were politically motivated to silence an independent television channel.\", \"P1-1\": \"The applicant company complained that the imposition of heavy tax arrears and fines interfered with its peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 2207,
+ "completion_tokens": 107,
+ "latency_s": 1.281
+}

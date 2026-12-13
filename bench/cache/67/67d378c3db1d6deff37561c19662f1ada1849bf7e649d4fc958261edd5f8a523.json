@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The appellate court reversed an acquittal and convicted the applicant based on a different assessment of witness evidence without directly rehearing the witnesses whose credibility was crucial to the outcome.\"\n  }\n}",
+ "prompt_tokens": 3795,
+ "completion_tokens": 68,
+ "latency_s": 1.015
+}

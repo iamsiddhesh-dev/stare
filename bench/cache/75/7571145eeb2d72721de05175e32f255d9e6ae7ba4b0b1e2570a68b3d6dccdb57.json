@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"8\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The enforcement proceedings concerning the loss of the applicant's home raised issues regarding fairness and procedural rights.\",\n    \"8\": \"The auction and subsequent sale of the applicant's family home interfered with their right to respect for their home.\",\n    \"P1-1\": \"The deprivation of the applicant's property (house) for a disproportionately small debt constituted an interference with the peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 5959,
+ "completion_tokens": 160,
+ "latency_s": 1.453
+}

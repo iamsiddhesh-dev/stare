@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's detention during the trial proceedings lacked a valid legal basis and his claim for compensation for unlawful detention was improperly dismissed.\",\n    \"6\": \"The civil proceedings concerning the applicant's claim for compensation were conducted in his absence and without ensuring his proper participation.\"\n  }\n}",
+ "prompt_tokens": 1038,
+ "completion_tokens": 114,
+ "latency_s": 1.765
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"4\"], \"violated\": [], \"rationale\": {\"3\": \"The applicants complained of collective expulsion and lack of access to procedures, but the facts primarily relate to immigration control and summary returns at the border rather than Article 3 ill-treatment.\"}}",
+ "prompt_tokens": 2219,
+ "completion_tokens": 60,
+ "latency_s": 1.094
+}

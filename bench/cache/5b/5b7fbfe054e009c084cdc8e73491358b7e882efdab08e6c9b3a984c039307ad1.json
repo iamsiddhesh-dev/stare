@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The length of the applicant's detention on remand and the repetitive dismissals of release requests based merely on stereotyped formulas give rise to a violation of Article 5 § 3.\",\n    \"6\": \"The lack of an adversarial hearing when reviewing the applicant's objections to his detention violates the right to a fair trial under Article 6 § 1.\"\n  }\n}",
+ "prompt_tokens": 2727,
+ "completion_tokens": 133,
+ "latency_s": 1.359
+}

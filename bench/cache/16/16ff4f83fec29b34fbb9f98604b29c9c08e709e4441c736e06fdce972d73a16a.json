@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant was detained in a psychiatric hospital and the domestic courts failed to fully respect procedural guarantees and time-limits regarding the lawfulness of his detention.\", \"6\": \"The applicant complained about the fairness of the proceedings and the in-camera hearing regarding his involuntary psychiatric hospitalisation.\"}}",
+ "prompt_tokens": 4171,
+ "completion_tokens": 82,
+ "latency_s": 1.61
+}

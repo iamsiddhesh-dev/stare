@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant complained about the lawfulness and length of his pre-trial detention.\", \"6\": \"The applicant alleged a violation of his right to a fair trial in the criminal proceedings against him.\"}}",
+ "prompt_tokens": 6744,
+ "completion_tokens": 68,
+ "latency_s": 1.032
+}

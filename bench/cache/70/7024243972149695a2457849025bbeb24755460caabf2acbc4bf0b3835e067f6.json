@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"10\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"10\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company's right to a fair trial was infringed due to the domestic courts' refusal to examine key witnesses and relevant evidence.\",\n    \"10\": \"The tax inspection and ensuing proceedings against an independent television channel constituted an interference with its freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 3433,
+ "completion_tokens": 115,
+ "latency_s": 1.094
+}

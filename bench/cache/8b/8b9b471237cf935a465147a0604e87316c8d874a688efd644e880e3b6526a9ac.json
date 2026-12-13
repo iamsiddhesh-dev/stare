@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"P1-1\": \"The deprivation of the applicant's title to the flat and the order for her eviction, combined with the failure to secure compensation from the seller, placed a disproportionate burden on her in violation of her right to peaceful enjoyment of her possessions.\"\n  }\n}",
+ "prompt_tokens": 1950,
+ "completion_tokens": 106,
+ "latency_s": 2.406
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The case concerns the authorities' positive obligations in the context of international child abduction and failure to ensure effective protection of the applicant's family life and contact rights.\"}}",
+ "prompt_tokens": 4037,
+ "completion_tokens": 55,
+ "latency_s": 1.375
+}

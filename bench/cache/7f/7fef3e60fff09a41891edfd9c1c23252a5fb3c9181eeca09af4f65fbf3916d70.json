@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"P1-1\": \"The confiscation of the applicant's undeclared cash of EUR 180,000 amounted to a disproportionate interference with his peaceful enjoyment of possessions under Article 1 of Protocol No. 1.\"}}",
+ "prompt_tokens": 3209,
+ "completion_tokens": 77,
+ "latency_s": 1.25
+}

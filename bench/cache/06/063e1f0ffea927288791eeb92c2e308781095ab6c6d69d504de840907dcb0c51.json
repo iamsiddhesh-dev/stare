@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The public prosecutor's sweeping request for and inspection of a criminal defence lawyer's bank account details interfered with his right to respect for his private life and professional secrecy without sufficient legal safeguards.\"\n  }\n}",
+ "prompt_tokens": 2163,
+ "completion_tokens": 87,
+ "latency_s": 1.234
+}

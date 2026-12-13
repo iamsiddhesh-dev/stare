@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was denied a fair hearing by an impartial tribunal because members of the first-instance disciplinary panel also sat on the appeal body.\"\n  }\n}",
+ "prompt_tokens": 3071,
+ "completion_tokens": 76,
+ "latency_s": 1.11
+}

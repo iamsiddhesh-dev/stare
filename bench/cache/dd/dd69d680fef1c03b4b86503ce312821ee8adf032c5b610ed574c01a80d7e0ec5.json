@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The non-enforcement or delayed enforcement of binding domestic judicial decisions in the applicants' favour violated their right to a fair hearing.\", \"P1-1\": \"The failure of the State to ensure the execution of final judgments concerning pecuniary awards deprived the applicants of their possessions.\"}}",
+ "prompt_tokens": 3100,
+ "completion_tokens": 90,
+ "latency_s": 1.234
+}

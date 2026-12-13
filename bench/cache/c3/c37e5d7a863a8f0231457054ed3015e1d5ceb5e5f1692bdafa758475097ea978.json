@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\", \"6\"], \"rationale\": {\"3\": \"The applicant was subjected to ill-treatment by police in custody and the authorities failed to conduct an effective investigation into his allegations.\", \"5\": \"The applicant was detained arbitrarily on an alleged minor public disorder offence without proper legal basis.\", \"6\": \"The applicant’s right to a fair trial was infringed by the use of self-incriminating statements obtained in police custody without a lawyer and under duress.\"}}",
+ "prompt_tokens": 5921,
+ "completion_tokens": 117,
+ "latency_s": 4.25
+}

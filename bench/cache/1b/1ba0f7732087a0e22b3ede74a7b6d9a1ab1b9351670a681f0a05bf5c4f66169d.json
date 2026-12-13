@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"Restrictions on communication between the applicant and his counsel, withholding of evidence, and limits on questioning witnesses due to state secrecy severely undermined the overall fairness of the criminal proceedings.\"}}",
+ "prompt_tokens": 3958,
+ "completion_tokens": 56,
+ "latency_s": 1.031
+}

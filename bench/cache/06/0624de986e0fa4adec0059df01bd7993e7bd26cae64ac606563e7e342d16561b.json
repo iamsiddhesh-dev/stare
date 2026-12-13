@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\",\n    \"8\",\n    \"9\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The Court found that the detention conditions in the SIZO (overcrowding, lack of light, dampness, and poor hygiene leading to hepatitis B) amounted to degrading treatment.\",\n    \"6\": \"The applicant complained about the fairness of the criminal proceedings and access to a lawyer upon arrest, but no violation of Article 6 was ultimately found.\",\n    \"8\": \"The unjustified restrictions on family visits, correspondence, and interference with the applicant's religious practices while in detention violated his right to respect for private and family life.\",\n    \"9\": \"The applicant complained about interferences with his freedom of religion in detention, which were examined under Article 8 in conjunction with religious practices or subsumed under general detention complaints.\"\n  }\n}",
+ "prompt_tokens": 3270,
+ "completion_tokens": 219,
+ "latency_s": 1.843
+}

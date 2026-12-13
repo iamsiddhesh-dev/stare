@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant raised a credible arguable claim of police ill-treatment resulting in injuries documented by a forensic expert, and the authorities failed to conduct an effective investigation into the allegations.\",\n    \"5\": \"The applicant complained about his unacknowledged and unlawful detention at the police station prior to his official arrest.\"\n  }\n}",
+ "prompt_tokens": 2481,
+ "completion_tokens": 116,
+ "latency_s": 1.218
+}

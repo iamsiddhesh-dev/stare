@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The conditions of detention in the SIZO and the lack of appropriate medical care gave rise to a violation of Article 3.\",\n    \"6\": \"The applicant's complaints concerning the fairness of the criminal proceedings and access to a lawyer did not disclose a breach of Article 6.\",\n    \"8\": \"The restrictions on family visits, correspondence, and religious practices in detention raised issues under Article 8.\"\n  }\n}",
+ "prompt_tokens": 4033,
+ "completion_tokens": 144,
+ "latency_s": 1.047
+}

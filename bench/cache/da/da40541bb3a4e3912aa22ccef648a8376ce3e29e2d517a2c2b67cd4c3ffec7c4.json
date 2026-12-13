@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The quashing of a binding and enforceable judgment in the applicant's favour by way of supervisory review violated his right to a fair trial.\",\n    \"P1-1\": \"The quashing of the final judicial decision granting the applicant social benefits interfered with his peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 1716,
+ "completion_tokens": 123,
+ "latency_s": 1.047
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [], \"rationale\": {\"6\": \"The trial judge properly assessed the admission of hearsay evidence and safeguards were in place, ensuring the overall fairness of the criminal proceedings.\"}}",
+ "prompt_tokens": 5938,
+ "completion_tokens": 46,
+ "latency_s": 1.422
+}

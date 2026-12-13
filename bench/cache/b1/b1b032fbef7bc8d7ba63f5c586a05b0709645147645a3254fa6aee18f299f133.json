@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"8\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"8\": \"The applicant's eviction from her home interfered with her right to respect for her home.\",\n    \"P1-1\": \"The deprivation of the applicant's home and the failure to secure her property rights or compensation amounted to an interference with her peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 1359,
+ "completion_tokens": 121,
+ "latency_s": 1.422
+}

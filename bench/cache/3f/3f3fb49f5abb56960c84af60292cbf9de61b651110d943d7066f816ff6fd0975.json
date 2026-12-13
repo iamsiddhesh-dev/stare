@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant's detention despite serious medical conditions and inadequate neurological treatment in detention amounted to inhuman and degrading treatment.\", \"5\": \"The length of the applicant's pre-trial detention and issues concerning its lawfulness raised a breach of Article 5.\"}}",
+ "prompt_tokens": 6373,
+ "completion_tokens": 80,
+ "latency_s": 1.312
+}

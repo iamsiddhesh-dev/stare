@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant alleged that his extradition to Uzbekistan would expose him to a risk of ill-treatment, but the extradition was never executed.\",\n    \"5\": \"The Court examined the length and lawfulness of the applicant's extradition detention and found periods of unjustified or inadequately reviewed detention.\"\n  }\n}",
+ "prompt_tokens": 2925,
+ "completion_tokens": 112,
+ "latency_s": 1.25
+}

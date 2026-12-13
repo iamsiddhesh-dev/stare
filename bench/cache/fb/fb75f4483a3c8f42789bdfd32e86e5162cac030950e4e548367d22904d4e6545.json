@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant was subjected to inadequate medical care for his severe epilepsy while in detention, and experienced poor conditions during transport.\", \"5\": \"The length of pre-trial detention was extended based on stereotyped formulas without sufficient reasons, and certain appeal decisions were unappealable.\"}}",
+ "prompt_tokens": 3631,
+ "completion_tokens": 83,
+ "latency_s": 1.172
+}

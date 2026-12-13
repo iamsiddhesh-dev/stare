@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [], \"rationale\": {\"6\": \"The applicant complained about the fairness and conduct of the administrative offence proceedings against him, but there is no indication of a violation of Article 6.\"}}",
+ "prompt_tokens": 3220,
+ "completion_tokens": 50,
+ "latency_s": 0.828
+}

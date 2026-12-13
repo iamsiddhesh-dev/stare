@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was detained with severe medical conditions, including cancer and fecal incontinence, without receiving adequate medical care and hygiene products, amounting to degrading treatment.\",\n    \"5\": \"The applicant's detention continued despite his deteriorating health incompatible with detention, and the length and handling of his detention raised issues under Article 5.\"\n  }\n}",
+ "prompt_tokens": 6018,
+ "completion_tokens": 123,
+ "latency_s": 1.516
+}

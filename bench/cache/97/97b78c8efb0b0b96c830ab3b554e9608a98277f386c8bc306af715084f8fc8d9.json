@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant sustained severe injuries while in police custody, and the authorities failed to conduct an effective investigation into his credible allegations of police ill-treatment.\",\n    \"5\": \"The applicant was subjected to unacknowledged detention and delayed formal recording of his arrest following his apprehension.\"\n  }\n}",
+ "prompt_tokens": 4383,
+ "completion_tokens": 114,
+ "latency_s": 1.453
+}

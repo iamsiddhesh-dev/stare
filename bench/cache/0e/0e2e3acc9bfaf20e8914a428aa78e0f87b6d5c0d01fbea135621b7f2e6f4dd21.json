@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the refusal of the courts to examine his appeal on points of law due to it being out of time, but the Court found no breach of his right of access to a court.\"\n  }\n}",
+ "prompt_tokens": 2279,
+ "completion_tokens": 81,
+ "latency_s": 1.157
+}

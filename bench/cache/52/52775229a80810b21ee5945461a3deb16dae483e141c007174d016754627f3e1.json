@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [\n    \"10\"\n  ],\n  \"rationale\": {\n    \"10\": \"The domestic court decisions ordering the applicant to issue an apology for statements made in a petition concerning a local official interfered with his freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 3152,
+ "completion_tokens": 80,
+ "latency_s": 0.922
+}

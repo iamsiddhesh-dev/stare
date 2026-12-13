@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"P1-1\": \"The applicant was deprived of her title to the flat that she had purchased in good faith and registered, amounting to an interference with her peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 1072,
+ "completion_tokens": 89,
+ "latency_s": 1.36
+}

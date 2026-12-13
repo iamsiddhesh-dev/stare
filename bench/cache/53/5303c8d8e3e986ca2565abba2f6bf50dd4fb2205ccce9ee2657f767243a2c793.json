@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant raised arguable claims of ill-treatment by the police during apprehension and the authorities failed to conduct an effective investigation.\", \"5\": \"The applicant's pre-trial detention was extended without sufficient reasons and he faced prolonged periods of detention without proper judicial backing.\", \"6\": \"The applicant complained about the unfairness and length of the criminal proceedings against him.\"}}",
+ "prompt_tokens": 6034,
+ "completion_tokens": 106,
+ "latency_s": 1.312
+}

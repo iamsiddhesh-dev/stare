@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"P1-1\": \"The total confiscation of the undeclared cash brought into the country without proper proportionality assessment violated the applicant's right to peaceful enjoyment of his possessions.\"\n  }\n}",
+ "prompt_tokens": 1965,
+ "completion_tokens": 89,
+ "latency_s": 1.359
+}

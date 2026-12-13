@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicants suffered breaches of their right to a fair trial regarding the determination of their civil rights and obligations concerning their dismissal from judicial office.\"\n  }\n}",
+ "prompt_tokens": 4166,
+ "completion_tokens": 76,
+ "latency_s": 1.375
+}

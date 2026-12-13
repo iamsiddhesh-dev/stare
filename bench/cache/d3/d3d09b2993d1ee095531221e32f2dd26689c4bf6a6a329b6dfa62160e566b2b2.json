@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The Court of Cassation accepted a second out-of-time or repetitive appeal on points of law in breach of the principle of legal certainty.\",\n    \"P1-1\": \"The quashing of the final favorable judgment by the Court of Cassation constituted an unjustified interference with the applicant's peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 1567,
+ "completion_tokens": 131,
+ "latency_s": 1.063
+}

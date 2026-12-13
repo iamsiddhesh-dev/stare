@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"10\": \"The restriction of the prisoner's access to the Internet to obtain educational information was considered a justified measure proportionate to the security needs of the correctional facility.\"\n  }\n}",
+ "prompt_tokens": 3993,
+ "completion_tokens": 73,
+ "latency_s": 1.219
+}

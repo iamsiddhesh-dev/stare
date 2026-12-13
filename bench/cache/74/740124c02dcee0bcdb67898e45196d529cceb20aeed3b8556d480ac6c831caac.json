@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicants experienced excessive delays in the enforcement of a final domestic judgment against a socially-owned company.\",\n    \"P1-1\": \"The non-enforcement of the final court judgment concerning salary arrears violated the applicants' right to the peaceful enjoyment of their possessions.\"\n  }\n}",
+ "prompt_tokens": 1285,
+ "completion_tokens": 120,
+ "latency_s": 1.343
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The Court found a violation due to the applicant's ill-treatment in police custody and the lack of an effective investigation into his allegations.\",\n    \"5\": \"The Court found a violation of Article 5 § 1 on account of the applicant's unrecorded and arbitrary detention for minor public disorder prior to his formal arrest.\",\n    \"6\": \"The Court found a violation of Article 6 § 1 and § 3 (c) because the applicant was questioned and confessed without a lawyer on 10 July 2006.\"\n  }\n}",
+ "prompt_tokens": 5974,
+ "completion_tokens": 163,
+ "latency_s": 1.5
+}

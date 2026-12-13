@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to ill-treatment by the police while in custody and the authorities failed to conduct an effective investigation into his allegations.\",\n    \"5\": \"The applicant was detained for minor public disorder without proper justification and lacked adequate procedural safeguards.\",\n    \"6\": \"The applicant's criminal proceedings were compromised by the use of self-incriminating statements obtained under duress and initial lack of legal assistance.\"\n  }\n}",
+ "prompt_tokens": 6404,
+ "completion_tokens": 153,
+ "latency_s": 1.453
+}

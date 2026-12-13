@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"14\", \"P1-1\"], \"violated\": [], \"rationale\": {\"8\": \"The applicants complained that their exclusion from their fathers' estates due to their birth outside marriage infringed their right to respect for family and private life.\", \"14\": \"The applicants complained of discrimination based on their status as children born outside marriage in the enjoyment of their inheritance rights.\", \"P1-1\": \"The applicants complained that being denied inheritance rights interfered with their peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 3328,
+ "completion_tokens": 109,
+ "latency_s": 1.578
+}

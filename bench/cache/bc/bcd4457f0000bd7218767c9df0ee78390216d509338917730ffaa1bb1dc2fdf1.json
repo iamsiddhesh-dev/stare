@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The length of the applicant's pre-trial detention and the procedure for reviewing his detention gave rise to issues under Article 5.\",\n    \"6\": \"The fairness of the criminal proceedings, particularly regarding the lack of an oral hearing when examining objections to pre-trial detention, engaged Article 6.\"\n  }\n}",
+ "prompt_tokens": 3311,
+ "completion_tokens": 121,
+ "latency_s": 1.14
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"6\", \"8\", \"9\"],\n  \"violated\": [\"3\", \"8\"],\n  \"rationale\": {\n    \"3\": \"The conditions of detention in the SIZO, including overcrowding and poor hygiene resulting in hepatitis B infection, amounted to inhuman and degrading treatment.\",\n    \"6\": \"The applicant's complaints concerning the fairness of the criminal proceedings and access to a lawyer did not disclose a breach of Article 6.\",\n    \"8\": \"The unjustified restrictions on family visits and correspondence during pre-trial detention breached the right to respect for family life and correspondence.\",\n    \"9\": \"The applicant's complaints regarding restrictions on religious practices in detention were not substantiated.\"\n  }\n}",
+ "prompt_tokens": 4260,
+ "completion_tokens": 162,
+ "latency_s": 2.062
+}

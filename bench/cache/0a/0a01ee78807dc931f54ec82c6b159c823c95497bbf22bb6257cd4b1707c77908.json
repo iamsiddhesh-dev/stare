@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The Court found that the applicant's detention in view of his worsening neurological condition and the lack of appropriate medical treatment and surgery in detention amounted to inhuman and degrading treatment.\",\n    \"5\": \"The applicant complained about the length and lawfulness of his pre-trial detention, but the Court focused primarily on the medical aspects under Article 3.\"\n  }\n}",
+ "prompt_tokens": 5267,
+ "completion_tokens": 124,
+ "latency_s": 1.234
+}

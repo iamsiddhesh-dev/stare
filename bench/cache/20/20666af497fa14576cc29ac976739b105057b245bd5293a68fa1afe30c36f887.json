@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\"], \"violated\": [\"6\", \"8\"], \"rationale\": {\"6\": \"The interception and use of telephone conversations, including those with his legal counsel, impacted the overall fairness of the criminal proceedings.\", \"8\": \"The interception of the applicant's telephone communications by intelligence services and the inclusion of conversations with his lawyer violated his right to respect for his private life and correspondence.\"}}",
+ "prompt_tokens": 3643,
+ "completion_tokens": 89,
+ "latency_s": 1.25
+}

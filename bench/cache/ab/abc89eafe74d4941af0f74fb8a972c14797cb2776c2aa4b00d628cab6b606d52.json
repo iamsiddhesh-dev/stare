@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The domestic courts gave relevant and sufficient reasons, based on the best interests of the child, for not placing the applicant's younger son with the maternal grandparents.\"\n  }\n}",
+ "prompt_tokens": 3683,
+ "completion_tokens": 73,
+ "latency_s": 0.938
+}

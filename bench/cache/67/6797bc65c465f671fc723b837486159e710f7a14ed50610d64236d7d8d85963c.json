@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"3\": \"The applicant complained about his detention conditions and medical care, but the authorities regularly obtained expert medical opinions and provided treatment, and eventually released him when necessary.\",\n    \"5\": \"The applicant's pre-trial detention was based on relevant and sufficient grounds, including the risk of absconding given that he had previously fled to New Zealand.\"\n  }\n}",
+ "prompt_tokens": 5038,
+ "completion_tokens": 115,
+ "latency_s": 1.156
+}

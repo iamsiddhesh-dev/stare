@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained about the conditions and circumstances of his detention, but no violation of Article 3 was found.\",\n    \"5\": \"The applicant was detained pending deportation, and the prolongation of his detention made conditional upon the payment of detention expenses gave rise to a violation of Article 5.\"\n  }\n}",
+ "prompt_tokens": 3076,
+ "completion_tokens": 113,
+ "latency_s": 1.422
+}

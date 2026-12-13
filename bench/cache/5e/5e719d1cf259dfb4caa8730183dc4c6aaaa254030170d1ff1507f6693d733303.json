@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The length and review procedures of the applicant's pre-trial detention raised issues under Article 5.\", \"6\": \"The lack of an adversarial hearing when examining the applicant's objections to his detention violated the fairness guarantees of Article 6.\"}}",
+ "prompt_tokens": 2235,
+ "completion_tokens": 79,
+ "latency_s": 1.281
+}

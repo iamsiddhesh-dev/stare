@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"14\"], \"violated\": [\"14\"], \"rationale\": {\"6\": \"The applicant complained about the fairness and length of the administrative court proceedings concerning her university enrolment.\", \"14\": \"The Court examined the refusal to enrol the blind applicant in the music academy as an issue of discrimination based on disability in the enjoyment of the right to education.\"}}",
+ "prompt_tokens": 4965,
+ "completion_tokens": 82,
+ "latency_s": 1.531
+}

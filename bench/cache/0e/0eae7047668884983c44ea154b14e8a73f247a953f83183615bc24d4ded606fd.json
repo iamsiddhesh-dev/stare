@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant's pre-trial detention was extended multiple times and issues arose regarding the lawfulness of detention orders and proceedings.\", \"6\": \"The applicant complained about the restriction of his right to legal assistance of his own choosing during the detention extension hearings and the conduct of appeal proceedings.\"}}",
+ "prompt_tokens": 2418,
+ "completion_tokens": 83,
+ "latency_s": 0.875
+}

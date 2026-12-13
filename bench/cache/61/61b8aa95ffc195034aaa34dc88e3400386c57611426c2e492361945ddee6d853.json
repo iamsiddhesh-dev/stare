@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was denied access to court and a determination of his civil rights within a reasonable time due to conflicting jurisdictional decisions by domestic courts which rendered his claim time-barred.\"}}",
+ "prompt_tokens": 2589,
+ "completion_tokens": 57,
+ "latency_s": 0.829
+}

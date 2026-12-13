@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was not duly notified of the appeal hearing in advance and was unable to attend, thereby violating the adversarial principle and his right to a fair trial.\"}}",
+ "prompt_tokens": 3025,
+ "completion_tokens": 54,
+ "latency_s": 0.922
+}

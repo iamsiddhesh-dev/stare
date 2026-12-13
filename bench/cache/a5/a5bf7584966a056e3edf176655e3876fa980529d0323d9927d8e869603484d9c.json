@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicants were arbitrarily arrested and detained in connection with opposition demonstrations without lawful justification.\",\n    \"6\": \"The administrative proceedings against the applicants lacked fairness, notably regarding the denial of legal representation and the questioning of police witnesses.\",\n    \"11\": \"The arrests and administrative detentions of opposition figures were aimed at preventing their participation in peaceful demonstrations.\"\n  }\n}",
+ "prompt_tokens": 5063,
+ "completion_tokens": 142,
+ "latency_s": 1.453
+}

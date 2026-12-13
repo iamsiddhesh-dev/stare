@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"6\"], \"rationale\": {\"5\": \"The applicant complained about his arrest and detention, but he was brought before a judge promptly and detained pursuant to a court order.\", \"6\": \"The applicant's conviction was based on witness statements of victims who did not appear in court, without the applicant having an adequate opportunity to examine them.\"}}",
+ "prompt_tokens": 1440,
+ "completion_tokens": 85,
+ "latency_s": 1.953
+}

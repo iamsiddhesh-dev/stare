@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"8\"], \"violated\": [\"5\", \"8\"], \"rationale\": {\"5\": \"The applicant was placed in a social care home by his guardian against his will and without judicial review of his detention.\", \"6\": \"The applicant complained about the fairness and lack of access to court regarding his legal capacity and detention challenges.\", \"8\": \"The applicant's placement in a social care institution and the restrictions on his capacity interfered with his private life without adequate procedural safeguards.\"}}",
+ "prompt_tokens": 5810,
+ "completion_tokens": 109,
+ "latency_s": 1.516
+}

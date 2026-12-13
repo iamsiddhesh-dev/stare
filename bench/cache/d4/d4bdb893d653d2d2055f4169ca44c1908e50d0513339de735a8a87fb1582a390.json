@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\"], \"violated\": [], \"rationale\": {\"2\": \"The applicant complained about the circumstances of her son's death and the effectiveness of the ensuing investigation, but the Court found no breach of the right to life.\", \"3\": \"The applicant raised complaints concerning her son's medical treatment in hospital, the use of physical restraints, and alleged ill-treatment, but the Court found no violation of Article 3.\"}}",
+ "prompt_tokens": 4091,
+ "completion_tokens": 97,
+ "latency_s": 1.296
+}

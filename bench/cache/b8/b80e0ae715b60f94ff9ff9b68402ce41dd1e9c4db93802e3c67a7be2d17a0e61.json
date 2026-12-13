@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\",\n    \"8\",\n    \"9\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to inadequate detention conditions and contracted hepatitis B due to unhygienic implements in the SIZO.\",\n    \"6\": \"The applicant's complaints concerning his trial and initial police questioning did not disclose a breach of the right to a fair trial.\",\n    \"8\": \"The unjustified restrictions on family visits and correspondence during pre-trial detention violated the right to respect for family life.\",\n    \"9\": \"The applicant's allegations concerning interference with his freedom of religion in detention were not substantiated.\"\n  }\n}",
+ "prompt_tokens": 4869,
+ "completion_tokens": 177,
+ "latency_s": 1.235
+}

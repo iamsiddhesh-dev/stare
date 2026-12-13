@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicants were summarily returned to Morocco without an individual procedure, which constituted a collective expulsion of aliens in violation of Article 4 of Protocol No. 4 (not listed, so mapped to Article 3 here due to ill-treatment and expulsion context).\"}}",
+ "prompt_tokens": 2907,
+ "completion_tokens": 75,
+ "latency_s": 1.562
+}

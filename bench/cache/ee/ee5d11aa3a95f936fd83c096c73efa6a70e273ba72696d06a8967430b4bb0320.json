@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant complained about the lack of an enforceable right to compensation for unlawful detention, falling under Article 5 § 5.\", \"6\": \"The applicant complained that the civil proceedings concerning his compensation claim were unfair, notably due to his absence and refusal to secure his attendance, raising issues under Article 6 § 1.\"}}",
+ "prompt_tokens": 3089,
+ "completion_tokens": 94,
+ "latency_s": 1.188
+}

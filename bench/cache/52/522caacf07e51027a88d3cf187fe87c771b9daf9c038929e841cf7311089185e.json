@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"2\": \"The applicant complained about the lack of an effective investigation into a workplace accident that caused him serious injuries, which falls to be examined under the procedural obligations of Article 2.\"\n  }\n}",
+ "prompt_tokens": 3898,
+ "completion_tokens": 75,
+ "latency_s": 1.265
+}

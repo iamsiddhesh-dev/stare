@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant complained that the reformulation of the test for contempt of court by the domestic court during proceedings violated the principle of legal certainty and her right to a fair trial.\"\n  }\n}",
+ "prompt_tokens": 5882,
+ "completion_tokens": 70,
+ "latency_s": 2.063
+}

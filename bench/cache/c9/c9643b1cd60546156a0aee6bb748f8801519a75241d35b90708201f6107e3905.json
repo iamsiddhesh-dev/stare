@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"6\", \"8\", \"9\"], \"violated\": [\"3\", \"8\"], \"rationale\": {\"3\": \"The applicant was detained in overcrowded and unsanitary conditions amounting to degrading treatment, and his medical complaints concerning hepatitis B were mishandled.\", \"6\": \"The applicant's criminal trial complied with the requirements of fairness and his defence rights were not infringed in a manner violating the Convention.\", \"8\": \"The restrictions on the applicant's contacts with his family and correspondence during pre-trial detention violated his right to respect for family life and correspondence.\", \"9\": \"The applicant's allegations regarding interference with his freedom of religion in detention were not sufficiently substantiated.\"}}",
+ "prompt_tokens": 4941,
+ "completion_tokens": 148,
+ "latency_s": 1.75
+}

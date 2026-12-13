@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant sustained injuries while in police custody under disputed circumstances, and the authorities failed to conduct an effective investigation into his allegations of police ill-treatment.\", \"5\": \"The applicant was detained at the police station without a formal record of arrest for several days.\"}}",
+ "prompt_tokens": 5467,
+ "completion_tokens": 81,
+ "latency_s": 0.906
+}

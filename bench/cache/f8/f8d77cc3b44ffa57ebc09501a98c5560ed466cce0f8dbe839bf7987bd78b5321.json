@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The public care decisions and the refusal to place the child within the family network interfered with the applicant's right to respect for family life without sufficient justification.\"}}",
+ "prompt_tokens": 5476,
+ "completion_tokens": 54,
+ "latency_s": 1.11
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"10\", \"11\"], \"violated\": [\"5\", \"6\", \"10\", \"11\"], \"rationale\": {\"5\": \"The applicants were arbitrarily arrested and detained by police during peaceful solo demonstrations.\", \"6\": \"The administrative proceedings lacked fairness and proper observance of procedural guarantees.\", \"10\": \"The police actions and administrative convictions interfered with the applicants' freedom of expression.\", \"11\": \"The domestic authorities incorrectly reclassified solo demonstrations as collective events requiring prior notification, violating freedom of assembly.\"}}",
+ "prompt_tokens": 5236,
+ "completion_tokens": 120,
+ "latency_s": 1.125
+}

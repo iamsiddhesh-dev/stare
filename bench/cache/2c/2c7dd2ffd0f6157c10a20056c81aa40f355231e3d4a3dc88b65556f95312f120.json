@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant complained about issues related to his pre-trial detention and deprivation of liberty.\",\n    \"6\": \"The applicant's removal from the courtroom during the trial and restrictions on his defence rights raised issues under the right to a fair trial.\"\n  }\n}",
+ "prompt_tokens": 3674,
+ "completion_tokens": 109,
+ "latency_s": 1.047
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The case concerned the authorities' handling of child custody proceedings and the enforcement of court decisions regarding a mother's right to live with her child, engaging her right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 5351,
+ "completion_tokens": 87,
+ "latency_s": 0.953
+}

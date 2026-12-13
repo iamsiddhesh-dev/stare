@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The restriction of the applicant's parliamentary speech and refusal of his interpellations violated his freedom of expression as a Member of Parliament.\"}}",
+ "prompt_tokens": 3476,
+ "completion_tokens": 53,
+ "latency_s": 1.407
+}

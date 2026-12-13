@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's detention order and subsequent Interpol arrest warrant were issued and maintained arbitrarily without proper notification or justification.\",\n    \"P1-1\": \"The seizure of the applicant's jewellery by customs officers and its retention did not constitute a disproportionate interference with her property rights under the circumstances.\"\n  }\n}",
+ "prompt_tokens": 1922,
+ "completion_tokens": 117,
+ "latency_s": 1.672
+}

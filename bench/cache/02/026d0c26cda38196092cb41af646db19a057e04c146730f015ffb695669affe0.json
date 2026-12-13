@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The length of the civil proceedings concerning spousal maintenance, lasting well over 24 years without a final resolution, exceeded a 'reasonable time' within the meaning of Article 6 \\u00a7 1.\"}}",
+ "prompt_tokens": 2850,
+ "completion_tokens": 68,
+ "latency_s": 1.141
+}

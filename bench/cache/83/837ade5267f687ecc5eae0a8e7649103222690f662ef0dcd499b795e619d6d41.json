@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained that the admission of hearsay evidence (recorded telephone calls of a witness who refused to testify) rendered his trial unfair, but the domestic courts properly assessed its admissibility and safeguards were applied.\"\n  }\n}",
+ "prompt_tokens": 5994,
+ "completion_tokens": 80,
+ "latency_s": 1.187
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\",\n    \"8\",\n    \"9\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to inadequate detention conditions and contracted hepatitis B, and the authorities failed to provide proper medical care and investigation.\",\n    \"6\": \"The applicant complained about the fairness of his criminal proceedings and restriction of access to his lawyer initially, though the Court focused primarily on other aspects.\",\n    \"8\": \"The applicant's rights to respect for private life and correspondence were violated due to unjustified rejections of family visits and correspondence.\",\n    \"9\": \"The applicant complained about restrictions on his freedom of religion and access to a priest while in detention.\"\n  }\n}",
+ "prompt_tokens": 4922,
+ "completion_tokens": 184,
+ "latency_s": 1.312
+}

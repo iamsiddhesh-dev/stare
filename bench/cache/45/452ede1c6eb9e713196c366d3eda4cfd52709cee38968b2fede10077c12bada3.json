@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"2\": \"The state agents used lethal force without justification, resulting in the killing of one person and wounding of the applicants during the incident.\",\n    \"3\": \"The applicants were subjected to gunfire and ill-treatment by state servicemen, and the authorities failed to conduct an effective investigation.\",\n    \"P1-1\": \"The applicants' cattle were unlawfully seized and consumed by the military servicemen without compensation or return.\"\n  }\n}",
+ "prompt_tokens": 4238,
+ "completion_tokens": 157,
+ "latency_s": 1.422
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's detention ordered on 27 March 2008 was subsequently quashed as unjustified, yet his claim for compensation was rejected.\",\n    \"6\": \"The applicant, while detained in a remand prison, was refused leave to be present at the civil hearings concerning his paternity and alimony.\",\n    \"8\": \"The police entered and searched the applicant's flat without a proper warrant or justification, and the courts dismissed his claim for compensation.\"\n  }\n}",
+ "prompt_tokens": 3043,
+ "completion_tokens": 164,
+ "latency_s": 1.375
+}

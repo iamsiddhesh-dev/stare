@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant's involuntary psychiatric hospitalisation and the initial detention before judicial review involved delays beyond statutory limits.\", \"6\": \"The court hearings regarding the involuntary hospitalisation were held in camera against the applicant's objections, raising issues of a public hearing.\"}}",
+ "prompt_tokens": 3322,
+ "completion_tokens": 77,
+ "latency_s": 1.016
+}

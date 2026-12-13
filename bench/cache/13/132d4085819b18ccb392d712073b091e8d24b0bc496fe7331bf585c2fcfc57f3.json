@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\", \"P1-1\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The applicant complained about the loss of his home through enforcement proceedings, but the interference was lawful and proportionate given his failure to act during the proceedings.\",\n    \"P1-1\": \"The enforcement sale of the applicant's property constituted an interference with his possessions, but it was in accordance with the law and pursued the legitimate aim of securing the payment of debts.\"\n  }\n}",
+ "prompt_tokens": 5896,
+ "completion_tokens": 115,
+ "latency_s": 1.0
+}

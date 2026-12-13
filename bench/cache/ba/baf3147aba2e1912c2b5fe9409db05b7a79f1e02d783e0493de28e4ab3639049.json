@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant was subjected to consecutive administrative detentions used as a pretext for keeping him in police custody while investigating a murder, violating his right to liberty and security.\",\n    \"6\": \"The criminal proceedings against the applicant, including multiple remittals and prolonged trial over many years, breached the requirement of trial within a reasonable time and fairness.\"\n  }\n}",
+ "prompt_tokens": 3122,
+ "completion_tokens": 128,
+ "latency_s": 2.172
+}

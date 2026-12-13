@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was convicted of forgery largely based on an expert report (M.M.K.) without being afforded the opportunity to examine or cross-examine the expert in court, and the domestic courts failed to adequately address his requests and arguments.\"\n  }\n}",
+ "prompt_tokens": 3943,
+ "completion_tokens": 97,
+ "latency_s": 0.922
+}

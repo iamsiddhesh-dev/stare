@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [], \"rationale\": {\"5\": \"The applicant was involuntarily hospitalized for psychiatric treatment, but the court proceedings complied with the requirements of lawfulness and procedural safeguards under Article 5.\"}}",
+ "prompt_tokens": 4298,
+ "completion_tokens": 49,
+ "latency_s": 0.875
+}

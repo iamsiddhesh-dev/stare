@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The applicant alleged ill-treatment by the police during apprehension and the authorities failed to conduct an effective investigation into these allegations, alongside issues concerning conditions of detention.\",\n    \"5\": \"The applicant was subjected to prolonged pre-trial detention without adequate reasons and without proper judicial review of lawfulness.\",\n    \"6\": \"The criminal proceedings against the applicant exceeded a reasonable time and lacked overall fairness.\"\n  }\n}",
+ "prompt_tokens": 6028,
+ "completion_tokens": 129,
+ "latency_s": 1.344
+}

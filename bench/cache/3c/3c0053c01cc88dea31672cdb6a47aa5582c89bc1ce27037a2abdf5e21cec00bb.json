@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The collection, storage, and disclosure of the applicant's confidential health data by his employer without his consent and the domestic courts' failure to adequately protect his private life violated Article 8.\"\n  }\n}",
+ "prompt_tokens": 3319,
+ "completion_tokens": 87,
+ "latency_s": 1.406
+}

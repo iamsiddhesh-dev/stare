@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was not properly notified of the court hearing and was unable to attend, compromising the fairness of the proceedings concerning his contact rights.\",\n    \"8\": \"The total denial of contact with his son, without adequate and balanced judicial examination and due to procedural shortcomings, violated the applicant's right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 6365,
+ "completion_tokens": 125,
+ "latency_s": 1.282
+}

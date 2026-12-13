@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant, a severely disabled and epileptic prisoner, complained about inadequate conditions of detention and medical care tailored to his disability.\"}}",
+ "prompt_tokens": 2909,
+ "completion_tokens": 47,
+ "latency_s": 0.906
+}

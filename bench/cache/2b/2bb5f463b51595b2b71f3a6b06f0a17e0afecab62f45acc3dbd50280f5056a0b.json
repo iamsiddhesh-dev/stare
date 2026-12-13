@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant's detention despite worsening neurological health and lack of appropriate surgical and rehabilitative care amounted to inhuman and degrading treatment.\",\n    \"5\": \"The length of the applicant's pre-trial detention and the justification for its continued extension raised issues under Article 5 § 3.\"\n  }\n}",
+ "prompt_tokens": 6075,
+ "completion_tokens": 118,
+ "latency_s": 1.468
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant was subjected to prolonged and manipulated detention periods without proper judicial review.\", \"6\": \"The applicant's criminal proceedings were excessively long and he was denied legal assistance during crucial initial interrogations.\"}}",
+ "prompt_tokens": 3734,
+ "completion_tokens": 69,
+ "latency_s": 1.719
+}

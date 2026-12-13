@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the length and fairness of civil proceedings, but the Court found that the lengthy delays were largely caused by the applicant's own conduct and abuse of process, revealing no breach of Article 6.\"\n  }\n}",
+ "prompt_tokens": 5400,
+ "completion_tokens": 84,
+ "latency_s": 1.766
+}

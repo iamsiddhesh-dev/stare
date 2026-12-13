@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\"], \"violated\": [], \"rationale\": {\"2\": \"The authorities conducted a thorough and effective criminal investigation into the circumstances of the applicant's son's death and medical treatment.\", \"3\": \"The medical treatment, palliative care decisions, and physical restraint of the patient did not reach the high threshold of inhuman or degrading treatment, and the authorities adequately investigated the allegations.\"}}",
+ "prompt_tokens": 2844,
+ "completion_tokens": 87,
+ "latency_s": 1.047
+}

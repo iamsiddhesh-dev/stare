@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\", \"P1-1\"], \"violated\": [], \"rationale\": {\"6\": \"The applicant had access to court and was represented, and the civil enforcement proceedings complied with procedural fairness.\", \"8\": \"The loss of the applicant's home was a consequence of lawful enforcement proceedings for unpaid debts, striking a fair balance.\", \"P1-1\": \"The deprivation of property through the public auction of the house was in accordance with the law and served to satisfy creditors' claims.\"}}",
+ "prompt_tokens": 4282,
+ "completion_tokens": 110,
+ "latency_s": 1.281
+}
