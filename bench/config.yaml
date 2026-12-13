@@ -1,0 +1,42 @@
+# Benchmark configuration shared by every system. Change a value here, not in code.
+
+llm:
+  model: gemini-3.5-flash-lite  # exact pinned id; never the "latest" alias
+  provider: gemini
+  temperature: 0
+  min_interval_s: 6.5  # free tier is about 10 requests a minute
+
+# Same budget for every system: the first N characters of the facts, whole paragraphs first
+# (about 4 characters per token, so ~4,000 tokens). docs/adr/0006.
+facts_max_chars: 16000
+
+# Paid-tier list price, used only for the cost estimate (actual cost on the free tier is $0).
+# Source: https://ai.google.dev/gemini-api/docs/pricing (redirects to
+# https://aistudio.google.com/docs/pricing), Standard tier, read 2026-12-13.
+prices_usd_per_million_tokens:
+  gemini-3.5-flash-lite: {input: 0.30, output: 2.50}
+  gemini-3.1-flash-lite: {input: 0.25, output: 1.50}
+
+dev_sample:
+  file: bench/dev_ids.json
+  size: 200
+  seed: 42
+  tune_size: 50  # first-pass grid runs use this seeded subset of the 200
+
+# Defaults per system; bench/run.py --set key=value overrides one for a run.
+systems:
+  llm_only: {}
+  rag:
+    retriever: tfidf  # tfidf | bge | hybrid (chosen on dev with LLM-free label voting)
+    k_cases: 10
+    k_articles: 4
+    snippet_chars: 500
+    show_votes: false
+    guidance: v1  # closing instruction of the context block (core/retrievers/rag.py GUIDANCE)
+  knn:  # label voting over the same neighbours, no LLM (a diagnostic floor for retrieval)
+    retriever: tfidf
+    k_cases: 10
+    threshold: 0.4
+
+# The runs `make eval` replays from the cache (no API key) to regenerate bench/results/dev.md.
+eval_suite: []
