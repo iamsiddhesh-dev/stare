@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [], \"rationale\": {\"5\": \"The applicant complained about his involuntary psychiatric detention, but the Court found that the detention complied with domestic law and procedural guarantees, resulting in no violation of Article 5.\"}}",
+ "prompt_tokens": 2418,
+ "completion_tokens": 54,
+ "latency_s": 1.125
+}

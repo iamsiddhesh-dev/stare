@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained about his detention conditions and health care, but the Court found no treatment reaching the threshold of Article 3.\",\n    \"5\": \"The applicant was subjected to prolonged immigration detention associated with conditions and demands making his release conditional on the payment of costs, violating his right to liberty.\",\n    \"6\": \"The applicant complained about the fairness and length of the administrative and judicial proceedings concerning his citizenship and deportation.\"\n  }\n}",
+ "prompt_tokens": 3797,
+ "completion_tokens": 145,
+ "latency_s": 1.5
+}

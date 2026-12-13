@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant raised a credible and substantiated complaint of police ill-treatment resulting in injuries, which the authorities failed to investigate effectively.\",\n    \"5\": \"The applicant was subjected to unrecorded police detentions amounting to a violation of her right to liberty and security.\"\n  }\n}",
+ "prompt_tokens": 5304,
+ "completion_tokens": 112,
+ "latency_s": 1.344
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\"],\n  \"rationale\": {\n    \"3\": \"The authorities failed to conduct an effective investigation into the applicant's credible allegations of police ill-treatment to extract a confession.\",\n    \"5\": \"The applicant was detained for days under the guise of minor public disorder without proper records or legal basis before being formally arrested.\",\n    \"6\": \"The applicant had access to legal assistance and was able to challenge the fairness of the proceedings, and his later statements were given with a lawyer.\"\n  }\n}",
+ "prompt_tokens": 5393,
+ "completion_tokens": 135,
+ "latency_s": 1.562
+}

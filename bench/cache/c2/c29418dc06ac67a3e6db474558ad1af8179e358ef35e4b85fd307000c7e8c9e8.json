@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"3\": \"The applicant complained that his expulsion to Iran would expose him to a risk of ill-treatment on account of his political activities and religious conversion, but the Court found no violation of Article 3.\"\n  }\n}",
+ "prompt_tokens": 6078,
+ "completion_tokens": 80,
+ "latency_s": 1.687
+}

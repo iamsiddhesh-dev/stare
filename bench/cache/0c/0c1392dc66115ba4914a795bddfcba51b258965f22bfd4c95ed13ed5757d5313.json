@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The domestic courts' restriction of the first applicant's parental authority and failure to reunite him with his daughter, largely based on his intellectual disability and past residence in a care home, disproportionately interfered with his right to respect for family life.\",\n    \"14\": \"The applicant complained of discrimination on the ground of his mental disability in the enjoyment of his family life rights, which the Court examined under Article 8 in conjunction with Article 14 or as part of the core Article 8 assessment.\"\n  }\n}",
+ "prompt_tokens": 5227,
+ "completion_tokens": 157,
+ "latency_s": 1.125
+}

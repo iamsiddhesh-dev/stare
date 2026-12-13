@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\", \"6\"], \"rationale\": {\"3\": \"The applicant confessed under pressure and while subjected to questionable administrative detention, raising issues of ill-treatment and coercion.\", \"5\": \"The applicant's detention through successive administrative arrests was arbitrary and used to keep him in custody for questioning without proper procedural safeguards.\", \"6\": \"The length of the criminal proceedings and issues regarding the fairness of using evidence obtained under pressure violated the right to a fair trial.\"}}",
+ "prompt_tokens": 3141,
+ "completion_tokens": 115,
+ "latency_s": 1.375
+}

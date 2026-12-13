@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"P1-1\"], \"violated\": [], \"rationale\": {\"8\": \"The applicant complained about the enforcement proceedings and the loss of his home, but the measure was lawful and proportionate.\", \"P1-1\": \"The judicial sale of the applicant's property to satisfy debts did not constitute a disproportionate interference with his possessions.\"}}",
+ "prompt_tokens": 5949,
+ "completion_tokens": 79,
+ "latency_s": 1.234
+}

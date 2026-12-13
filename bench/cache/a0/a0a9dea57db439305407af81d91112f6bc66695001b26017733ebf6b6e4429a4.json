@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [\n    \"8\",\n    \"14\"\n  ],\n  \"rationale\": {\n    \"8\": \"The exclusion of children born outside marriage from inheriting from their natural parents falls within the scope of private and family life.\",\n    \"14\": \"The difference in treatment regarding inheritance rights between children born within and outside marriage constitutes discrimination in the enjoyment of Convention rights.\"\n  }\n}",
+ "prompt_tokens": 4705,
+ "completion_tokens": 114,
+ "latency_s": 1.0
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\", \"6\"], \"rationale\": {\"3\": \"The applicant was subjected to physical and psychological ill-treatment by police while in custody to extract confessions, and the authorities failed to conduct an effective investigation into these allegations.\", \"5\": \"The applicant experienced periods of unlawful detention without proper justification and lack of prompt judicial review, as well as lengthy pre-trial detention.\", \"6\": \"The applicant's defense rights were restricted during the initial police questioning, and his self-incriminating statements obtained under duress were used to convict him, rendering the trial unfair.\"}}",
+ "prompt_tokens": 5288,
+ "completion_tokens": 138,
+ "latency_s": 1.125
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [], \"rationale\": {\"3\": \"The applicant complained that his expulsion to Iran would expose him to treatment contrary to Article 3, but the Court found no violation.\"}}",
+ "prompt_tokens": 4847,
+ "completion_tokens": 47,
+ "latency_s": 1.031
+}

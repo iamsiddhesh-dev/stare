@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The premature termination of the applicant's judicial mandate and lack of access to a court to challenge it raised an issue under the right to a fair trial.\"}}",
+ "prompt_tokens": 2779,
+ "completion_tokens": 54,
+ "latency_s": 1.093
+}

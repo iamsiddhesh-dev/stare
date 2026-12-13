@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The requirement for transgender individuals to undergo a judicial expert assessment, including intrusive medical examinations, to prove the reality of their gender identity in order to change their civil status violated their right to respect for private life.\"}}",
+ "prompt_tokens": 3894,
+ "completion_tokens": 64,
+ "latency_s": 1.157
+}

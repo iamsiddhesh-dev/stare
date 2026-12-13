@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The length of the civil service employment dispute proceedings before the administrative authorities and courts raised an issue of the right to a trial within a reasonable time.\"\n  }\n}",
+ "prompt_tokens": 2764,
+ "completion_tokens": 78,
+ "latency_s": 0.969
+}

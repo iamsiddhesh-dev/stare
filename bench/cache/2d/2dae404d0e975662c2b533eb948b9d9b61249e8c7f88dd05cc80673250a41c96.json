@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"6\"], \"violated\": [\"8\", \"6\"], \"rationale\": {\"8\": \"The decision-making process regarding the applicant's contact rights with his son failed to strike a fair balance between their interests, notably due to the courts' reliance on incomplete expert assessments and failure to address the grandmother's obstruction.\", \"6\": \"The applicant was not properly notified of the first-instance hearing on 14 May 2013, violating the principle of a fair trial and adversarial proceedings.\"}}",
+ "prompt_tokens": 4237,
+ "completion_tokens": 113,
+ "latency_s": 1.469
+}

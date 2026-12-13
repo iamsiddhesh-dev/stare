@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to police ill-treatment to extract a confession, and the authorities failed to conduct an effective investigation into his credible allegations.\",\n    \"5\": \"The applicant suffered from unrecorded detention, lack of prompt information on reasons for arrest, and absence of judicial review of his detention.\",\n    \"6\": \"The fairness of the criminal proceedings was compromised by the use of confessions obtained under duress and the lack of a proper examination of the ill-treatment claims.\"\n  }\n}",
+ "prompt_tokens": 2473,
+ "completion_tokens": 146,
+ "latency_s": 1.828
+}

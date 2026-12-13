@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\"], \"violated\": [\"6\", \"8\"], \"rationale\": {\"6\": \"The domestic courts failed to properly notify the applicant of the hearing on 14 May 2013, thereby violating his right to a fair hearing.\", \"8\": \"The decision-making process regarding the applicant's contact rights with his son failed to strike a fair balance between his family life and the child's best interests.\"}}",
+ "prompt_tokens": 6614,
+ "completion_tokens": 98,
+ "latency_s": 1.312
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to physical ill-treatment by police officers while in detention, and the authorities failed to conduct an effective investigation into her allegations.\",\n    \"5\": \"The applicant was detained on multiple occasions without proper records being drawn up.\"\n  }\n}",
+ "prompt_tokens": 5958,
+ "completion_tokens": 103,
+ "latency_s": 0.969
+}

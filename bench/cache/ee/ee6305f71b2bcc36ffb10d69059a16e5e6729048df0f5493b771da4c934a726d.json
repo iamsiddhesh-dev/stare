@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The imposition of preventive measures involving severe restrictions on personal liberty and freedom of movement raised issues under Article 5.\",\n    \"6\": \"The proceedings concerning the preventive measures lacked a public hearing and thus breached Article 6 § 1.\"\n  }\n}",
+ "prompt_tokens": 4899,
+ "completion_tokens": 107,
+ "latency_s": 1.75
+}

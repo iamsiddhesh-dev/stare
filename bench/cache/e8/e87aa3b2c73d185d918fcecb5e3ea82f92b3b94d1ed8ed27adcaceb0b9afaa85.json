@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The forcible removal of accredited journalists from the parliamentary gallery interfered with their freedom of expression and the Court found it was not necessary in a democratic society.\"}}",
+ "prompt_tokens": 3655,
+ "completion_tokens": 55,
+ "latency_s": 1.125
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness and length of the social insurance proceedings.\",\n    \"8\": \"The covert video surveillance of the applicant by private investigators in public spaces constituted an interference with her private life that lacked a sufficient legal basis at the relevant time.\"\n  }\n}",
+ "prompt_tokens": 3112,
+ "completion_tokens": 106,
+ "latency_s": 1.344
+}

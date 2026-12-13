@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"7\", \"6\"], \"violated\": [], \"rationale\": {\"7\": \"The applicant complained about the conviction for contempt of court following jury service, raising issues of legal certainty and foreseeability of the offense.\", \"6\": \"The applicant complained about the fairness of the committal proceedings for contempt of court and the reformulation of the legal test during the hearing.\"}}",
+ "prompt_tokens": 6177,
+ "completion_tokens": 80,
+ "latency_s": 1.734
+}

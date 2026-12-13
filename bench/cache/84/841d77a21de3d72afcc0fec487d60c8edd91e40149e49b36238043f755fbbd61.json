@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"11\"], \"violated\": [\"5\", \"6\", \"11\"], \"rationale\": {\"5\": \"The applicant's arrest and detention lacked proper lawfulness and procedural safeguards.\", \"6\": \"The applicant was denied a fair trial, including adequate access to legal representation and public hearings.\", \"11\": \"The applicant's peaceful participation in demonstrations was met with arbitrary arrest and dispersal, violating freedom of assembly.\"}}",
+ "prompt_tokens": 2821,
+ "completion_tokens": 100,
+ "latency_s": 0.922
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"11\"], \"violated\": [\"5\", \"6\", \"11\"], \"rationale\": {\"5\": \"The applicant's arrest and detention during the dispersal of peaceful assemblies lacked proper justification.\", \"6\": \"The applicant was denied effective legal assistance and fair trial guarantees in the administrative proceedings against him.\", \"11\": \"The dispersal of the peaceful demonstrations and the applicant's subsequent conviction constituted an unjustified interference with his freedom of assembly.\"}}",
+ "prompt_tokens": 1702,
+ "completion_tokens": 104,
+ "latency_s": 2.484
+}

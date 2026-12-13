@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"5\"], \"rationale\": {\"3\": \"The applicant complained about conditions and treatment during detention, but the Court examined the core issues mainly under Article 5.\", \"5\": \"The applicant's detention was prolonged unlawfully, notably by making his departure conditional on the payment of detention and administrative expenses.\"}}",
+ "prompt_tokens": 3313,
+ "completion_tokens": 77,
+ "latency_s": 1.359
+}

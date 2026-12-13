@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's detention order and subsequent extradition arrest were based on flawed grounds and lack of proper notification to appear, violating her right to liberty and security.\"\n  }\n}",
+ "prompt_tokens": 3047,
+ "completion_tokens": 80,
+ "latency_s": 1.0
+}

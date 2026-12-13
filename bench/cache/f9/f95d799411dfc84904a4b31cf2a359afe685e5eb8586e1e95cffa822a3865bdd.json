@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The case concerned the refusal to grant a family reunification residence permit, which interfered with the applicants' right to respect for family life, but the Court found this justified under the Convention.\",\n    \"14\": \"The applicants alleged discrimination in the enjoyment of their Article 8 rights due to the application of the attachment requirement and the 28-year rule, but the Court found no violation.\"\n  }\n}",
+ "prompt_tokens": 4086,
+ "completion_tokens": 127,
+ "latency_s": 1.188
+}

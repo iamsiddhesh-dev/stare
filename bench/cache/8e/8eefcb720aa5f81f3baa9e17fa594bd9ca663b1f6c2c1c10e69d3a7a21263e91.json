@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\"], \"violated\": [\"2\", \"3\", \"5\"], \"rationale\": {\"2\": \"The applicants' relatives were abducted by state agents and have been missing ever since, and the authorities failed to conduct an effective investigation into their disappearance.\", \"3\": \"The unacknowledged detention and disappearance of the applicants' relatives subjected them to treatment contrary to Article 3, and the authorities failed to investigate it.\", \"5\": \"The abduction of the applicants' relatives constituted a clear violation of the right to liberty and security, without any acknowledgment or legal safeguards.\"}}",
+ "prompt_tokens": 4301,
+ "completion_tokens": 128,
+ "latency_s": 1.39
+}

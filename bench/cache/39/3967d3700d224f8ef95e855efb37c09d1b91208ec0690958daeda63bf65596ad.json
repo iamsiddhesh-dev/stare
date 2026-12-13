@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant suffered from severe medical conditions including rectal cancer and fecal incontinence while detained, and the authorities failed to provide adequate medical care and appropriate conditions of detention.\", \"5\": \"The applicant challenged the lawfulness and length of his pre-trial detention and the adequacy of judicial review regarding his health.\"}}",
+ "prompt_tokens": 5008,
+ "completion_tokens": 85,
+ "latency_s": 1.235
+}

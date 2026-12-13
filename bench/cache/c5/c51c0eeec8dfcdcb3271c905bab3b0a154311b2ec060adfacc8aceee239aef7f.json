@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to police brutality, threats, and degrading treatment to extract a confession while a minor.\",\n    \"5\": \"The applicant experienced unlawful and excessively lengthy periods of detention without adequate reasoning from the courts.\",\n    \"6\": \"The fairness of the criminal proceedings was compromised by the use of confessions obtained under duress and initial lack of proper legal assistance.\"\n  }\n}",
+ "prompt_tokens": 4151,
+ "completion_tokens": 144,
+ "latency_s": 1.469
+}

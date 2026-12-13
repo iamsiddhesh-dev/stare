@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"8\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"8\": \"The enforcement proceedings and sale of the applicant's home for a minor debt interfered with his right to respect for his home.\",\n    \"P1-1\": \"The sale of the applicant's house at public auction for a minor debt constituted a disproportionate deprivation of property.\"\n  }\n}",
+ "prompt_tokens": 6451,
+ "completion_tokens": 122,
+ "latency_s": 1.703
+}

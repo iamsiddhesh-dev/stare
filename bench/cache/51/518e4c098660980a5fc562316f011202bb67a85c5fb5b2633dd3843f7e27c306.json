@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The applicants' criminal convictions and financial penalties for lodging official complaints and expressing criticism against public officials violated their freedom of expression.\"}}",
+ "prompt_tokens": 5685,
+ "completion_tokens": 50,
+ "latency_s": 1.266
+}

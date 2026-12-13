@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"10\",\n    \"11\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"10\",\n    \"11\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicants were arrested and detained in connection with their peaceful demonstrations without proper justification.\",\n    \"10\": \"The police interventions and sanctions interfered with the applicants' freedom of expression and peaceful protest.\",\n    \"11\": \"The applicants were penalized for participating in peaceful assemblies classified improperly as unauthorized group events.\",\n    \"6\": \"Some of the administrative proceedings against the applicants lacked proper fairness or adequate opportunity to present a defense.\"\n  }\n}",
+ "prompt_tokens": 5917,
+ "completion_tokens": 171,
+ "latency_s": 1.828
+}

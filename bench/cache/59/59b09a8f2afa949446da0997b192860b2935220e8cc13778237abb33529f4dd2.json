@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"2\": \"The applicants complained about the medical treatment and subsequent severe disability of their child, but the medical evidence showed no negligence or fault by the doctors.\",\n    \"6\": \"The applicants alleged unfairness in the civil proceedings regarding their action for damages, but the courts based their decisions on thorough expert evidence.\"\n  }\n}",
+ "prompt_tokens": 2968,
+ "completion_tokens": 106,
+ "latency_s": 4.547
+}

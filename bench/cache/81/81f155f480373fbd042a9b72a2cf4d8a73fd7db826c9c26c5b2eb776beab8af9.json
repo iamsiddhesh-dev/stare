@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The final judicial decision ordering the applicant's reinstatement and compensation was not enforced for a prolonged period, impairing the fairness and effectiveness of judicial proceedings.\",\n    \"P1-1\"\n  }\n}",
+ "prompt_tokens": 2304,
+ "completion_tokens": 103,
+ "latency_s": 1.219
+}

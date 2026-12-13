@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's daughter was abducted by law-enforcement officers during a special operation and has not been seen since, and the State failed to protect her right to life or conduct an effective investigation.\",\n    \"3\": \"The disappearance of the applicant's daughter in the custody of law-enforcement officers and the authorities' failure to investigate caused her and her family severe mental suffering amounting to inhuman and degrading treatment.\",\n    \"5\": \"The abduction of the applicant's daughter by state agents constituted an unacknowledged and unlawful detention violating her right to liberty and security.\"\n  }\n}",
+ "prompt_tokens": 6597,
+ "completion_tokens": 187,
+ "latency_s": 1.594
+}

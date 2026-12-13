@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The prolonged non-enforcement of final domestic judicial decisions in the applicant's favour violated his right to a fair hearing.\", \"P1-1\": \"The failure of the State authorities to enforce final judgments ordering the payment of salary arrears and compensation impaired the applicant's right to the peaceful enjoyment of his possessions.\"}}",
+ "prompt_tokens": 3403,
+ "completion_tokens": 99,
+ "latency_s": 1.062
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The length of the applicant's pre-trial detention was excessive and lacked sufficient justification, and the absence of an oral hearing to contest detention violated Article 5 § 4.\", \"6\": \"The lack of an adversarial hearing when examining the applicant's objections to his detention infringed the principle of equality of arms and adversarial proceedings under Article 6 § 4 (or 6 generally in the context of detention reviews as established in Turkish detention cases).\"}}",
+ "prompt_tokens": 2774,
+ "completion_tokens": 120,
+ "latency_s": 1.36
+}

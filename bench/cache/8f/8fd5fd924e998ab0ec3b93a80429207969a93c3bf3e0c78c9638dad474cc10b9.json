@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's detention ordered on 27 March 2008 was subsequently found to be unjustified, yet he was denied compensation.\",\n    \"6\": \"The applicant was denied the right to participate in person in the civil proceedings concerning his paternity.\",\n    \"8\": \"The police entered and searched the applicant's home, raising issues under the right to respect for the home.\"\n  }\n}",
+ "prompt_tokens": 2118,
+ "completion_tokens": 145,
+ "latency_s": 1.328
+}

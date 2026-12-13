@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"6\", \"8\"],\n  \"violated\": [\"3\", \"8\"],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to inadequate detention conditions in the SIZO amounting to inhuman and degrading treatment.\",\n    \"6\": \"The applicant's complaints concerning his trial and initial access to a lawyer did not disclose a breach of the right to a fair trial.\",\n    \"8\": \"The unjustified restrictions on the applicant's correspondence and family visits during his pre-trial detention violated his right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 5391,
+ "completion_tokens": 132,
+ "latency_s": 1.265
+}

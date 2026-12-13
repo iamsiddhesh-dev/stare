@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's daughter disappeared after being detained during a security operation, and the State failed to protect her right to life or conduct an effective investigation.\",\n    \"3\": \"The disappearance of the applicant's daughter and the authorities' handling of the investigation caused her severe mental suffering amounting to inhuman and degrading treatment.\",\n    \"5\": \"The detention and subsequent disappearance of the applicant's daughter constituted a complete failure to respect her right to liberty and security.\"\n  }\n}",
+ "prompt_tokens": 5838,
+ "completion_tokens": 163,
+ "latency_s": 1.453
+}

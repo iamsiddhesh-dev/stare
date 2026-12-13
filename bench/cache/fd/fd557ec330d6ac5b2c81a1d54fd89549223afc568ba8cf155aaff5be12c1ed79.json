@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was not properly informed of the appeal hearing and was unable to participate effectively in the proceedings, violating the principle of a fair hearing.\",\n    \"P1-1\": \"The applicant's pension increase was ultimately quashed by the appellate court based on a lawful interpretation of domestic law, leaving no enforceable claim to property.\"\n  }\n}",
+ "prompt_tokens": 1092,
+ "completion_tokens": 124,
+ "latency_s": 1.343
+}

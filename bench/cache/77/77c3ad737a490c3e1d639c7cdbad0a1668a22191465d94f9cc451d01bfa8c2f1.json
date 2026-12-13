@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"6\": \"The applicant company complained about the fairness and outcome of the judicial proceedings concerning its administrative fine and its action for damages.\", \"P1-1\": \"The confiscation of the market value of the scrap iron collected during the period when permits were delayed by administrative inaction constituted an unjustified deprivation of property.\"}}",
+ "prompt_tokens": 4061,
+ "completion_tokens": 91,
+ "latency_s": 1.031
+}

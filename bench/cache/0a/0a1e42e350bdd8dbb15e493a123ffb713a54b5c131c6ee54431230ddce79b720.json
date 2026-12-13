@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [], \"rationale\": {\"6\": \"The admission of hearsay evidence (recorded telephone calls of a witness who refused to testify) was thoroughly reviewed by the domestic courts and accompanied by sufficient procedural safeguards and jury directions, ensuring overall fairness of the trial.\"}}",
+ "prompt_tokens": 4186,
+ "completion_tokens": 62,
+ "latency_s": 1.359
+}

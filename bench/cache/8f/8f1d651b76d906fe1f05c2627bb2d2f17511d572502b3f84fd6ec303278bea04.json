@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant was held in pre-trial detention for nearly three years without adequate justification and without being brought promptly before a judge or having his detention reviewed effectively.\",\n    \"6\": \"The length of the criminal proceedings and issues regarding the fairness of the investigation and access to the case-file breached the applicant's right to a fair trial within a reasonable time.\"\n  }\n}",
+ "prompt_tokens": 4102,
+ "completion_tokens": 132,
+ "latency_s": 1.484
+}

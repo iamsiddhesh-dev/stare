@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"2\": \"The Court examined the complaint concerning the medical treatment and subsequent severe disability under Article 2, but found no medical negligence or failure by the state authorities in providing appropriate care and investigating the matter.\"\n  }\n}",
+ "prompt_tokens": 4206,
+ "completion_tokens": 79,
+ "latency_s": 1.093
+}

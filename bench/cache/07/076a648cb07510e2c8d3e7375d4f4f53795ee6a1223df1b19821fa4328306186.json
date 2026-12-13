@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant, a disabled prisoner with severe physical impairments, faced inadequate conditions and lack of proper accessibility in detention, which reached the threshold of degrading treatment.\"}}",
+ "prompt_tokens": 1894,
+ "completion_tokens": 53,
+ "latency_s": 1.172
+}

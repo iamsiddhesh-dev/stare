@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"P1-1\": \"The state-imposed rent-control scheme and restrictions on property use placed a disproportionate burden on the landlord's right to peaceful enjoyment of his possessions.\"}}",
+ "prompt_tokens": 2267,
+ "completion_tokens": 63,
+ "latency_s": 0.75
+}

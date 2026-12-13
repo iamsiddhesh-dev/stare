@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant complained about the unfairness of the criminal proceedings, notably regarding the denial of legal assistance during police questioning and the use of statements thus obtained to his detriment.\"}}",
+ "prompt_tokens": 3866,
+ "completion_tokens": 56,
+ "latency_s": 0.953
+}

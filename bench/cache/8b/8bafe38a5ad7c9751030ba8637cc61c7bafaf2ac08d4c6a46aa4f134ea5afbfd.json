@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The authorities failed to conduct an effective investigation into the applicant's credible allegations of police ill-treatment.\",\n    \"6\": \"The applicant's defense rights were restricted during initial questioning without a lawyer, impacting the overall fairness of the proceedings.\"\n  }\n}",
+ "prompt_tokens": 4239,
+ "completion_tokens": 109,
+ "latency_s": 1.985
+}

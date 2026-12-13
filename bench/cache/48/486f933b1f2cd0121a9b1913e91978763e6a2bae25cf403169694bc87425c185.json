@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicants experienced excessive delays in the review of their detention and appeals against detention orders.\"}}",
+ "prompt_tokens": 2152,
+ "completion_tokens": 40,
+ "latency_s": 0.766
+}

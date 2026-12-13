@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\"], \"violated\": [\"8\"], \"rationale\": {\"6\": \"The applicant complained about the length of civil proceedings concerning custody and contact, which lasted over nine years for two levels of jurisdiction.\", \"8\": \"The lengthy domestic proceedings concerning child custody and contact interfered with the applicant's right to respect for his family life.\"}}",
+ "prompt_tokens": 1347,
+ "completion_tokens": 78,
+ "latency_s": 1.328
+}

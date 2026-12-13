@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [\n    \"2\"\n  ],\n  \"rationale\": {\n    \"2\": \"The State failed to provide an effective and prompt judicial response to establish the liability of medical personnel in respect of the death of the applicant's daughter resulting from alleged medical negligence.\"\n  }\n}",
+ "prompt_tokens": 4338,
+ "completion_tokens": 84,
+ "latency_s": 1.187
+}

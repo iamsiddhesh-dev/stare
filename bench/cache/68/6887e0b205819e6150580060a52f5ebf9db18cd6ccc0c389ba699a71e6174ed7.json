@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about procedural unfairness and lack of proper notification regarding the court hearing concerning his contact rights.\",\n    \"8\": \"The decision-making process regarding the total denial of contact between the applicant and his son failed to strike a fair balance and protect his family life rights.\"\n  }\n}",
+ "prompt_tokens": 6377,
+ "completion_tokens": 111,
+ "latency_s": 1.375
+}

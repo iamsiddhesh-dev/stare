@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant received a fair trial with adequate legal representation and due process guarantees throughout the proceedings.\"\n  }\n}",
+ "prompt_tokens": 5193,
+ "completion_tokens": 59,
+ "latency_s": 1.016
+}

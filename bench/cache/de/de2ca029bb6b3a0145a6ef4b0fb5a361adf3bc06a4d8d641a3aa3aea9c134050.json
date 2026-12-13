@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [\n    \"2\"\n  ],\n  \"rationale\": {\n    \"2\": \"The Court examined the effectiveness of the investigation into the death of the applicant's husband on board a ship, finding shortcomings in the authorities' handling of the inquiry into potential occupational hazards and causes of death.\"\n  }\n}",
+ "prompt_tokens": 4249,
+ "completion_tokens": 90,
+ "latency_s": 1.437
+}

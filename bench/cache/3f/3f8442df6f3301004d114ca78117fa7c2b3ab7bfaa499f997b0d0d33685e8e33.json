@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\", \"6\"], \"rationale\": {\"3\": \"The applicant was subjected to pressure and confession extraction while held in administrative detention.\", \"5\": \"The applicant's detention under the guise of administrative offences was used to circumvent procedural safeguards for a criminal suspect.\", \"6\": \"The length of the criminal proceedings was excessive and the fairness of the trial was compromised by the use of evidence obtained under duress.\"}}",
+ "prompt_tokens": 1826,
+ "completion_tokens": 106,
+ "latency_s": 2.234
+}

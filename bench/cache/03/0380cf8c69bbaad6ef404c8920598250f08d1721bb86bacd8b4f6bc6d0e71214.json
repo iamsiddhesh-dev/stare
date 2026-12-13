@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"7\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness of the contempt of court proceedings and the alleged lack of clarity in the legal test applied, but the Court found no violation of the right to a fair trial.\",\n    \"7\": \"The applicant raised issues concerning the principle of legality (nullum crimen sine lege) regarding the reformulation of the offense of contempt of court, but the Court found no violation of Article 7.\"\n  }\n}",
+ "prompt_tokens": 5829,
+ "completion_tokens": 128,
+ "latency_s": 2.359
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The decision-making process regarding the placement of the child and the refusal to place him with the family network interfered with the applicant's right to respect for family life under Article 8.\"\n  }\n}",
+ "prompt_tokens": 4599,
+ "completion_tokens": 87,
+ "latency_s": 1.125
+}

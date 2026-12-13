@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"8\", \"14\"], \"violated\": [\"3\", \"8\", \"14\"], \"rationale\": {\"3\": \"The State failed to provide effective protection and investigation into racially motivated threats and intimidation amounting to degrading treatment.\", \"8\": \"The authorities failed to secure the applicant's right to respect for her home and private life against serious racial harassment by private individuals.\", \"14\": \"The authorities failed to investigate the possible discriminatory, racist motives behind the threats directed at the Roma applicant.\"}}",
+ "prompt_tokens": 2796,
+ "completion_tokens": 112,
+ "latency_s": 1.61
+}

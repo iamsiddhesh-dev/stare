@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"7\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness of the contempt of court proceedings and the alleged retrospective application of a new legal test for contempt.\",\n    \"7\": \"Although Article 7 is not in the standard list, the applicant argued that the reformulation of the offence of contempt breached the principle of legality (nullum crimen sine lege); however, Article 7 is not listed in the prompt's allowed vocabulary, so this is assessed under Article 6 or dismissed as inadmissible.\"\n  }\n}",
+ "prompt_tokens": 4995,
+ "completion_tokens": 140,
+ "latency_s": 2.203
+}

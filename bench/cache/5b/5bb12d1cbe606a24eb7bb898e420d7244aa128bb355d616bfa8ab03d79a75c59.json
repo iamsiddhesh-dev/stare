@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the length of the enforcement proceedings, but the State cannot be held entirely responsible given the debtors' lack of assets and the applicant's own conduct.\",\n    \"P1-1\": \"The applicant complained about the non-enforcement of a final domestic judgment awarding him damages, but the authorities made continuous efforts to enforce it despite the debtors' evasive actions.\"\n  }\n}",
+ "prompt_tokens": 1867,
+ "completion_tokens": 127,
+ "latency_s": 1.781
+}

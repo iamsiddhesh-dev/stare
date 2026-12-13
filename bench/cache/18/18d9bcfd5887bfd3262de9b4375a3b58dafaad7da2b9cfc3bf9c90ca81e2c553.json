@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant suffered from severe diabetes and did not receive adequate medical care and supervision in detention, which amounted to degrading treatment.\",\n    \"5\": \"The applicant's pre-trial detention lasted for an unreasonably long period and was extended on grounds that were not sufficient.\",\n    \"6\": \"The applicant complained about the fairness of proceedings, including the lack of impartiality of a judge and issues with legal representation during detention hearings.\"\n  }\n}",
+ "prompt_tokens": 4021,
+ "completion_tokens": 150,
+ "latency_s": 1.016
+}

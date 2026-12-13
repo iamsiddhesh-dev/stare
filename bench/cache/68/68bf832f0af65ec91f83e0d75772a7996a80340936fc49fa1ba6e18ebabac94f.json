@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"5\"], \"rationale\": {\"3\": \"The applicant complained about conditions and treatment during detention, but the Court did not find a violation of Article 3.\", \"5\": \"The applicant's detention was prolonged improperly, making its continuation arbitrary and unlawful under Article 5.\"}}",
+ "prompt_tokens": 3850,
+ "completion_tokens": 73,
+ "latency_s": 2.438
+}

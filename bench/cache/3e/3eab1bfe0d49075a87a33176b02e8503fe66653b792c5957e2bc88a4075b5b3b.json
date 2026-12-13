@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The domestic courts restricted the first applicant's parental authority and prevented him from living with his daughter primarily based on his past institutionalisation and mental disability, without giving sufficient weight to his efforts to establish a family life or exploring less drastic measures.\"\n  }\n}",
+ "prompt_tokens": 3985,
+ "completion_tokens": 97,
+ "latency_s": 1.797
+}

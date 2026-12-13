@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The applicant's criminal conviction and order to pay damages for statements made in a press interview regarding corruption in the prosecution service violated his freedom of expression.\"}}",
+ "prompt_tokens": 5423,
+ "completion_tokens": 56,
+ "latency_s": 1.25
+}

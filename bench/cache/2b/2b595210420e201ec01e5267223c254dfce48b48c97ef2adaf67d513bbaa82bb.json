@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant complained about inadequate medical care and detention conditions in prison, which reached the threshold of degrading treatment.\"}}",
+ "prompt_tokens": 3433,
+ "completion_tokens": 44,
+ "latency_s": 0.719
+}

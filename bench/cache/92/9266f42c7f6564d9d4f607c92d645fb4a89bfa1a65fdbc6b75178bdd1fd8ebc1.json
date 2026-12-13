@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant was denied compensation for unlawful detention on the ground that he was eventually convicted, in breach of the right to liberty and security.\",\n    \"6\": \"The appeal proceedings concerning his compensation claim were conducted in his absence and without proper attendance safeguards, violating the fairness requirements.\"\n  }\n}",
+ "prompt_tokens": 2442,
+ "completion_tokens": 115,
+ "latency_s": 1.313
+}

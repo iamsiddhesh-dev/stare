@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The length of the civil proceedings concerning the applicant's dismissal and the fairness of the judicial process were examined under the right to a fair trial.\"}}",
+ "prompt_tokens": 2183,
+ "completion_tokens": 52,
+ "latency_s": 0.812
+}

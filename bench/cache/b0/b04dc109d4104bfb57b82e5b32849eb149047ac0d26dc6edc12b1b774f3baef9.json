@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\"], \"violated\": [\"2\"], \"rationale\": {\"2\": \"The Court examined the circumstances surrounding the fatal shooting of the applicants' relative by military personnel and found a violation of the right to life due to the use of lethal force and the lack of an effective investigation.\", \"3\": \"The complaint under Article 3 concerned the injuries and alleged ill-treatment during the incident, which the Court assessed alongside Article 2.\", \"5\": \"The complaint concerned the detention on remand of the tenth applicant after the incident.\"}}",
+ "prompt_tokens": 4136,
+ "completion_tokens": 120,
+ "latency_s": 1.891
+}

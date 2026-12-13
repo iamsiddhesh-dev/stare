@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"11\"], \"violated\": [\"5\", \"6\", \"11\"], \"rationale\": {\"5\": \"The applicants were arrested and subjected to administrative detention following their participation in demonstrations.\", \"6\": \"The court proceedings lacked fairness, notably regarding the denial of legal assistance and public hearings.\", \"11\": \"The applicants' peaceful participation in opposition demonstrations was disrupted by police dispersal and subsequent convictions.\"}}",
+ "prompt_tokens": 3762,
+ "completion_tokens": 95,
+ "latency_s": 1.234
+}

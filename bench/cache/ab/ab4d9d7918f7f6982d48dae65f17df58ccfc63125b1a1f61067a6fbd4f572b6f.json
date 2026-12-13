@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The case concerns the removal and retention of children by one parent to another country and the failure of authorities to protect the applicant's right to respect for his family life.\"}}",
+ "prompt_tokens": 5274,
+ "completion_tokens": 57,
+ "latency_s": 1.328
+}

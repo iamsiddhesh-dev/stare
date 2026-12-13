@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\"],\n  \"violated\": [\"3\", \"5\"],\n  \"rationale\": {\n    \"3\": \"The applicant raised arguable claims of ill-treatment by the police during apprehension and inadequate conditions of detention in the SIZO.\",\n    \"5\": \"The applicant's pre-trial detention was extended without sufficient reasons and he faced delays and lack of effective review regarding his detention.\"\n  }\n}",
+ "prompt_tokens": 6395,
+ "completion_tokens": 102,
+ "latency_s": 1.391
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The Court of Cassation examined a second appeal on points of law despite having previously dismissed one, violating the principle of legal certainty and Article 6.\", \"P1-1\": \"The quashing of the final judgment deprived the applicant of their property rights, violating Article 1 of Protocol No. 1.\"}}",
+ "prompt_tokens": 3394,
+ "completion_tokens": 98,
+ "latency_s": 1.219
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"P1-1\": \"The lengthy delay in paying compensation for nationalized property violated the applicants' right to the peaceful enjoyment of their possessions.\"}}",
+ "prompt_tokens": 2550,
+ "completion_tokens": 55,
+ "latency_s": 3.203
+}

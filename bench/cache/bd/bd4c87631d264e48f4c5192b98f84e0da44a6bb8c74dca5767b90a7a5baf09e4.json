@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicants' son died of asphyxiation resulting from neck compression and physical restraint used by prison officers, and the State failed to protect his right to life.\",\n    \"3\": \"The circumstances of the forceful physical restraint and the resulting death in custody also raise issues regarding ill-treatment and the use of excessive force by state agents.\"\n  }\n}",
+ "prompt_tokens": 4201,
+ "completion_tokens": 122,
+ "latency_s": 1.219
+}

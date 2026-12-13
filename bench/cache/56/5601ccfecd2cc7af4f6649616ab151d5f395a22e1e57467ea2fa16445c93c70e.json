@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"14\"], \"violated\": [\"3\", \"14\"], \"rationale\": {\"3\": \"The authorities failed to effectively investigate racially motivated threats and ill-treatment directed at the applicant.\", \"14\": \"The ineffective investigation and authorities' failure to address the racial motivation behind the threats violated Article 14 taken in conjunction with Article 3.\"}}",
+ "prompt_tokens": 3965,
+ "completion_tokens": 82,
+ "latency_s": 1.016
+}

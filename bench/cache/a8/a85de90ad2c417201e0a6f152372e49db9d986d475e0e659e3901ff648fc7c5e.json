@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to physical violence and ill-treatment by police officers to extract a confession, and the authorities failed to conduct an effective investigation into her allegations.\",\n    \"5\": \"The applicant was detained on multiple occasions without formal records being drawn up, amounting to unacknowledged detention contrary to Article 5.\"\n  }\n}",
+ "prompt_tokens": 4579,
+ "completion_tokens": 123,
+ "latency_s": 1.015
+}

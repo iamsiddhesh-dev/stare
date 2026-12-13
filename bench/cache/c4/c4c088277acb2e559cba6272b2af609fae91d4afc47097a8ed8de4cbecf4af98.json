@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness of criminal proceedings and the use of evidence, but the core issue was the interception of his communications.\",\n    \"8\": \"The interception and recording of the applicant's telephone conversations, including those with his defence counsel, constituted an interference with his right to respect for private life and correspondence that was not justified under the Convention.\"\n  }\n}",
+ "prompt_tokens": 3700,
+ "completion_tokens": 126,
+ "latency_s": 1.203
+}

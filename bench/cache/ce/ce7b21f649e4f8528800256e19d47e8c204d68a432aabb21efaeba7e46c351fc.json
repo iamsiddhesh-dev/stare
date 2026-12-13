@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant was detained in a psychiatric hospital without a timely court order exceeding the statutory 48-hour limit.\", \"6\": \"The domestic court held the hearing in camera against the applicant's explicit objection, violating the right to a public hearing.\"}}",
+ "prompt_tokens": 4667,
+ "completion_tokens": 80,
+ "latency_s": 1.406
+}

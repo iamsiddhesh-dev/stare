@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The applicant complained about the lack of respect for his family life regarding the child abduction and custody/contact proceedings.\"\n  }\n}",
+ "prompt_tokens": 4983,
+ "completion_tokens": 63,
+ "latency_s": 1.25
+}

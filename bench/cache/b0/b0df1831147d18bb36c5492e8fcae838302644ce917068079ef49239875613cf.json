@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The case concerns child abduction proceedings under the Hague Convention, which directly engage the applicant's right to respect for family life under Article 8.\"}}",
+ "prompt_tokens": 5364,
+ "completion_tokens": 52,
+ "latency_s": 0.75
+}

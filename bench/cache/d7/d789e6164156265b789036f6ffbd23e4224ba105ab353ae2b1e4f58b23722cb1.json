@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The length of the enforcement proceedings and the failure to execute a final judicial decision breached the right to a fair trial.\", \"P1-1\": \"The prolonged non-enforcement of a final court judgment ordering the payment of salary arrears infringed the applicants' right to the peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 2132,
+ "completion_tokens": 94,
+ "latency_s": 0.891
+}

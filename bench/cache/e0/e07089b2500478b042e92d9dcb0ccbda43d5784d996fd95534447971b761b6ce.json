@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The Court examined whether the refusal of family reunification interfered with the applicants' right to respect for family life, but found it justified under the Convention.\",\n    \"14\": \"The applicants complained of indirect discrimination in the application of the attachment requirement, which the domestic courts and the Convention framework found to be objectively justified and proportionate.\"\n  }\n}",
+ "prompt_tokens": 5307,
+ "completion_tokens": 113,
+ "latency_s": 1.36
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The Court found a violation of Article 3 on account of the lack of an effective investigation into the applicant's allegations of police ill-treatment and the poor conditions of detention in the correctional facilities.\",\n    \"5\": \"The Court found a violation of Article 3 in conjunction with Article 5 regarding the uncertainty and lack of an official record surrounding the exact date and time of the applicant's initial deprivation of liberty.\"\n  }\n}",
+ "prompt_tokens": 1280,
+ "completion_tokens": 145,
+ "latency_s": 1.375
+}

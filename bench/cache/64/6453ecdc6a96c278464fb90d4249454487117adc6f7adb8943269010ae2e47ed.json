@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The quashing of the applicant's final acquittal by way of supervisory review violated the principle of legal certainty and Article 6 of the Convention.\"\n  }\n}",
+ "prompt_tokens": 893,
+ "completion_tokens": 78,
+ "latency_s": 0.781
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"4\"], \"violated\": [], \"rationale\": {\"3\": \"The applicants raised complaints concerning their treatment during the border crossing and immediate return to Morocco.\", \"4\": \"No such article exists in the ECHR.\"}}",
+ "prompt_tokens": 2854,
+ "completion_tokens": 54,
+ "latency_s": 1.032
+}

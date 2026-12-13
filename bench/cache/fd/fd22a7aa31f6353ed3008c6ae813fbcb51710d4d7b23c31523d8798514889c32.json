@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\", \"P1-1\"], \"violated\": [\"2\", \"3\", \"5\", \"P1-1\"], \"rationale\": {\"2\": \"The state agents used lethal force, shooting one person dead and wounding the applicants.\", \"3\": \"The applicants were subjected to gunfire, injured, blindfolded, and detained, amounting to inhuman and degrading treatment, and the state failed to properly investigate.\", \"5\": \"The applicants were arbitrarily arrested and detained by military servicemen without legal safeguards.\", \"P1-1\": \"The applicants' cattle was seized and destroyed by federal servicemen without compensation.\"}}",
+ "prompt_tokens": 5532,
+ "completion_tokens": 136,
+ "latency_s": 1.032
+}

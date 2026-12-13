@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The domestic courts duly balanced the relevant interests and provided sufficient reasons for not placing the child with the grandparents, staying within their margin of appreciation under Article 8.\"\n  }\n}",
+ "prompt_tokens": 5423,
+ "completion_tokens": 73,
+ "latency_s": 1.25
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's pre-trial detention was subjected to complex manipulations of joining and disjoining charges, resulting in periods of detention not properly accounted for or justified under lawful procedures.\",\n    \"6\": \"The criminal proceedings suffered from excessive length, repeated remittals, and the use of statements obtained without legal assistance during the initial stages of the investigation.\"\n  }\n}",
+ "prompt_tokens": 4726,
+ "completion_tokens": 130,
+ "latency_s": 1.094
+}

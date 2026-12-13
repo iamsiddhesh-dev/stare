@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The applicants were subjected to inadequate conditions of detention in remand prison IZ-47/1.\",\n    \"5\": \"The applicants' pre-trial detention was excessively long and prolonged without sufficient reasons.\",\n    \"6\": \"The applicants suffered from a lack of fairness in the criminal proceedings, including issues with the composition of the bench, restriction of defence rights, and holding parts of the trial in a remand prison.\"\n  }\n}",
+ "prompt_tokens": 5001,
+ "completion_tokens": 134,
+ "latency_s": 0.984
+}

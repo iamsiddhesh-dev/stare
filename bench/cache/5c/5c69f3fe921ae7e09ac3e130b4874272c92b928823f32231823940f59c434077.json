@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant was subjected to inadequate medical care and detention conditions that failed to respect his serious health needs, notably following a stroke and brain surgery.\"}}",
+ "prompt_tokens": 2489,
+ "completion_tokens": 51,
+ "latency_s": 1.828
+}
