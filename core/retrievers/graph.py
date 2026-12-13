@@ -305,6 +305,49 @@ def predict_from(cands: list[Candidate], violated_threshold: float = 0.5) -> dic
     return {"b": sorted(alleged, key=LABELS.index), "a": sorted(violated, key=LABELS.index)}
 
 
+def evidence_table(paths: Paths, params: dict[str, Any]) -> list[dict[str, Any]]:
+    """One row per label article (all 10, also those no seed alleged): the graph's evidence in
+    numbers, with no verdict. Shown to the model (``show="table"``) and to the user (P5)."""
+    p = {**DEFAULTS, **params}
+    nodes = article_nodes()
+    seeds = paths.seeds[: p["k_seeds"]]
+    weights = {c: max(s, 1e-6) ** p["sim_power"] for c, s in seeds}
+    total = sum(weights.values())
+    concepts = defaultdict(list)
+    for route in paths.concepts:
+        if route["lift"] > 1:
+            concepts[route["article"]].append(route)
+    rows = []
+    for a in LABELS:
+        backers = [c for c, _ in seeds if a in paths.alleges.get(c, [])]
+        share = sum(weights[c] for c in backers) / total
+        prior = nodes[a]["prior_b"]
+        top = sorted(concepts[a], key=lambda r: -r["lift"])[:2]
+        rows.append(
+            {
+                "article": a,
+                "title": TITLES[a],
+                "similar_alleging": len(backers),
+                "seeds": len(seeds),
+                "share_alleged": round(share, 4),
+                "prior": round(prior, 4),
+                "lift": round(share / prior, 3),
+                "violated_among_them": sum(a in paths.violates.get(c, []) for c in backers),
+                "concepts": [{"concept": r["concept"], "lift": r["lift"]} for r in top],
+                "evidence": [case_eid(c) for c in sorted(backers, key=lambda c: -weights[c])[:3]]
+                + sorted({r["source"] for r in top if r.get("source")}),
+            }
+        )
+    return rows
+
+
+TABLE_GUIDANCE = (
+    "\nThe table counts how often similar past cases raised each article, next to how often all "
+    "past cases raise it (a ratio above 1 means more often than usual). Counts are evidence, not "
+    "answers: include an article only if the facts of THIS case show a complaint under it."
+)
+
+
 GUIDANCE = (
     "\nThe graph support is corrected for how common each article is: Article 6 is alleged in "
     "most past cases, so it needs more similar cases behind it than a rare article does. Decide "
@@ -323,11 +366,15 @@ class GraphRAG:
         snippet_chars: int = 500,
         max_candidates: int = 6,
         show: str = "all",
+        k_articles: int = 0,
         **params,
     ):
-        if show not in ("all", "strong"):
+        if show not in ("all", "strong", "table"):
             raise ValueError(f"unknown show {show!r}")
-        self.show = show  # "all": strong, moderate and weak with lift >= 1; "strong": score >= 1
+        # "all": strong, moderate and weak (lift >= 1) candidates; "strong": score >= 1 only;
+        # "table": an evidence table for all 10 articles, no verdict (docs/adr/0011)
+        self.show = show
+        self.k_articles = k_articles  # Convention paragraphs, as rag shows them (0 = none)
         self.params = {**DEFAULTS, **params}
         self.k_cases = k_cases
         self.snippet_chars = snippet_chars
@@ -339,6 +386,8 @@ class GraphRAG:
         return paths, score(paths, self.params)
 
     def context(self, facts: Sequence[str]) -> tuple[str, dict[str, Any]]:
+        if self.show == "table":
+            return self._table_context(facts)
         paths, cands = self.run(facts)
         lines = [
             "CANDIDATE ARTICLES FROM THE LEGAL GRAPH (9,000 past judgments linked to the "
@@ -369,6 +418,65 @@ class GraphRAG:
         info = {
             "neighbours": [[c, round(s, 4)] for c, s in paths.seeds[: self.k_cases]],
             "candidates": [c.as_dict() for c in cands],
+        }
+        return "\n".join(lines), info
+
+    def _cases_block(self, facts: Sequence[str], paths: Paths) -> list[str]:
+        if not self.k_cases:
+            return []
+        lines = [
+            "\nMOST SIMILAR PAST CASES (with the articles alleged and the articles found violated):"
+        ]
+        for n, (case_id, sim) in enumerate(paths.seeds[: self.k_cases], start=1):
+            alleged = ", ".join(sorted(paths.alleges[case_id], key=LABELS.index)) or "none"
+            violated = ", ".join(sorted(paths.violates[case_id], key=LABELS.index)) or "none"
+            lines.append(
+                f"Case {n} (case:{case_id}, similarity {sim:.2f}): alleged: {alleged} | "
+                f"found violated: {violated}"
+            )
+            if self.snippet_chars:
+                lines.append(f'  Excerpt: "{best_paragraph(facts, case_id)[: self.snippet_chars]}"')
+        return lines
+
+    def _table_context(self, facts: Sequence[str]) -> tuple[str, dict[str, Any]]:
+        paths, cands = self.run(facts)
+        rows = evidence_table(paths, self.params)
+        k = rows[0]["seeds"] if rows else self.params["k_seeds"]
+        lines = [
+            "EVIDENCE FROM THE LEGAL GRAPH (9,000 past judgments). For each article: how many of "
+            f"the {k} most similar past cases alleged it, how often all past cases allege it, "
+            "and Convention concepts found in these facts.",
+            "| article | similar cases alleging it | all past cases | ratio | found violated in "
+            "| concepts in the facts |",
+            "|---|---|---|---|---|---|",
+        ]
+        for r in rows:
+            concepts = ", ".join(f'"{c["concept"]}"' for c in r["concepts"]) or "-"
+            lines.append(
+                f"| {r['article']} ({r['title']}) | {r['similar_alleging']} of {r['seeds']} "
+                f"({r['share_alleged']:.0%}) | {r['prior']:.0%} | {r['lift']:.1f}x "
+                f"| {r['violated_among_them']} | {concepts} |"
+            )
+        for a in sorted(paths.accessory):
+            lines.append(
+                f"Rule from the Convention text: Article {a} only applies together "
+                "with another Convention right."
+            )
+        lines += self._cases_block(facts, paths)
+        articles = []
+        if self.k_articles:
+            articles = self.retriever.articles(self.retriever.query_vectors(facts), self.k_articles)
+            lines.append("\nRELEVANT CONVENTION TEXT:")
+            for chunk in articles:
+                lines.append(
+                    f"Article {chunk['article']} ({TITLES[chunk['article']]}): {chunk['text']}"
+                )
+        lines.append(TABLE_GUIDANCE)
+        info = {
+            "neighbours": [[c, round(s, 4)] for c, s in paths.seeds[: self.k_cases]],
+            "candidates": [c.as_dict() for c in cands],
+            "evidence_table": rows,
+            "articles": [c["id"] for c in articles],
         }
         return "\n".join(lines), info
 
