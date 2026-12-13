@@ -20,6 +20,13 @@ followed the graph's candidate list too closely: most of its false positives wer
 candidates and most of its misses were articles left off the list. Lesson: give the model
 evidence, not verdicts, unless the verdicts are better than the model.
 
+We then tried that lesson as a prompt (an evidence table for all 10 articles, no verdicts) and
+it did worse, so it stays in the UI for people, not in the prompt for the model. Where the graph
+clearly wins is time: on 33 dated questions built from the official Protocol texts, reading each
+rule "as of" the question's date gets 100%, while retrieval over the same texts gets 64%,
+because the current Convention text says "four months" even for a 2019 decision. (That check is
+our own and the graph's rules come from the same clauses, so it shows the idea, not a benchmark.)
+
 **Hard problem.** Our first rebuild was not idempotent: two steps wrote the same edges with
 different properties, and SelfGraph keeps a new revision each time. Fix: one writer per edge,
 written once with its final properties, and counts that look only at current edges.
@@ -31,3 +38,6 @@ written once with its final properties, and counts that look only at current edg
   appears in 70% of neighbours; a 5% article in 40% of neighbours is strong evidence.
 - Why did the Article 14 rule hurt? In the 10-label data, Article 14 is often paired with an
   article outside the label set, so "never alone" is false in this label space.
+- What is valid time, and why store it? The date a rule applied in the world (here, the
+  Protocols' entry-into-force dates). Stored on each edge, a read "as of 2021-08-01" returns the
+  rule in force then; text retrieval only ever sees the latest wording.
