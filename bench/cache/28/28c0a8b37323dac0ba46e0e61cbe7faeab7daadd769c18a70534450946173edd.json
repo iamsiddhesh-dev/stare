@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"10\", \"11\"], \"violated\": [\"5\", \"6\", \"11\"], \"rationale\": {\"5\": \"The applicants were arbitrarily arrested and detained by police during peaceful solo demonstrations.\", \"6\": \"The administrative proceedings lacked fairness, notably regarding notification and hearings.\", \"10\": \"The freedom of expression complaints are absorbed by the examination under Article 11.\", \"11\": \"The arrests, convictions, and disproportionate sanctions for participating in public events violated freedom of peaceful assembly.\"}}",
+ "prompt_tokens": 5500,
+ "completion_tokens": 117,
+ "latency_s": 1.875
+}

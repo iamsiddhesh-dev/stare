@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was not properly notified of the court hearing and was unable to participate, rendering the proceedings unfair.\",\n    \"8\": \"The total denial of contact rights and the decision-making process regarding the applicant's relationship with his son failed to respect his family life.\"\n  }\n}",
+ "prompt_tokens": 5830,
+ "completion_tokens": 114,
+ "latency_s": 1.016
+}

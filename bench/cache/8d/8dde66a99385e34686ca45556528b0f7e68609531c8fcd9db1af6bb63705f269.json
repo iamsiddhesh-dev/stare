@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [\n    \"10\"\n  ],\n  \"rationale\": {\n    \"10\": \"The applicant's conviction for insulting his colleagues in a newspaper interview interfered with his freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 4402,
+ "completion_tokens": 72,
+ "latency_s": 1.219
+}

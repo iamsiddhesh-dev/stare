@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicants were subjected to collective expulsion and potential ill-treatment upon being returned to Morocco without examination of their personal circumstances.\", \"5\": \"The summary return of the applicants without any legal process or access to judicial review violated their right to liberty and security.\"}}",
+ "prompt_tokens": 2563,
+ "completion_tokens": 80,
+ "latency_s": 1.234
+}

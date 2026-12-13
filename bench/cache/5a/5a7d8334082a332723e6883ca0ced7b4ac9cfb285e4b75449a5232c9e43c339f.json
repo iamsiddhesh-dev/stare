@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The applicant complained that the decision not to place her younger son in foster care with his maternal grandparents breached her right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 5032,
+ "completion_tokens": 69,
+ "latency_s": 1.188
+}

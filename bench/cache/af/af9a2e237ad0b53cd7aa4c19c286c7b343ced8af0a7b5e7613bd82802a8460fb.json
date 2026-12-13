@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"6\": \"The applicant company complained about the length and fairness of the administrative proceedings.\", \"P1-1\": \"The confiscation of the market value of the collected scrap iron and the fine imposed due to administrative delays interfered with the applicant company's peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 3837,
+ "completion_tokens": 85,
+ "latency_s": 1.125
+}

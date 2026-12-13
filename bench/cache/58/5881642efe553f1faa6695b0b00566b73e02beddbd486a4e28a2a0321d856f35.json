@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n     \"5\": \"The applicant complained about the lawfulness and length of his pre-trial detention following his arrest for abuse of power.\"\n  }\n}",
+ "prompt_tokens": 5814,
+ "completion_tokens": 60,
+ "latency_s": 0.938
+}
