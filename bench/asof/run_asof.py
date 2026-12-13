@@ -196,8 +196,9 @@ def main() -> None:
     (RESULTS / "asof_preds.jsonl").write_text(
         "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8"
     )
-    with (RESULTS / "asof_runs.jsonl").open("a", encoding="utf-8") as f:
-        f.write(json.dumps(record) + "\n")
+    if not args.offline:  # an offline replay reproduces a logged run; it is not a new run
+        with (RESULTS / "asof_runs.jsonl").open("a", encoding="utf-8") as f:
+            f.write(json.dumps(record) + "\n")
     lines = [
         "# As-of check: graph vs vector RAG (our own supplementary check, not an official "
         "benchmark)",

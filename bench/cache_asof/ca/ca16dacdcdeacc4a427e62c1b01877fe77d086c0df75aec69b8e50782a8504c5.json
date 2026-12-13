@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"no\", \"reason\": \"Protocol No. 15 removed the parties' right to object to relinquishment, and this change was in force by 6 June 2022.\"}",
+ "prompt_tokens": 682,
+ "completion_tokens": 44,
+ "latency_s": 0.875
+}

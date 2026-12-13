@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"the Convention does not bar rejecting it on that ground\", \"reason\": \"Protocol No. 15, which entered into force before 2 February 2023, removed the requirement that a case must have been duly considered by a domestic tribunal to be rejected for lack of significant disadvantage.\"}",
+ "prompt_tokens": 1059,
+ "completion_tokens": 65,
+ "latency_s": 0.657
+}

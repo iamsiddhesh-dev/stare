@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"four months\", \"reason\": \"As of 2024-03-15, the time limit for lodging an application under Article 35 § 1 is four months following the entry into force of Protocol No. 15.\"}",
+ "prompt_tokens": 680,
+ "completion_tokens": 57,
+ "latency_s": 0.937
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"six months\", \"reason\": \"Protocol 15, which reduces the time limit to four months, had not yet entered into force for the relevant period as it required ratification by all parties, and the six-month rule remained the standard.\"}",
+ "prompt_tokens": 660,
+ "completion_tokens": 54,
+ "latency_s": 1.25
+}

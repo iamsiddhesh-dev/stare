@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"four months\", \"reason\": \"Article 35 § 1 of the Convention, as amended by Protocol No. 15, stipulates a four-month time limit for lodging an application.\"}",
+ "prompt_tokens": 979,
+ "completion_tokens": 45,
+ "latency_s": 0.891
+}

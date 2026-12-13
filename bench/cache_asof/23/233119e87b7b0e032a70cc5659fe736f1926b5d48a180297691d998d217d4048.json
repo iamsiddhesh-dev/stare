@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"yes\", \"reason\": \"Protocol No. 14 entered into force on 1 June 2010, but the new admissibility criterion was already applicable to pending applications under the transitional provisions of Article 20.\"}",
+ "prompt_tokens": 1224,
+ "completion_tokens": 51,
+ "latency_s": 1.016
+}

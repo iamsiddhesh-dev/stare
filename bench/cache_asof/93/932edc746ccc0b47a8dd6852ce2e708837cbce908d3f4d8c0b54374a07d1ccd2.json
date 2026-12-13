@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"candidates must be less than 65 years of age when the list is requested\", \"reason\": \"Protocol 15 amended the Convention to require candidates to be under 65 at the time the list is requested and removed the age-70 limit for judges.\"}",
+ "prompt_tokens": 698,
+ "completion_tokens": 60,
+ "latency_s": 1.203
+}

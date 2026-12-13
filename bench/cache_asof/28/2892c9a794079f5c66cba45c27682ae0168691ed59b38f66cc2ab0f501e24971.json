@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"the term of office expires when the judge reaches the age of 70\", \"reason\": \"Protocol No. 15, which introduced the age limit for candidates, entered into force on 1 August 2021, meaning it did not apply to the list submitted in 2018.\"}",
+ "prompt_tokens": 965,
+ "completion_tokens": 69,
+ "latency_s": 1.172
+}

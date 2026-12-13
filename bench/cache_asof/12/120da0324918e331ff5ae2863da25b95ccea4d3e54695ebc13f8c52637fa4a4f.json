@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"four months\", \"reason\": \"As of 1 February 2022, the time limit for lodging an application with the Court was reduced from six months to four months.\"}",
+ "prompt_tokens": 679,
+ "completion_tokens": 42,
+ "latency_s": 6.094
+}

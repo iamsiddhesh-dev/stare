@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"the Convention bars rejecting it on that ground\", \"reason\": \"On 1 June 2008, Protocol No. 14 was not yet in force, but even if it were, the text at that time included the proviso that a case could not be rejected on the significant disadvantage ground if it had not been duly considered by a domestic tribunal.\"}",
+ "prompt_tokens": 1134,
+ "completion_tokens": 78,
+ "latency_s": 1.141
+}

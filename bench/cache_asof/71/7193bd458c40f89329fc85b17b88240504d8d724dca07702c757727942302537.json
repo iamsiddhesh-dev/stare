@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"the Convention bars rejecting it on that ground\", \"reason\": \"Article 35 § 3(b) explicitly prohibits rejecting an application for lack of significant disadvantage if the case was not duly considered by a domestic tribunal.\"}",
+ "prompt_tokens": 602,
+ "completion_tokens": 50,
+ "latency_s": 1.156
+}
