@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"no\", \"reason\": \"Protocol No. 14, which introduced the significant disadvantage criterion, did not enter into force until 1 June 2010.\"}",
+ "prompt_tokens": 508,
+ "completion_tokens": 40,
+ "latency_s": 0.969
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"yes\", \"reason\": \"Article 35 § 3(b), which allows for inadmissibility due to lack of significant disadvantage, entered into force on 1 June 2010 via Protocol No. 14.\"}",
+ "prompt_tokens": 573,
+ "completion_tokens": 54,
+ "latency_s": 0.813
+}

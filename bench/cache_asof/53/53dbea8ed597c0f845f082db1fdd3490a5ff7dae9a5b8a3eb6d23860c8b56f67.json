@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"yes\", \"reason\": \"Article 35 § 3(b) of the Convention, as amended by Protocol No. 14, allows the Court to declare an application inadmissible if the applicant has not suffered a significant disadvantage.\"}",
+ "prompt_tokens": 572,
+ "completion_tokens": 53,
+ "latency_s": 2.312
+}

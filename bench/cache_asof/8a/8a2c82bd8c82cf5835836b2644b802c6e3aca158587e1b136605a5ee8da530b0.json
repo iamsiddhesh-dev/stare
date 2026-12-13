@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"yes\", \"reason\": \"Protocol No. 15 had not yet entered into force on 20 January 2015, meaning the original Article 30 of the Convention, which allowed parties to object to relinquishment, was still in effect.\"}",
+ "prompt_tokens": 863,
+ "completion_tokens": 59,
+ "latency_s": 5.813
+}

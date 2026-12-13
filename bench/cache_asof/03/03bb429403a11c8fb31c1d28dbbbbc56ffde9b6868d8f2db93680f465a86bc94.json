@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"candidates must be less than 65 years of age when the list is requested\", \"reason\": \"Protocol No. 15, which entered into force on 1 August 2021, introduced the age limit for candidates in Article 21, paragraph 2, and applies to lists submitted after its entry into force.\"}",
+ "prompt_tokens": 965,
+ "completion_tokens": 74,
+ "latency_s": 1.64
+}

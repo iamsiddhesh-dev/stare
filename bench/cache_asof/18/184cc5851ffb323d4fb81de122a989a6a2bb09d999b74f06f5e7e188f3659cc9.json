@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"no\", \"reason\": \"Protocol No. 15, which entered into force on 1 August 2021, removed the right of parties to object to relinquishment, and the transitional provision in Article 8(2) does not preserve the right to object for cases where no objection was made prior to the entry into force.\"}",
+ "prompt_tokens": 863,
+ "completion_tokens": 75,
+ "latency_s": 0.907
+}

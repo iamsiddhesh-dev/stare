@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"yes\", \"reason\": \"Under Article 30 of the Convention as in force on 10 October 2003, a party to the case has the right to object to the relinquishment of jurisdiction by a Chamber to the Grand Chamber.\"}",
+ "prompt_tokens": 510,
+ "completion_tokens": 57,
+ "latency_s": 0.969
+}

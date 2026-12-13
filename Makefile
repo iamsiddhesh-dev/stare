@@ -1,7 +1,7 @@
 # one line per step; see the readme for the same commands without make
 COMPOSE = docker compose -f infra/docker-compose.yml
 
-.PHONY: setup up down smoke data freeze check index index-bge tune-retrieval eval eval-fresh graph graph-counts tune-graph
+.PHONY: setup up down smoke data freeze check index index-bge tune-retrieval eval eval-fresh graph graph-counts tune-graph asof
 
 setup:
 	uv sync
@@ -58,3 +58,7 @@ graph-counts:
 # llm-free tuning and ablation of the graph scoring on the 1,000 dev cases (needs make graph)
 tune-graph:
 	uv run python scripts/tune_graph.py
+
+# our own supplementary as-of check (graph vs rag, same model); replays from bench/cache_asof
+asof:
+	uv run python bench/asof/run_asof.py --offline

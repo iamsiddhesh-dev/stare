@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"yes\", \"reason\": \"Protocol No. 14 introduced the 'significant disadvantage' criterion into Article 35 § 3(b) of the Convention, which was in full force by 2019.\"}",
+ "prompt_tokens": 1113,
+ "completion_tokens": 51,
+ "latency_s": 0.906
+}

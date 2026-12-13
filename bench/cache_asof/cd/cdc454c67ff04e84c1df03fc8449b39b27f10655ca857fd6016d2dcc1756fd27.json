@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"the Convention does not bar rejecting it on that ground\", \"reason\": \"The safeguard requiring domestic consideration was deleted by Protocol No. 15, which entered into force on 1 August 2021.\"}",
+ "prompt_tokens": 709,
+ "completion_tokens": 49,
+ "latency_s": 0.953
+}

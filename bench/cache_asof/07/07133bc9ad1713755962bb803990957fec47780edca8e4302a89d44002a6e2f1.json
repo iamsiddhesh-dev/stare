@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"the Convention bars rejecting it on that ground\", \"reason\": \"On 1 June 2010, Protocol No. 14 was in force, which included the requirement that a case could not be rejected for lack of significant disadvantage if it had not been duly considered by a domestic tribunal.\"}",
+ "prompt_tokens": 1134,
+ "completion_tokens": 66,
+ "latency_s": 0.938
+}

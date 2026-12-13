@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"the term of office expires when the judge reaches the age of 70\", \"reason\": \"Article 23 of the Convention, as amended by Protocol No. 14, stipulates that the terms of office of judges shall expire when they reach the age of 70.\"}",
+ "prompt_tokens": 590,
+ "completion_tokens": 63,
+ "latency_s": 1.0
+}

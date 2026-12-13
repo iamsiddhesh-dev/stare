@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"yes\", \"reason\": \"On 10 October 2003, Article 30 of the Convention still included the right for parties to object to a Chamber's relinquishment of jurisdiction.\"}",
+ "prompt_tokens": 863,
+ "completion_tokens": 48,
+ "latency_s": 3.734
+}

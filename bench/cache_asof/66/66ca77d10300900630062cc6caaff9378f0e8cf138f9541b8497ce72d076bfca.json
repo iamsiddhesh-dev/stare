@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"the term of office expires when the judge reaches the age of 70\", \"reason\": \"As of 1 March 2012, Protocol 14 was in force, which established the age limit of 70 for the expiration of a judge's term, while the age limit for candidates was not yet part of the Convention.\"}",
+ "prompt_tokens": 1014,
+ "completion_tokens": 77,
+ "latency_s": 0.859
+}

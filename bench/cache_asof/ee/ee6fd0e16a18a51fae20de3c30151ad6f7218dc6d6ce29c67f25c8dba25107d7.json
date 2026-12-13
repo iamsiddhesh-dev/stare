@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"no\", \"reason\": \"Protocol No. 15, Article 3 removed the right of parties to object to a Chamber's relinquishment of jurisdiction to the Grand Chamber.\"}",
+ "prompt_tokens": 846,
+ "completion_tokens": 42,
+ "latency_s": 2.438
+}

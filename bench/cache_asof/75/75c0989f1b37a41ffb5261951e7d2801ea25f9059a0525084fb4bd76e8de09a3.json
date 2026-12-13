@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"answer\": \"six months\", \"reason\": \"As of 15 June 2019, Article 35 § 1 of the Convention stipulated a six-month time limit for lodging an application following the final domestic decision.\"}",
+ "prompt_tokens": 572,
+ "completion_tokens": 51,
+ "latency_s": 0.687
+}
