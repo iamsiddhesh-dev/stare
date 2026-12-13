@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The proceedings concerning the applicant's pharmacy licence application lasted for approximately twelve years, which exceeded a reasonable time.\"\n  }\n}",
+ "prompt_tokens": 1855,
+ "completion_tokens": 59,
+ "latency_s": 1.015
+}

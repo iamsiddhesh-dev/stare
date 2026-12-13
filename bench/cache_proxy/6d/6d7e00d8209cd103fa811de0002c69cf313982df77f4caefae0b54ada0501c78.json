@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was denied effective access to a court because the domestic courts declined jurisdiction and subsequently dismissed his claim as time-barred due to the delay caused by the initial court's error.\"\n  }\n}",
+ "prompt_tokens": 3333,
+ "completion_tokens": 74,
+ "latency_s": 0.907
+}

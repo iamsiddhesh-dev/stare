@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"4\",\n    \"13\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"4\",\n    \"13\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicants were subjected to ill-treatment by law-enforcement officials and denied medical assistance upon their return to Morocco.\",\n    \"4\": \"The collective expulsion of the applicants without an individual assessment of their circumstances violated the prohibition of collective expulsion of aliens.\",\n    \"13\": \"The applicants were denied an effective remedy to challenge their summary expulsion and the lack of procedural safeguards at the border.\"\n  }\n}",
+ "prompt_tokens": 2970,
+ "completion_tokens": 152,
+ "latency_s": 2.109
+}

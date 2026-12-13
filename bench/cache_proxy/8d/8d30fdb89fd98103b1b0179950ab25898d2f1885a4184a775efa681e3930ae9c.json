@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"3\": \"The applicant claims that his deportation to Iran would expose him to a real risk of ill-treatment due to his political activities and conversion to Christianity, which falls under the prohibition of inhuman or degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 5041,
+ "completion_tokens": 75,
+ "latency_s": 1.875
+}

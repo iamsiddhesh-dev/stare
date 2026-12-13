@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was denied access to a court because the domestic courts' conflicting jurisdictional rulings and the resulting delay caused his civil claim for salary arrears to be time-barred.\"\n  }\n}",
+ "prompt_tokens": 2297,
+ "completion_tokens": 82,
+ "latency_s": 5.39
+}

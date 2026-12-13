@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was denied access to a court because the administrative court declined jurisdiction after three years, leading to his subsequent civil claim being dismissed as time-barred.\",\n    \"P1-1\": \"The applicant claimed that the withholding of his salary and the subsequent inability to recover it through judicial proceedings constituted an interference with his property rights.\"\n  }\n}",
+ "prompt_tokens": 2833,
+ "completion_tokens": 110,
+ "latency_s": 1.078
+}

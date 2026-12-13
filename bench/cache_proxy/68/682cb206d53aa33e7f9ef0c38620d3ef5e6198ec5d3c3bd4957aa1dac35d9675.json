@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The detention of the applicant was rendered arbitrary and unlawful because it was made conditional upon the payment of detention expenses, which is not a valid ground for deprivation of liberty under Article 5.\",\n    \"8\": \"The deprivation of citizenship and subsequent deportation and refusal of a residence permit interfered with the applicant's private and family life, requiring an assessment of proportionality.\"\n  }\n}",
+ "prompt_tokens": 2656,
+ "completion_tokens": 127,
+ "latency_s": 1.234
+}

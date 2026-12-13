@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicants were arrested and detained in the context of peaceful demonstrations without sufficient legal basis or justification.\",\n    \"6\": \"The administrative proceedings lacked fairness due to the denial of access to counsel, the exclusion of the public, and the failure to properly examine evidence or hear defense witnesses.\",\n    \"11\": \"The dispersal of peaceful demonstrations and the subsequent detention of participants constituted an unjustified interference with the right to freedom of assembly.\"\n  }\n}",
+ "prompt_tokens": 2566,
+ "completion_tokens": 158,
+ "latency_s": 1.015
+}

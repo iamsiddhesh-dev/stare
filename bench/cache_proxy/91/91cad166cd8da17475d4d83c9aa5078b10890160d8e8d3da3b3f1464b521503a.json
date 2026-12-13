@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant was held in pre-trial detention for a significant period, and the Court examines whether the detention was justified and whether the proceedings were conducted with due diligence.\",\n    \"6\": \"The criminal proceedings against the applicant lasted for over 16 years without reaching a first-instance judgment, which exceeds the requirement of a trial within a reasonable time.\"\n  }\n}",
+ "prompt_tokens": 3743,
+ "completion_tokens": 115,
+ "latency_s": 1.578
+}

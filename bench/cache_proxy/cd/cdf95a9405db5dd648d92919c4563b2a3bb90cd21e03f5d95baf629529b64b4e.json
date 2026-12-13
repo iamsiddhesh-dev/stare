@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The case concerns the excessive length of administrative proceedings regarding the applicant's pharmacy licence application, which falls under the reasonable time requirement of Article 6.\"\n  }\n}",
+ "prompt_tokens": 2736,
+ "completion_tokens": 67,
+ "latency_s": 0.859
+}
