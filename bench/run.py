@@ -328,7 +328,7 @@ def run_suite(args: argparse.Namespace, config: dict[str, Any]) -> None:
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--system", choices=["llm_only", "rag", "knn"])
+    parser.add_argument("--system", choices=["llm_only", "rag", "knn", "graph", "graph_vote"])
     parser.add_argument(
         "--task",
         choices=["both", "ecthr_b", "ecthr_a"],

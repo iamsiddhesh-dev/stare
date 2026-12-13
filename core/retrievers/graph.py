@@ -1,0 +1,378 @@
+"""Graph retriever: candidate articles found by traversing the Stare graph in HydraDB.
+
+Per question:
+1. Seeds: the same TF-IDF neighbours the RAG baseline uses (``Retriever("tfidf").cases``),
+   only more of them (``k_seeds``); RAG's top 5 are the first 5 seeds.
+2. HydraDB traversal (Cypher over the SelfGraph namespace, see ``fetch``):
+   - precedent route  ``Case -ALLEGES/VIOLATES-> Article`` from every seed case;
+   - concept route    ``Concept -ENGAGES-> Article`` from the Convention concepts that occur in
+     the facts (concepts SelfGraph extracted from the article texts);
+   - rules            ``Article -ACCESSORY_TO-> Article`` and ``Article -CO_ALLEGED-> Article``.
+3. Scoring (``score``, plain arithmetic over the returned paths): the similarity-weighted share
+   of seeds alleging each article, divided by a threshold that grows with the article's base
+   rate (``prior_b`` on the article node), so an article every case alleges (Article 6) needs
+   more support than a rare one; plus a concept bonus and the two rules.
+
+Every candidate carries a human-readable path and evidence ids (case ids, Convention source ids):
+see ``Candidate`` below and docs/graph-output.md for the shape the API serves.
+"""
+
+import json
+import math
+from collections import defaultdict
+from collections.abc import Sequence
+from dataclasses import dataclass, field
+from functools import cache
+from typing import Any
+
+from bench.metrics import LABELS
+from core.graph import client
+from core.graph.schema import NAMESPACE, article_eid, case_eid, concept_key, label_of, phrases
+from core.prompts import TITLES
+from core.retrievers.rag import Retriever, best_paragraph
+
+# The frozen configuration, chosen LLM-free on the 800 dev cases outside the LLM sample
+# (scripts/tune_graph.py, docs/adr/0009). bench/config.yaml repeats it; config wins at run time.
+DEFAULTS = {
+    "k_seeds": 50,
+    "sim_power": 4,
+    "alpha": 0.25,
+    "threshold": 0.5,
+    "concept_weight": 0.1,
+    "co_alleged_weight": 0.0,
+    "use_rules": False,
+}
+
+
+def _sk(eid: str) -> int:
+    """SelfGraph's integer node id in HydraDB for a string entity id."""
+    from selfgraph.stores.hydradb import _sk as surrogate
+
+    return surrogate(NAMESPACE, eid)
+
+
+def _props(doc: str | None) -> dict[str, Any]:
+    if not doc:
+        return {}
+    data = json.loads(doc)
+    return json.loads(data.get("properties_json") or "{}")
+
+
+@cache
+def _driver():
+    return client.connect()
+
+
+def _run(query: str, **params) -> list[dict[str, Any]]:
+    return client.run(_driver(), query, **params)
+
+
+@cache
+def article_nodes() -> dict[str, dict[str, Any]]:
+    """Static article properties read from the graph (title, base rates)."""
+    ids = [_sk(article_eid(a)) for a in LABELS]
+    rows = _run("MATCH (a:Entity) WHERE a.id IN $ids RETURN a.sid AS sid, a.doc AS doc", ids=ids)
+    out = {label_of(r["sid"]): _props(r["doc"]) for r in rows}
+    missing = [a for a in LABELS if "prior_b" not in out.get(a, {})]
+    if missing:
+        raise RuntimeError(f"graph has no base rates for {missing}; run `make graph`")
+    return out
+
+
+@cache
+def concept_vocabulary() -> dict[str, list[str]]:
+    """Normalised concept name -> concept entity ids, for the concepts that engage an article."""
+    rows = _run(
+        "MATCH (k:Entity)-[r:RELATES]->(a:Entity) WHERE r.ns = $ns AND r.etype = 'ENGAGES' "
+        "AND r.is_current = true RETURN k.sid AS sid, k.name AS name",
+        ns=NAMESPACE,
+    )
+    out: dict[str, list[str]] = defaultdict(list)
+    for r in rows:
+        key = concept_key(r["name"] or "")
+        if len(key) >= 3 and r["sid"] not in out[key]:
+            out[key].append(r["sid"])
+    return dict(out)
+
+
+def concepts_in(facts: Sequence[str]) -> list[str]:
+    """Concept ids whose name occurs in the facts as a whole phrase (same rule as the build)."""
+    vocab = concept_vocabulary()
+    max_words = max((len(k.split()) for k in vocab), default=1)
+    found = phrases(" ".join(facts), max_words) & vocab.keys()
+    return sorted({cid for key in found for cid in vocab[key]})
+
+
+@dataclass
+class Paths:
+    """Raw traversal output for one question (what HydraDB returned)."""
+
+    seeds: list[tuple[int, float]]
+    alleges: dict[int, list[str]] = field(default_factory=dict)  # case id -> labels (task B)
+    violates: dict[int, list[str]] = field(default_factory=dict)  # case id -> labels (task A)
+    concepts: list[dict[str, Any]] = field(default_factory=list)  # concept -> article routes
+    co_alleged: dict[tuple[str, str], dict] = field(default_factory=dict)
+    accessory: set[str] = field(default_factory=set)  # articles that are ACCESSORY_TO others
+
+
+def fetch(facts: Sequence[str], k_seeds: int, retriever: Retriever | None = None) -> Paths:
+    """Run the traversal in HydraDB for one question."""
+    retriever = retriever or Retriever("tfidf")
+    seeds = retriever.cases(facts, k_seeds)
+    paths = Paths(
+        seeds=seeds, alleges={c: [] for c, _ in seeds}, violates={c: [] for c, _ in seeds}
+    )
+    ids = [_sk(case_eid(c)) for c, _ in seeds]
+    for etype, target in (("ALLEGES", paths.alleges), ("VIOLATES", paths.violates)):
+        rows = _run(
+            "MATCH (c:Entity)-[r:RELATES]->(a:Entity) WHERE c.id IN $ids AND r.etype = $t "
+            "AND r.is_current = true RETURN c.sid AS case_id, a.sid AS article",
+            ids=ids,
+            t=etype,
+        )
+        for r in rows:
+            target[int(r["case_id"].split(":")[1])].append(label_of(r["article"]))
+    found = concepts_in(facts)
+    if found:
+        rows = _run(
+            "MATCH (k:Entity)-[r:RELATES]->(a:Entity) WHERE k.id IN $ids AND r.etype = 'ENGAGES' "
+            "AND r.is_current = true "
+            "RETURN k.sid AS concept, k.name AS name, a.sid AS article, r.doc AS doc",
+            ids=[_sk(c) for c in found],
+        )
+        for r in rows:
+            props = _props(r["doc"])
+            label = label_of(r["article"])
+            if label in LABELS and props.get("lift"):
+                paths.concepts.append(
+                    {
+                        "concept": r["name"],
+                        "id": r["concept"],
+                        "article": label,
+                        "lift": props["lift"],
+                        "cases": props.get("cases"),
+                        "source": props.get("source"),
+                    }
+                )
+    arts = [_sk(article_eid(a)) for a in LABELS]
+    for etype in ("CO_ALLEGED", "ACCESSORY_TO"):
+        rows = _run(
+            "MATCH (x:Entity)-[r:RELATES]->(y:Entity) WHERE x.id IN $ids AND r.etype = $t "
+            "AND r.is_current = true RETURN x.sid AS x, y.sid AS y, r.doc AS doc",
+            ids=arts,
+            t=etype,
+        )
+        for r in rows:
+            x, y = label_of(r["x"]), label_of(r["y"])
+            if etype == "CO_ALLEGED":
+                paths.co_alleged[x, y] = _props(r["doc"])
+            else:
+                paths.accessory.add(x)
+    return paths
+
+
+@dataclass
+class Candidate:
+    """One candidate article, as the LLM prompt and the API see it."""
+
+    article: str
+    title: str
+    score: float  # >= 1.0 means the graph alone would predict it
+    support: str  # "strong" | "moderate" | "weak"
+    share_alleged: float  # similarity-weighted share of seed cases alleging it
+    share_violated: float
+    prior: float  # share of all training cases alleging it
+    lift: float  # share_alleged / prior
+    cases_alleging: int
+    seeds: int
+    path: str  # one human-readable line
+    evidence: list[str]  # case:<id> and echr:<article> ids behind the path
+    routes: dict[str, Any]
+
+    def as_dict(self) -> dict[str, Any]:
+        return self.__dict__.copy()
+
+
+def score(paths: Paths, params: dict[str, Any]) -> list[Candidate]:
+    """Turn traversal paths into ranked candidates (no I/O; also used for LLM-free tuning)."""
+    p = {**DEFAULTS, **params}
+    nodes = article_nodes()
+    seeds = paths.seeds[: p["k_seeds"]]
+    weights = {c: max(s, 1e-6) ** p["sim_power"] for c, s in seeds}
+    total = sum(weights.values())
+    share_b, share_a, backers = defaultdict(float), defaultdict(float), defaultdict(list)
+    for c, _ in seeds:
+        for a in paths.alleges.get(c, []):
+            share_b[a] += weights[c] / total
+            backers[a].append(c)
+        for a in paths.violates.get(c, []):
+            share_a[a] += weights[c] / total
+    max_prior = max(nodes[a]["prior_b"] for a in LABELS)
+    concept_routes = defaultdict(list)
+    for route in paths.concepts:
+        concept_routes[route["article"]].append(route)
+    raw = {}
+    for a in LABELS:
+        threshold = p["threshold"] * (nodes[a]["prior_b"] / max_prior) ** p["alpha"]
+        s = share_b[a] / threshold
+        lifts = [r["lift"] for r in concept_routes[a] if r["lift"] > 1]
+        if lifts and p["concept_weight"]:
+            s += p["concept_weight"] * math.log(max(lifts))
+        raw[a] = s
+    if p["co_alleged_weight"]:
+        boosted = dict(raw)
+        for (x, y), props in paths.co_alleged.items():
+            if raw.get(x, 0) >= 1 and props.get("lift", 0) > 1:
+                boosted[y] = max(
+                    boosted[y], raw[y] + p["co_alleged_weight"] * math.log(props["lift"])
+                )
+        raw = boosted
+    rule_notes: dict[str, list[str]] = defaultdict(list)
+    # ACCESSORY_TO is always shown as a path; use_rules also holds back a lone accessory article.
+    for a in paths.accessory:
+        if raw[a] > 0 or concept_routes[a]:
+            others = [b for b in LABELS if b != a and raw[b] >= 1]
+            note = f"Article {a} only applies together with another Convention right"
+            if p["use_rules"] and raw[a] >= 1 and not others:
+                raw[a] = min(raw[a], 0.99)  # needs a partner article to be predicted alone
+                note += "; no partner article has strong support, so it is held back"
+            elif others:
+                note += f" (here: Article {', '.join(others)})"
+            rule_notes[a].append(note)
+    out = []
+    for a in LABELS:
+        prior = nodes[a]["prior_b"]
+        n_back = len(backers[a])
+        if raw[a] <= 0 and not concept_routes[a]:
+            continue
+        support = "strong" if raw[a] >= 1 else "moderate" if raw[a] >= 0.5 else "weak"
+        top_cases = sorted(backers[a], key=lambda c: -weights[c])[:3]
+        concepts = sorted(concept_routes[a], key=lambda r: -r["lift"])[:3]
+        bits = [
+            f"{n_back} of {len(seeds)} most similar past cases alleged it "
+            f"(weighted {share_b[a]:.0%} vs {prior:.0%} of all cases, "
+            f"lift {share_b[a] / prior:.1f}x)"
+        ]
+        if concepts:
+            bits.append(
+                "facts mention "
+                + ", ".join(
+                    f'"{r["concept"]}" (Convention text, lift {r["lift"]:.1f}x)' for r in concepts
+                )
+            )
+        bits += rule_notes[a]
+        evidence = [case_eid(c) for c in top_cases] + sorted(
+            {r["source"] for r in concepts if r["source"]}
+        )
+        out.append(
+            Candidate(
+                article=a,
+                title=TITLES[a],
+                score=round(raw[a], 3),
+                support=support,
+                share_alleged=round(share_b[a], 4),
+                share_violated=round(share_a[a], 4),
+                prior=round(prior, 4),
+                lift=round(share_b[a] / prior, 3),
+                cases_alleging=n_back,
+                seeds=len(seeds),
+                path="; ".join(bits),
+                evidence=evidence,
+                routes={
+                    "precedent": [
+                        {"case": case_eid(c), "similarity": round(dict(seeds)[c], 4)}
+                        for c in top_cases
+                    ],
+                    "concepts": concepts,
+                    "rules": rule_notes[a],
+                },
+            )
+        )
+    out.sort(key=lambda c: -c.score)
+    return out
+
+
+def predict_from(cands: list[Candidate], violated_threshold: float = 0.5) -> dict[str, list[str]]:
+    """LLM-free prediction: strong candidates are alleged; violated if most backers found it."""
+    alleged = [c.article for c in cands if c.score >= 1]
+    violated = [
+        c.article
+        for c in cands
+        if c.article in alleged
+        and c.share_alleged
+        and c.share_violated / c.share_alleged >= violated_threshold
+    ]
+    return {"b": sorted(alleged, key=LABELS.index), "a": sorted(violated, key=LABELS.index)}
+
+
+GUIDANCE = (
+    "\nThe graph support is corrected for how common each article is: Article 6 is alleged in "
+    "most past cases, so it needs more similar cases behind it than a rare article does. Decide "
+    "from the facts of this case; use the candidates and past cases as evidence, not as answers."
+)
+
+
+class GraphRAG:
+    """LLM system: the shared prompt skeleton with a graph context block."""
+
+    uses_llm = True
+
+    def __init__(
+        self, k_cases: int = 5, snippet_chars: int = 500, max_candidates: int = 6, **params
+    ):
+        self.params = {**DEFAULTS, **params}
+        self.k_cases = k_cases
+        self.snippet_chars = snippet_chars
+        self.max_candidates = max_candidates
+        self.retriever = Retriever("tfidf")
+
+    def run(self, facts: Sequence[str]) -> tuple[Paths, list[Candidate]]:
+        paths = fetch(facts, self.params["k_seeds"], self.retriever)
+        return paths, score(paths, self.params)
+
+    def context(self, facts: Sequence[str]) -> tuple[str, dict[str, Any]]:
+        paths, cands = self.run(facts)
+        lines = [
+            "CANDIDATE ARTICLES FROM THE LEGAL GRAPH (9,000 past judgments linked to the "
+            "articles they alleged and the Convention concepts in the facts), strongest first:"
+        ]
+        # A weak candidate that is rarer among the neighbours than overall (lift < 1) is evidence
+        # against the article, so it is not listed; concept routes still list it.
+        shown = [c for c in cands if c.score >= 0.5 or c.lift >= 1 or c.routes["concepts"]]
+        for c in shown[: self.max_candidates]:
+            lines.append(f"- Article {c.article} ({c.title}): {c.support} support. {c.path}.")
+        lines.append(
+            "\nMOST SIMILAR PAST CASES (with the articles alleged and the articles found violated):"
+        )
+        for n, (case_id, sim) in enumerate(paths.seeds[: self.k_cases], start=1):
+            alleged = ", ".join(sorted(paths.alleges[case_id], key=LABELS.index)) or "none"
+            violated = ", ".join(sorted(paths.violates[case_id], key=LABELS.index)) or "none"
+            lines.append(
+                f"Case {n} (case:{case_id}, similarity {sim:.2f}): alleged: {alleged} | "
+                f"found violated: {violated}"
+            )
+            if self.snippet_chars:
+                lines.append(f'  Excerpt: "{best_paragraph(facts, case_id)[: self.snippet_chars]}"')
+        lines.append(GUIDANCE)
+        info = {
+            "neighbours": [[c, round(s, 4)] for c, s in paths.seeds[: self.k_cases]],
+            "candidates": [c.as_dict() for c in cands],
+        }
+        return "\n".join(lines), info
+
+
+class GraphVote:
+    """No LLM: predict the strong candidates (the graph's counterpart of knn vote)."""
+
+    uses_llm = False
+
+    def __init__(self, violated_threshold: float = 0.5, **params):
+        self.params = {**DEFAULTS, **params}
+        self.violated_threshold = violated_threshold
+        self.retriever = Retriever("tfidf")
+
+    def predict(self, facts: Sequence[str]) -> tuple[dict[str, list[str]], dict[str, Any]]:
+        paths = fetch(facts, self.params["k_seeds"], self.retriever)
+        cands = score(paths, self.params)
+        info = {"candidates": [c.as_dict() for c in cands]}
+        return predict_from(cands, self.violated_threshold), info
