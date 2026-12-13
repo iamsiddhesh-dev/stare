@@ -418,6 +418,7 @@ class GraphRAG:
         info = {
             "neighbours": [[c, round(s, 4)] for c, s in paths.seeds[: self.k_cases]],
             "candidates": [c.as_dict() for c in cands],
+            "evidence_table": evidence_table(paths, self.params),  # for the UI, not the prompt
         }
         return "\n".join(lines), info
 
@@ -494,5 +495,8 @@ class GraphVote:
     def predict(self, facts: Sequence[str]) -> tuple[dict[str, list[str]], dict[str, Any]]:
         paths = fetch(facts, self.params["k_seeds"], self.retriever)
         cands = score(paths, self.params)
-        info = {"candidates": [c.as_dict() for c in cands]}
+        info = {
+            "candidates": [c.as_dict() for c in cands],
+            "evidence_table": evidence_table(paths, self.params),
+        }
         return predict_from(cands, self.violated_threshold), info
