@@ -77,3 +77,15 @@ def test_offline_mode_replays_cache_and_refuses_misses(tmp_path):
 def test_test_split_needs_final():
     with pytest.raises(SystemExit, match="--final"):
         bench_run.main(["--system", "llm_only", "--split", "test"])
+
+
+def test_cache_replay_of_a_logged_run_is_not_logged_twice(tmp_path, monkeypatch):
+    import json
+
+    from bench import run as R
+
+    log = tmp_path / "runs.jsonl"
+    log.write_text(json.dumps({"run_id": "dev-tune-x"}) + "\n", encoding="utf-8")
+    monkeypatch.setattr(R, "RUNS_LOG", log)
+    assert R.already_logged("dev-tune-x")
+    assert not R.already_logged("dev-tune-y")

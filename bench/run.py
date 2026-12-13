@@ -233,6 +233,11 @@ def run(args: argparse.Namespace, config: dict[str, Any], log: bool = True) -> d
         "wall_s": round(time.time() - started, 1),
         **record,
     }
+    if log and llm.calls_made == 0 and already_logged(run_id):
+        # A rerun that only replayed the cache (e.g. after an interrupted run was resumed and
+        # logged) is the same run: keep one line per run in the log.
+        print(f"  {run_id} is already in {RUNS_LOG.name}; replay not logged again", flush=True)
+        log = False
     if log:
         preds_dir = RESULTS / "preds"
         preds_dir.mkdir(parents=True, exist_ok=True)
@@ -243,6 +248,13 @@ def run(args: argparse.Namespace, config: dict[str, Any], log: bool = True) -> d
             f.write(json.dumps(record, ensure_ascii=False) + "\n")
     record["_rows"] = rows
     return record
+
+
+def already_logged(run_id: str) -> bool:
+    if not RUNS_LOG.exists():
+        return False
+    with RUNS_LOG.open(encoding="utf-8") as f:
+        return any(json.loads(line).get("run_id") == run_id for line in f if line.strip())
 
 
 def fmt_pct(x: float) -> str:
