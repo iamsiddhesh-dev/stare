@@ -24,3 +24,4 @@ npm-debug.log*
 *.npy
 
 # bench/cache/ is deliberately not ignored: cached llm responses are committed
+bench/cache_debug/

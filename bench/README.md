@@ -1,0 +1,57 @@
+# bench: the reproducible evaluation harness
+
+Every number Stare reports comes from here. Two rules: tune only on dev, and anyone can rerun
+every number offline from the committed cache.
+
+## Reproduce the dev numbers (no API key)
+
+```
+make setup        # python 3.12 env via uv
+make data         # LexGLUE ECtHR (pinned revision) + the Convention text
+make index        # local bge-small embeddings + TF-IDF index (about 1 h on a 4-core laptop)
+make eval         # replays bench/config.yaml eval_suite from bench/cache -> bench/results/dev.md
+```
+
+`make eval` makes no network calls to an LLM: every prompt is rebuilt from code and data,
+hashed, and looked up in `bench/cache/`. A missing entry is an error, not a silent API call.
+`make eval-fresh` re-calls the model for the same runs (needs a free `GEMINI_API_KEY`).
+
+## What is where
+
+| path | what |
+|---|---|
+| `config.yaml` | pinned model, fact budget, paid prices (with source), dev sample, system defaults, the eval suite |
+| `dev_ids.json` | the fixed 200-case dev sample (seed 42) and its 50-case tuning subset |
+| `test_ids.json` | the 300 frozen test ids (P0). Not used before the final runs |
+| `metrics.py` | micro/macro F1 exactly as the official LexGLUE scorer, bootstrap CI, paired bootstrap |
+| `run.py` | runs one system on a split; logs to `results/runs.jsonl` and `results/preds/` |
+| `cache/` | one JSON per LLM answer, keyed by sha256(model + messages + params). Committed |
+| `results/runs.jsonl` | one line per real run: config, git sha, scores + CI, tokens, cost, latency. Append-only |
+| `results/retrieval_tuning.json` | LLM-free label-voting grid used to pick the RAG retriever and k |
+| `results/dev.md` | the table `make eval` regenerates |
+
+## How a run works
+
+1. Facts are cut to the same budget for every system (`facts_max_chars`, whole paragraphs
+   first).
+2. The system builds its context block (none for `llm_only`; similar training cases with their
+   labels plus Convention paragraphs for `rag`).
+3. One call to the pinned model (`gemini-3.5-flash-lite`, temperature 0, JSON mode) predicts
+   both tasks: `alleged` (ECtHR-B) and `violated` (ECtHR-A, forced to be a subset of alleged).
+4. Scores use the LexGLUE convention: an extra "no label" column, `zero_division=0`.
+
+Latency is the wall time of the API call only (rate-limit sleeps excluded); for a cache hit
+the latency recorded when the answer was first fetched is reported. Cost is tokens times the
+published paid price; the actual cost on the free tier is $0.
+
+## Honesty rules
+
+- Tuning (prompt, k, retriever) happens on dev only and every configuration tried is a line in
+  `results/runs.jsonl`, including the bad ones.
+- `run.py --split test` refuses to run without `--final`; final runs are logged with
+  `"final": true`. Each final system runs on the test ids once.
+- Debug runs with another model (Groq) write to `bench/cache_debug/` (gitignored) and are never
+  reported.
+
+Data: LexGLUE ECtHR (CC BY 4.0), `coastalcph/lex_glue`. Cached answers contain model output
+only, not the case text.

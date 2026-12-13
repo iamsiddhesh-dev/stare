@@ -1,7 +1,7 @@
 # one line per step; see the readme for the same commands without make
 COMPOSE = docker compose -f infra/docker-compose.yml
 
-.PHONY: setup up down smoke data freeze check
+.PHONY: setup up down smoke data freeze check index tune-retrieval eval eval-fresh
 
 setup:
 	uv sync
@@ -27,3 +27,17 @@ check:
 	uv run ruff check
 	uv run ruff format --check
 	uv run pytest
+
+index:
+	uv run python -m core.embed
+
+tune-retrieval:
+	uv run python scripts/tune_retrieval.py
+
+# replays every run in bench/config.yaml eval_suite from the committed cache (no api key)
+eval:
+	uv run python -m bench.run --suite
+
+# same runs, but re-calls the model (needs GEMINI_API_KEY; about 6.5 s per call on the free tier)
+eval-fresh:
+	uv run python -m bench.run --suite --fresh
