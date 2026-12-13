@@ -64,3 +64,8 @@ the answer ("Evidence across all 10 articles"); it is not in the frozen prompt.
 `share_alleged` is the similarity-weighted version; `prior` = share of all training cases;
 `lift` = `share_alleged / prior`; `violated_among_them` = of those cases, how many the Court
 found violated it.
+
+`graph_rag` (the frozen system) also returns `graph_block_articles`, the articles its prompt
+block named, and the same `evidence_table`. For the UI, the lift has plain words
+(`core.retrievers.graph.lift_words`): "more common than usual for cases like this" (lift >= 1.2),
+"about as common as in all past cases" (0.8-1.2), "less common than usual" (< 0.8).

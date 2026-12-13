@@ -27,6 +27,11 @@ rule "as of" the question's date gets 100%, while retrieval over the same texts 
 because the current Convention text says "four months" even for a 2019 decision. (That check is
 our own and the graph's rules come from the same clauses, so it shows the idea, not a benchmark.)
 
+Last, we kept RAG's prompt exactly and only added a short graph block ("alleged in 37 of 50
+similar cases, usual 60%: about as common as usual"). It still lost 2 points: just naming an
+article in the prompt nudges the model to add it. That is the frozen graph system for the test,
+reported as is.
+
 **Hard problem.** Our first rebuild was not idempotent: two steps wrote the same edges with
 different properties, and SelfGraph keeps a new revision each time. Fix: one writer per edge,
 written once with its final properties, and counts that look only at current edges.
