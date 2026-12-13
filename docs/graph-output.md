@@ -46,3 +46,21 @@ Fields:
 Candidates come sorted by `score`, strongest first. Articles with no support at all are left out.
 The model's final answer (`alleged`, `violated`, `rationale`) comes from the shared prompt
 (`core/prompts.py`); the UI shows each predicted article next to its candidate's path.
+
+## Evidence table (all 10 articles, no verdict)
+
+`info["evidence_table"]` (every graph run, and `evidence_table(paths, params)` directly) holds one
+row per label article, including articles no similar case alleged. It is what the UI shows under
+the answer ("Evidence across all 10 articles"); it is not in the frozen prompt.
+
+```json
+{"article": "5", "title": "Right to liberty and security", "similar_alleging": 27, "seeds": 50,
+ "share_alleged": 0.58, "prior": 0.21, "lift": 2.76, "violated_among_them": 19,
+ "concepts": [{"concept": "pre-trial detention", "lift": 3.1}],
+ "evidence": ["case:4211", "case:917", "case:30", "echr:5"]}
+```
+
+`similar_alleging` of `seeds` = how many of the most similar past cases alleged it;
+`share_alleged` is the similarity-weighted version; `prior` = share of all training cases;
+`lift` = `share_alleged / prior`; `violated_among_them` = of those cases, how many the Court
+found violated it.
