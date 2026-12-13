@@ -7,6 +7,9 @@ everything here goes through ``session.run``. The write shapes that are safe to 
 - node batch:   ``UNWIND $rows AS row MERGE (n {id: row.id}) SET n:L, n.name = row.name``
 - edge batch:   ``UNWIND $rows AS row CREATE (a {id: row.src})-[:R]->(b {id: row.dst})``
   (inside UNWIND this deduplicates on source, destination and type; a lone CREATE does not)
+- edge batch with properties, upserted on the relationship id (nodes must already exist):
+  ``UNWIND $rows AS row MATCH (a:L {id: row.f}), (b:L {id: row.t})
+  MERGE (a)-[r:R {id: row.id}]->(b) SET r.weight = row.weight``
 """
 
 import os
