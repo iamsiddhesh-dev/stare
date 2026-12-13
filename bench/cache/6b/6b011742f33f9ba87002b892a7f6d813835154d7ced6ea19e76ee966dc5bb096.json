@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The Court found a violation of Article 3 due to the failure of the authorities to provide adequate medical treatment and conditions of detention suitable for the applicant's serious neurological condition.\",\n    \"5\": \"The Court found a violation of Article 5 in respect of the length and justification of the applicant's pre-trial detention.\"\n  }\n}",
+ "prompt_tokens": 5341,
+ "completion_tokens": 126,
+ "latency_s": 1.344
+}

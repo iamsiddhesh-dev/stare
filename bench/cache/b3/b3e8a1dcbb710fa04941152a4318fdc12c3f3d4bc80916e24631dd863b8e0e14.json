@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicants' pre-trial detention was extended and the related appeals experienced delays or lack of speedy review.\", \"6\": \"The length of the criminal proceedings and the fairness of the appeal proceedings were challenged.\"}}",
+ "prompt_tokens": 1861,
+ "completion_tokens": 67,
+ "latency_s": 1.156
+}

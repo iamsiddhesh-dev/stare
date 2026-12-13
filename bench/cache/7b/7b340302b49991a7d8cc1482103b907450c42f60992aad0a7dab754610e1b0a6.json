@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant faced a risk of ill-treatment upon extradition to Uzbekistan, engaging Article 3.\", \"5\": \"The applicant's detention with a view to extradition and its lawfulness raised issues under Article 5.\"}}",
+ "prompt_tokens": 3793,
+ "completion_tokens": 73,
+ "latency_s": 0.875
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to police brutality upon arrest and detained in inhuman and degrading conditions in remand prison.\",\n    \"5\": \"The applicant's pre-trial detention was extended and he faced issues concerning the lawfulness and length of his deprivation of liberty.\",\n    \"6\": \"The applicant's right to a fair trial was infringed because the domestic courts relied on intercepted telephone communications without providing him access to the judicial authorisation order.\",\n    \"8\": \"The interception of the applicant's telephone communications and the conditions of his detention interfered with his private life.\"\n  }\n}",
+ "prompt_tokens": 3983,
+ "completion_tokens": 195,
+ "latency_s": 1.078
+}

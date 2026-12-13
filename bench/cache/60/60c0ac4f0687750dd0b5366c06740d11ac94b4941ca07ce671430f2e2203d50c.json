@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\"], \"violated\": [\"2\", \"3\"], \"rationale\": {\"2\": \"The applicant's husband died in detention following a failure to provide adequate medical care and refusal to transfer him to a civilian hospital in time.\", \"3\": \"The inadequate medical treatment in detention and the subsequent death of the applicant's husband raised issues of inhuman and degrading treatment, compounded by a deficient investigation.\"}}",
+ "prompt_tokens": 2862,
+ "completion_tokens": 91,
+ "latency_s": 1.172
+}

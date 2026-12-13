@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant was detained without prompt access to a judge or adequate notification of his rights upon arrest.\",\n    \"6\": \"The applicant complained about the fairness of the criminal proceedings, lack of impartiality, and the use of evidence obtained in breach of procedural rules.\"\n  }\n}",
+ "prompt_tokens": 4943,
+ "completion_tokens": 106,
+ "latency_s": 1.14
+}

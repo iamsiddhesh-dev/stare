@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"2\": \"The applicants complained about the medical treatment of their child and the subsequent alleged shortcomings in the investigations and judicial proceedings regarding her severe injuries, but the Court examined the case primarily under the substantive and procedural aspects of Article 2 concerning health care and medical negligence.\"\n  }\n}",
+ "prompt_tokens": 3898,
+ "completion_tokens": 91,
+ "latency_s": 1.047
+}

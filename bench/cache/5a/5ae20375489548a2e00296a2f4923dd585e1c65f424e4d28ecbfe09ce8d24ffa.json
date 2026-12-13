@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's arrest and administrative detention constituted a deprivation of liberty that lacked proper lawfulness and justification.\",\n    \"6\": \"The judicial proceedings concerning the applicant's administrative offences lacked fairness, notably regarding legal representation and public hearings.\",\n    \"11\": \"The arrest and detention of the applicant for participating in peaceful demonstrations violated his freedom of peaceful assembly.\"\n  }\n}",
+ "prompt_tokens": 2861,
+ "completion_tokens": 145,
+ "latency_s": 1.204
+}

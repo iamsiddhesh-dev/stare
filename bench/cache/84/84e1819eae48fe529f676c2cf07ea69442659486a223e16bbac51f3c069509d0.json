@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The case concerns the refusal of family reunion and the requirement of stronger ties to Denmark, which falls under the scope of family life.\",\n    \"14\": \"The applicants complained of indirect discrimination in conjunction with Article 8 regarding the application of the 28-year rule for nationality.\"\n  }\n}",
+ "prompt_tokens": 4998,
+ "completion_tokens": 106,
+ "latency_s": 1.547
+}

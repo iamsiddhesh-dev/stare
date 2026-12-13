@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was subjected to disciplinary proceedings resulting in his removal from office, and the same members of the lower disciplinary body sat on the appellate disciplinary body, violating the requirement of an impartial tribunal under Article 6.\"\n  }\n}",
+ "prompt_tokens": 2421,
+ "completion_tokens": 91,
+ "latency_s": 1.297
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [\n    \"10\"\n  ],\n  \"rationale\": {\n    \"10\": \"The applicant journalist was ordered to pay damages for defamation following an editorial he wrote about the newly elected President of the Supreme Court, raising issues as to the interference with his freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 5311,
+ "completion_tokens": 89,
+ "latency_s": 1.343
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant complained about the lack of a legal basis for his detention during a specific period and the refusal of compensation for unlawful detention.\",\n    \"6\": \"The applicant complained about the unfairness of the proceedings regarding his compensation claim, including the lack of opportunity to attend and be properly heard.\"\n  }\n}",
+ "prompt_tokens": 1892,
+ "completion_tokens": 118,
+ "latency_s": 1.187
+}

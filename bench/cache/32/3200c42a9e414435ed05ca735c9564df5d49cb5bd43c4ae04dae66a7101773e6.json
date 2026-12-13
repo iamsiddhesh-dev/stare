@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant complained about his arrest and detention pending investigation and trial.\",\n    \"6\": \"The applicant complained about the unfairness of the criminal proceedings, including his removal from the courtroom and press coverage affecting the presumption of innocence.\"\n  }\n}",
+ "prompt_tokens": 3105,
+ "completion_tokens": 100,
+ "latency_s": 1.219
+}

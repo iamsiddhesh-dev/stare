@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The compulsory taking and retention of the applicant's DNA profile following his conviction constituted an interference with his right to respect for private life that was not proportionate.\"\n  }\n}",
+ "prompt_tokens": 2329,
+ "completion_tokens": 80,
+ "latency_s": 1.203
+}

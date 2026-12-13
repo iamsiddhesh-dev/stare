@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained about the lack of an effective investigation into the allegations of child abuse and ill-treatment of his daughter.\",\n    \"8\": \"The decision-making process regarding the child's residence and custody failed to adequately protect the applicant's family life and the best interests of the child.\"\n  }\n}",
+ "prompt_tokens": 5158,
+ "completion_tokens": 115,
+ "latency_s": 1.218
+}

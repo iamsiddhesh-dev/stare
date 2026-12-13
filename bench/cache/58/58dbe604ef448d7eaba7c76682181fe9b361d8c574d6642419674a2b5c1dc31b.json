@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The case concerned the authorities' decision regarding the choice of foster home for the applicant's child, falling within the scope of the right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 4764,
+ "completion_tokens": 74,
+ "latency_s": 1.406
+}

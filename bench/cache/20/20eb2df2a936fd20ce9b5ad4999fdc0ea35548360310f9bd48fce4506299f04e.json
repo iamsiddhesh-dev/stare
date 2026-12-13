@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to police ill-treatment and pressure to extract a confession, and the authorities failed to conduct an effective investigation into these allegations.\",\n    \"6\": \"The applicant's confession obtained under duress was used in criminal proceedings, and his right to a fair trial and access to proper legal assistance were compromised.\"\n  }\n}",
+ "prompt_tokens": 4924,
+ "completion_tokens": 125,
+ "latency_s": 1.735
+}

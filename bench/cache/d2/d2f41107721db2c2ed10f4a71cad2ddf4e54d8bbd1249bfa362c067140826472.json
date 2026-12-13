@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant company was denied a fair trial due to the domestic court's refusal to consider its appeal on points of law on overly formalistic grounds regarding the request for a time-limit extension.\"}}",
+ "prompt_tokens": 2003,
+ "completion_tokens": 62,
+ "latency_s": 1.125
+}

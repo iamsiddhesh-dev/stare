@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"4\", \"P1-1\"], \"violated\": [], \"rationale\": {\"3\": \"The applicants complained of ill-treatment during their apprehension and expulsion, but no violation was found under this head.\", \"4\": \"The facts concern collective expulsions, which can raise issues under Article 4 of Protocol No. 4, though it is not among the listed articles.\", \"P1-1\": \"No property issues were raised in the case.\"}}",
+ "prompt_tokens": 2382,
+ "completion_tokens": 103,
+ "latency_s": 1.406
+}

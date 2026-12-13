@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant was subjected to inadequate conditions of detention in the remand prison.\", \"5\": \"The applicant complained about the length and lawfulness of her pre-trial detention.\"}}",
+ "prompt_tokens": 2207,
+ "completion_tokens": 63,
+ "latency_s": 1.235
+}

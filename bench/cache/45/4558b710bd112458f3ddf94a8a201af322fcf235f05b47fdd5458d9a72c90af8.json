@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"8\", \"P1-1\"],\n  \"violated\": [\"8\", \"P1-1\"],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness and outcome of the civil proceedings regarding his eviction and the dismissal of his damages claim.\",\n    \"8\": \"The deprivation of the applicant's home and the subsequent protracted uncertainty interfered with his right to respect for his home.\",\n    \"P1-1\": \"The annulment of the applicant's title to the flat and his eviction constituted an interference with his peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 2774,
+ "completion_tokens": 138,
+ "latency_s": 1.485
+}

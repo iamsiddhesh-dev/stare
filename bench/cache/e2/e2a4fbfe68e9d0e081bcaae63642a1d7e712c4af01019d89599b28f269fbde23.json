@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"6\"], \"rationale\": {\"3\": \"The applicant raised arguable claims of police ill-treatment to extract confessions, and the authorities failed to conduct an effective investigation into these allegations.\", \"5\": \"The applicant complained about his initial administrative detention without proper grounds, but the core issues focused on fair trial and ill-treatment.\", \"6\": \"The applicant was questioned without a lawyer and claimed his self-incriminating statements were obtained under duress, raising issues regarding the fairness of the criminal proceedings and the right to legal assistance.\"}}",
+ "prompt_tokens": 5228,
+ "completion_tokens": 130,
+ "latency_s": 3.188
+}

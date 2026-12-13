@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"14\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"14\": \"The applicant raised a complaint of discrimination in conjunction with property rights.\", \"P1-1\": \"The imposition of rent control and restrictions on property use placed an excessive burden on the applicant as a property owner.\"}}",
+ "prompt_tokens": 2010,
+ "completion_tokens": 76,
+ "latency_s": 1.125
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant raised arguable claims of police ill-treatment resulting in injuries documented shortly after his apprehension, and the authorities failed to conduct an effective and thorough investigation into these allegations.\"\n  }\n}",
+ "prompt_tokens": 3306,
+ "completion_tokens": 84,
+ "latency_s": 1.328
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The case concerns child custody, international child abduction, and the State's positive obligations to secure the applicant's right to respect for her family life under Article 8.\"}}",
+ "prompt_tokens": 5074,
+ "completion_tokens": 58,
+ "latency_s": 1.25
+}

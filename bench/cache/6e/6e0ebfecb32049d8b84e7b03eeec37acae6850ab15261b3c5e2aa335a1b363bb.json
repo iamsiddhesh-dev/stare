@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant complained about the length and lack of relevant and sufficient grounds for his pre-trial detention following the remittal of his case.\"\n  }\n}",
+ "prompt_tokens": 1707,
+ "completion_tokens": 76,
+ "latency_s": 1.594
+}

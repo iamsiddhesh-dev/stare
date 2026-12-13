@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"5\": \"The Court examined the applicant's complaints concerning the lawfulness of his pre-trial detention and the existence of reasonable suspicion, but found no violation.\",\n    \"6\": \"The applicant complained about the non-disclosure of investigative documents and procedural fairness during his detention challenge, but the Court found no violation of the right to a fair trial.\"\n  }\n}",
+ "prompt_tokens": 4859,
+ "completion_tokens": 115,
+ "latency_s": 1.484
+}

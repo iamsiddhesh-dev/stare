@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's arrest and detention during the dispersal of demonstrations raised issues under Article 5.\",\n    \"6\": \"The fairness of the court proceedings, including issues regarding legal assistance and public hearings, engaged Article 6.\",\n    \"11\": \"The police dispersal of the peaceful demonstrations and the applicant's conviction for participating in them violated Article 11.\"\n  }\n}",
+ "prompt_tokens": 2655,
+ "completion_tokens": 147,
+ "latency_s": 1.11
+}

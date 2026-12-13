@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant was subjected to an unlawful detention order and subsequent extradition detention based on flawed proceedings and lack of proper notification.\"}}",
+ "prompt_tokens": 2701,
+ "completion_tokens": 46,
+ "latency_s": 1.109
+}

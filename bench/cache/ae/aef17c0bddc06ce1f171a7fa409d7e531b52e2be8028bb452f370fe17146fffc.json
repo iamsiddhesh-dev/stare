@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"8\": \"The case concerns home and private life in the context of the inability to purchase a tenanted flat.\", \"P1-1\": \"The refusal to allow the applicant to purchase her tenanted flat under favourable conditions interfered with her possessions.\"}}",
+ "prompt_tokens": 2769,
+ "completion_tokens": 79,
+ "latency_s": 1.063
+}

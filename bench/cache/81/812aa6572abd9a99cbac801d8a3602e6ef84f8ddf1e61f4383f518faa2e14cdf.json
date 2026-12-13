@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\"], \"violated\": [\"2\"], \"rationale\": {\"2\": \"The applicants' son was accidentally shot and killed by a police officer during a training exercise, raising issues concerning the right to life and the adequacy of the investigation.\"}}",
+ "prompt_tokens": 4962,
+ "completion_tokens": 55,
+ "latency_s": 1.437
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The length of the enforcement proceedings and the failure of the State to enforce a final domestic judicial decision breached the right to a fair trial.\", \"P1-1\": \"The failure to enforce the final judgment in the applicant's favor impaired his right to the peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 2482,
+ "completion_tokens": 92,
+ "latency_s": 0.937
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The quashing of a final judgment in the applicant's favour through an extraordinary appeal breached the principle of legal certainty under Article 6.\", \"P1-1\": \"The unjustified setting aside of the final judicial decision recognizing the applicant's entitlement to a pension interfered with his peaceful enjoyment of possessions under Article 1 of Protocol No. 1.\"}}",
+ "prompt_tokens": 1999,
+ "completion_tokens": 106,
+ "latency_s": 1.531
+}
