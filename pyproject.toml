@@ -14,6 +14,7 @@ dependencies = [
     "numpy>=2.5.5",
     "openai>=3.68.0",
     "pydantic>=2.14.4",
+    "pypdf>=7.3.1",
     "python-dotenv>=1.2.4",
     "pyyaml>=6.0.4",
     "selfgraph[llm,ner]>=0.3.0",
