@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"freedom of peaceful assembly\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"freedom of association\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"right to form and to join trade unions\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"national security\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"public safety\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"prevention of disorder or crime\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"protection of health or morals\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"protection of the rights and freedoms of others\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"members of the armed forces\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"members of the police\"\n    },\n    {\n      \"from_entity\": \"Article 11\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"members of the administration of the State\"\n    }\n  ]\n}",
+ "prompt_tokens": 623,
+ "completion_tokens": 513,
+ "latency_s": 58.125
+}

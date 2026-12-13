@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 3\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"torture\"\n    },\n    {\n      \"from_entity\": \"Article 3\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"inhuman treatment\"\n    },\n    {\n      \"from_entity\": \"Article 3\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"degrading treatment\"\n    },\n    {\n      \"from_entity\": \"Article 3\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"inhuman punishment\"\n    },\n    {\n      \"from_entity\": \"Article 3\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"degrading punishment\"\n    }\n  ]\n}",
+ "prompt_tokens": 500,
+ "completion_tokens": 211,
+ "latency_s": 1.468
+}

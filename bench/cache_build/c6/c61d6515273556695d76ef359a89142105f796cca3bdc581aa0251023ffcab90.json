@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 15\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"obligations under this Convention\"\n    },\n    {\n      \"from_entity\": \"Article 15\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"derogation from Article 2\"\n    },\n    {\n      \"from_entity\": \"Article 15\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"derogation from Article 3\"\n    },\n    {\n      \"from_entity\": \"Article 15\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"derogation from Article 4 (paragraph 1)\"\n    },\n    {\n      \"from_entity\": \"Article 15\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"derogation from Article 7\"\n    },\n    {\n      \"from_entity\": \"Article 15\",\n      \"type\": \"COVERS\",\n      \"to_entity\": \"time of war or other public emergency\"\n    },\n    {\n      \"from_entity\": \"Article 15\",\n      \"type\": \"COVERS\",\n      \"to_entity\": \"reporting obligations to the Secretary General of the Council of Europe\"\n    }\n  ]\n}",
+ "prompt_tokens": 665,
+ "completion_tokens": 335,
+ "latency_s": 1.484
+}

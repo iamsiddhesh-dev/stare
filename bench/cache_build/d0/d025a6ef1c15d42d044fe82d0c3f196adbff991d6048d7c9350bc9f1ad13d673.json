@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"entities\": [\n    {\n      \"name\": \"Article 2\",\n      \"type\": \"Article\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"right to life\",\n      \"type\": \"Right\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"deprivation of life\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"execution of a sentence\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"use of force\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"defence of any person\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"unlawful violence\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"lawful arrest\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"escape of a person\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"riot\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"insurrection\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    }\n  ]\n}",
+ "prompt_tokens": 536,
+ "completion_tokens": 342,
+ "latency_s": 2.359
+}

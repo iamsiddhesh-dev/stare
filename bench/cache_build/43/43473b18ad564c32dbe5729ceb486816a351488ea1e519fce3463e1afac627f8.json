@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 1 of Protocol No. 1\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"peaceful enjoyment of possessions\"\n    },\n    {\n      \"from_entity\": \"Article 1 of Protocol No. 1\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"deprivation of possessions\"\n    },\n    {\n      \"from_entity\": \"Article 1 of Protocol No. 1\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"public interest\"\n    },\n    {\n      \"from_entity\": \"Article 1 of Protocol No. 1\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"control the use of property\"\n    },\n    {\n      \"from_entity\": \"Article 1 of Protocol No. 1\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"payment of taxes\"\n    },\n    {\n      \"from_entity\": \"Article 1 of Protocol No. 1\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"contributions or penalties\"\n    }\n  ]\n}",
+ "prompt_tokens": 586,
+ "completion_tokens": 308,
+ "latency_s": 1.36
+}

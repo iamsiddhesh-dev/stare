@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"entities\": [\n    {\n      \"name\": \"Article 12\",\n      \"type\": \"Article\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"right to marry\",\n      \"type\": \"Right\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"marriage\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"found a family\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"national laws\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    }\n  ]\n}",
+ "prompt_tokens": 430,
+ "completion_tokens": 160,
+ "latency_s": 1.578
+}

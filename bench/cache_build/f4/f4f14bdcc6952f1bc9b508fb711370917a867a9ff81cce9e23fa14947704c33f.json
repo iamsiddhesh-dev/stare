@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"entities\": [\n    {\n      \"name\": \"Article 13\",\n      \"type\": \"Article\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"right to an effective remedy\",\n      \"type\": \"Right\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"effective remedy\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"national authority\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"official capacity\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    }\n  ]\n}",
+ "prompt_tokens": 439,
+ "completion_tokens": 162,
+ "latency_s": 1.39
+}

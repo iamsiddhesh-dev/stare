@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 4\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"slavery\"\n    },\n    {\n      \"from_entity\": \"Article 4\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"servitude\"\n    },\n    {\n      \"from_entity\": \"Article 4\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"forced or compulsory labour\"\n    },\n    {\n      \"from_entity\": \"Article 4\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"work required in the ordinary course of detention\"\n    },\n    {\n      \"from_entity\": \"Article 4\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"service of a military character\"\n    },\n    {\n      \"from_entity\": \"Article 4\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"service exacted in case of an emergency or calamity\"\n    },\n    {\n      \"from_entity\": \"Article 4\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"normal civic obligations\"\n    }\n  ]\n}",
+ "prompt_tokens": 647,
+ "completion_tokens": 321,
+ "latency_s": 2.609
+}

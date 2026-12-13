@@ -1,7 +1,7 @@
 # one line per step; see the readme for the same commands without make
 COMPOSE = docker compose -f infra/docker-compose.yml
 
-.PHONY: setup up down smoke data freeze check index index-bge tune-retrieval eval eval-fresh
+.PHONY: setup up down smoke data freeze check index index-bge tune-retrieval eval eval-fresh graph graph-counts tune-graph
 
 setup:
 	uv sync
@@ -46,3 +46,15 @@ eval:
 # same runs, but re-calls the model (needs GEMINI_API_KEY; about 6.5 s per call on the free tier)
 eval-fresh:
 	uv run python -m bench.run --suite --fresh
+
+# builds the legal graph in hydradb through selfgraph (idempotent: rerun changes no counts).
+# convention extraction replays from bench/cache_build; add ARGS=--offline to forbid api calls
+graph:
+	uv run python -m core.graph.build $(ARGS)
+
+graph-counts:
+	uv run python -m core.graph.build --counts
+
+# llm-free tuning and ablation of the graph scoring on the 1,000 dev cases (needs make graph)
+tune-graph:
+	uv run python scripts/tune_graph.py

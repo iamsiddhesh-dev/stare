@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"entities\": [\n    {\n      \"name\": \"Article 34\",\n      \"type\": \"Article\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"individual applications\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"victim\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"violation\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"High Contracting Parties\",\n      \"type\": \"Concept\",\n      \"aliases\": [\n        \"state parties\"\n      ]\n    },\n    {\n      \"name\": \"right of individual petition\",\n      \"type\": \"Right\",\n      \"aliases\": [\n        \"effective exercise of this right\"\n      ]\n    }\n  ]\n}",
+ "prompt_tokens": 462,
+ "completion_tokens": 211,
+ "latency_s": 1.218
+}

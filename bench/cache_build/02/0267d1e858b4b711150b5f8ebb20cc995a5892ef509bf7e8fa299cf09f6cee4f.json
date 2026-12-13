@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 14\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"discrimination\"\n    },\n    {\n      \"from_entity\": \"Article 14\",\n      \"type\": \"APPLIES_WITH\",\n      \"to_entity\": \"rights and freedoms set forth in this Convention\"\n    }\n  ]\n}",
+ "prompt_tokens": 540,
+ "completion_tokens": 99,
+ "latency_s": 4.968
+}
