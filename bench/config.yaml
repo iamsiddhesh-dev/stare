@@ -56,6 +56,16 @@ systems:
     # weak) made the model over-include on the 50 tune cases (B micro 77.8 vs rag 85.2); a proxy
     # comparison on gemini-3.1-flash-lite picked "strong" (docs/adr/0010). FINAL for test runs.
     show: strong
+  # P2c: rag's exact context + one graph-evidence block (docs/adr/0012). Rag params repeat rag's.
+  graph_rag:
+    variant: flags  # flags | check (check adds one sentence on weak evidence)
+    retriever: tfidf
+    k_cases: 5
+    k_articles: 4
+    snippet_chars: 500
+    guidance: v1
+    k_seeds: 50
+    sim_power: 4
   graph_vote:  # the same graph scoring with no LLM (the graph's counterpart of knn vote)
     k_seeds: 50
     sim_power: 4

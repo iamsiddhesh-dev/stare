@@ -500,3 +500,100 @@ class GraphVote:
             "evidence_table": evidence_table(paths, self.params),
         }
         return predict_from(cands, self.violated_threshold), info
+
+
+def lift_words(lift: float) -> str:
+    """Plain words for the lift bands (bands chosen LLM-free on dev, docs/adr/0012)."""
+    if lift >= 1.2:
+        return "more common than usual for cases like this"
+    if lift >= 0.8:
+        return "about as common as in all past cases"
+    return "less common than usual for cases like this"
+
+
+CHECK_LINE = (
+    "An article that appears in the past cases but is not more common than usual for cases "
+    "like this is weak evidence: include it only if the facts of this case show that complaint."
+)
+
+
+class GraphPlusRAG:
+    """RAG's exact context block plus one compact graph-evidence block (P2c, docs/adr/0012).
+
+    Nothing of RAG's context is removed or changed; the added block comes from the HydraDB
+    traversal over a wider neighbourhood (the same TF-IDF seeds, RAG's 5 cases first): per
+    article, how many of the k_seeds similar cases alleged it, its share in all training cases,
+    the lift, the Article 14 accessory rule and concept routes.
+    """
+
+    uses_llm = True
+
+    def __init__(
+        self,
+        variant: str = "flags",
+        retriever: str = "tfidf",
+        k_cases: int = 5,
+        k_articles: int = 4,
+        snippet_chars: int = 500,
+        guidance: str = "v1",
+        **params,
+    ):
+        from core.retrievers.rag import VectorRAG
+
+        if variant not in ("flags", "check"):
+            raise ValueError(f"unknown variant {variant!r}")
+        self.variant = variant
+        self.rag = VectorRAG(
+            retriever=retriever,
+            k_cases=k_cases,
+            k_articles=k_articles,
+            snippet_chars=snippet_chars,
+            guidance=guidance,
+        )
+        self.k_cases = k_cases
+        self.params = {**DEFAULTS, **params}
+
+    def graph_block(self, paths: Paths) -> tuple[str, list[dict[str, Any]]]:
+        rows = evidence_table(paths, self.params)
+        shown_cases = {a for c, _ in paths.seeds[: self.k_cases] for a in paths.alleges[c]}
+        keep = [
+            r
+            for r in rows
+            if r["article"] in shown_cases or (r["lift"] >= 2 and r["share_alleged"] >= 0.15)
+        ]
+        k = rows[0]["seeds"] if rows else self.params["k_seeds"]
+        lines = [
+            f"GRAPH EVIDENCE (the {k} most similar past cases, aggregated in the legal graph; "
+            "'usual' = share of all 9,000 past cases alleging the article):"
+        ]
+        for r in keep:
+            line = (
+                f"- Article {r['article']}: alleged in {r['similar_alleging']} of {k} similar "
+                f"cases ({r['share_alleged']:.0%}), usual {r['prior']:.0%}: "
+                f"{r['lift']:.1f}x, {lift_words(r['lift'])}."
+            )
+            if r["concepts"]:
+                line += " Facts mention " + ", ".join(f'"{c["concept"]}"' for c in r["concepts"])
+                line += " (Convention text)."
+            lines.append(line)
+        for a in sorted(paths.accessory & {r["article"] for r in keep}):
+            lines.append(
+                f"- Article {a} only applies together with another Convention right "
+                "(Convention text)."
+            )
+        if self.variant == "check":
+            lines.append(CHECK_LINE)
+        return "\n".join(lines), keep
+
+    def context(self, facts: Sequence[str]) -> tuple[str, dict[str, Any]]:
+        rag_context, rag_info = self.rag.context(facts)
+        paths = fetch(facts, self.params["k_seeds"], self.rag.retriever)
+        if [c for c, _ in paths.seeds[: self.k_cases]] != [c for c, _ in rag_info["neighbours"]]:
+            raise RuntimeError("graph seeds and rag neighbours differ")  # same retriever, same k
+        block, shown = self.graph_block(paths)
+        info = {
+            **rag_info,
+            "graph_block_articles": [r["article"] for r in shown],
+            "evidence_table": evidence_table(paths, self.params),
+        }
+        return rag_context.rstrip() + "\n\n" + block, info
