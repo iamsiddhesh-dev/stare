@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\"], \"violated\": [\"8\"], \"rationale\": {\"6\": \"The applicant raised issues regarding the fairness of criminal proceedings and use of evidence, but the core of the case concerns secret surveillance.\", \"8\": \"The interception and recording of the applicant's telephone conversations, including conversations with his defence counsel, constituted an interference with his right to respect for private life and correspondence.\"}}",
+ "prompt_tokens": 2913,
+ "completion_tokens": 88,
+ "latency_s": 1.25
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicants suffered from a failure or substantial delay by the State authorities in enforcing final domestic judgments rendered in their favour.\",\n    \"P1-1\": \"The non-enforcement of the final judicial decisions in the applicants' favour constituted an interference with their right to peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 2051,
+ "completion_tokens": 124,
+ "latency_s": 1.234
+}

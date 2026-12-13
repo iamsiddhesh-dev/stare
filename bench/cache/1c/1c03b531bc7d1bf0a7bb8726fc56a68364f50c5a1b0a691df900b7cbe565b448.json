@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"6\": \"The applicant complained about the unfairness and outcome of the civil proceedings concerning her title to the flat.\", \"P1-1\": \"The deprivation of the applicant's title to the flat purchased in good faith violated her right to peaceful enjoyment of her possessions.\"}}",
+ "prompt_tokens": 1842,
+ "completion_tokens": 84,
+ "latency_s": 1.172
+}

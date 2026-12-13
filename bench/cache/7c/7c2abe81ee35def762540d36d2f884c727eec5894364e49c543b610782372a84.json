@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"P1-1\": \"The requisition of the applicants' property and the disproportionately low rent imposed a disproportionate burden on them in violation of their property rights.\"\n  }\n}",
+ "prompt_tokens": 3928,
+ "completion_tokens": 85,
+ "latency_s": 2.313
+}

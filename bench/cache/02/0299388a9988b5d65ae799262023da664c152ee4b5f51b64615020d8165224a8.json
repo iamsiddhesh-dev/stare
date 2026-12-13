@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant suffered from severe medical conditions, including cancer and fecal incontinence, and was subjected to inadequate medical care and detention conditions that amounted to degrading treatment.\",\n    \"5\": \"The applicant's pre-trial detention was extended repeatedly based on standard grounds without adequately addressing his fragile health and whether continued detention remained compatible with his medical needs.\"\n  }\n}",
+ "prompt_tokens": 5122,
+ "completion_tokens": 127,
+ "latency_s": 1.516
+}

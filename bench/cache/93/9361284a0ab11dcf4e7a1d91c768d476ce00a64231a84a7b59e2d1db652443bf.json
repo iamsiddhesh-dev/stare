@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The authorities failed to enforce for years a final judicial decision ordering the start of a preferential privatisation procedure in the applicant's favour.\",\n    \"P1-1\": \"The prolonged failure to enforce the final judgment in the applicant's favour violated her right to the peaceful enjoyment of her possessions.\"\n  }\n}",
+ "prompt_tokens": 3305,
+ "completion_tokens": 125,
+ "latency_s": 0.953
+}

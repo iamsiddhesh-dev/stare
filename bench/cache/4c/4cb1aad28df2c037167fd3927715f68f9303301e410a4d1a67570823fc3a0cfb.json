@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"5\": \"The applicant complained about the continuation and extension of his preventive detention, which falls under the right to liberty and security.\"\n  }\n}",
+ "prompt_tokens": 2993,
+ "completion_tokens": 64,
+ "latency_s": 1.312
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"3\": \"The applicant complained about the conditions of his detention in Lukiškės Prison, but the Court found no violation.\",\n    \"8\": \"The applicant complained about the restriction on his access to the Internet and correspondence while in prison.\",\n    \"14\": \"The applicant invoked discrimination regarding his access to information and education as a prisoner.\"\n  }\n}",
+ "prompt_tokens": 3786,
+ "completion_tokens": 121,
+ "latency_s": 1.188
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\", \"11\"], \"violated\": [\"3\", \"5\", \"6\", \"11\"], \"rationale\": {\"3\": \"The applicant raised a credible claim of ill-treatment by police during her arrest and the authorities failed to conduct an effective investigation.\", \"5\": \"The applicant's arrest and administrative detention constituted a deprivation of liberty that lacked proper lawfulness and safeguards.\", \"6\": \"The court proceedings lacked fairness, notably regarding the denial of legal assistance and failure to examine key defense evidence.\", \"11\": \"The dispersal of the peaceful demonstrations and the applicant's subsequent conviction violated her freedom of peaceful assembly.\"}}",
+ "prompt_tokens": 3150,
+ "completion_tokens": 143,
+ "latency_s": 2.25
+}

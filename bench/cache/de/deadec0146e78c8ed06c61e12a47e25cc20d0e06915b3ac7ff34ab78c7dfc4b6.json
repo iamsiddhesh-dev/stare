@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"6\"], \"violated\": [\"3\", \"6\"], \"rationale\": {\"3\": \"The applicant complained about inadequate conditions of detention in the correctional facility.\", \"6\": \"The appeal proceedings were conducted in the absence of the applicant's counsel.\"}}",
+ "prompt_tokens": 2188,
+ "completion_tokens": 61,
+ "latency_s": 1.406
+}

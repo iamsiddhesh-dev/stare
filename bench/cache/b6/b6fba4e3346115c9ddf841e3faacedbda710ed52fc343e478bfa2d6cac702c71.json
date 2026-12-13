@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant suffered from severe diabetes and did not receive adequate medical care or supervision by an endocrinologist while in detention, leading to a deterioration of his health.\",\n    \"5\": \"The length and grounds of the applicant's pre-trial detention, along with aspects of the proceedings, raised issues under the right to liberty and security.\"\n  }\n}",
+ "prompt_tokens": 4909,
+ "completion_tokens": 128,
+ "latency_s": 3.172
+}

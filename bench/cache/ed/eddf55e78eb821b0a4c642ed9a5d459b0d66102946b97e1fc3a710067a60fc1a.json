@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The refusal of the domestic courts to recognize the applicant's gender change on the civil status register without a mandatory expert assessment violated his right to respect for private life.\"\n  }\n}",
+ "prompt_tokens": 4979,
+ "completion_tokens": 82,
+ "latency_s": 1.156
+}

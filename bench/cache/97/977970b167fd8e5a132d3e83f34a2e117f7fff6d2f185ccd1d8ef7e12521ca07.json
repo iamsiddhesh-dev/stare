@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the length and fairness of the civil proceedings concerning his claims, but the Court focused its main scrutiny on the privacy aspects.\",\n    \"8\": \"The collection, processing, and disclosure of the applicant's past psychiatric health data by his employer without his consent interfered with his right to respect for private life.\"\n  }\n}",
+ "prompt_tokens": 4021,
+ "completion_tokens": 120,
+ "latency_s": 1.235
+}

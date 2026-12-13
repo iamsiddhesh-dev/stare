@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's son died of positional asphyxia and neck injuries caused by the use of excessive and lethal force by prison officers during restraint.\",\n    \"3\": \"The use of a neck-hold and compressive force by prison officers against a vulnerable psychiatric detainee amounted to inhuman and degrading treatment resulting in his death.\"\n  }\n}",
+ "prompt_tokens": 5114,
+ "completion_tokens": 123,
+ "latency_s": 1.219
+}

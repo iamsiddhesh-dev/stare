@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant was kept in prolonged pre-trial detention based largely on stereotyped grounds without sufficient justification.\",\n    \"6\": \"The length of the criminal proceedings and the fairness aspects related to the presumption of innocence in official statements raised issues under Article 6.\"\n  }\n}",
+ "prompt_tokens": 4940,
+ "completion_tokens": 111,
+ "latency_s": 1.328
+}

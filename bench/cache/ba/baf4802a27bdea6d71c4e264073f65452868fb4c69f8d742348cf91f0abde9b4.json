@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\", \"P1-1\"], \"violated\": [\"2\", \"3\", \"5\", \"P1-1\"], \"rationale\": {\"2\": \"The use of lethal force by federal servicemen resulting in wounds and death engaged the right to life and the obligation to investigate.\", \"3\": \"The shooting, wounding, blindfolding, and brief detention of the applicants amounted to inhuman and degrading treatment.\", \"5\": \"The applicants were arbitrarily deprived of their liberty by being detained by military servicemen without legal safeguards.\", \"P1-1\": \"The destruction and taking of the applicants' livestock by the military constituted an unjustified interference with their possessions.\"}}",
+ "prompt_tokens": 5216,
+ "completion_tokens": 145,
+ "latency_s": 1.578
+}

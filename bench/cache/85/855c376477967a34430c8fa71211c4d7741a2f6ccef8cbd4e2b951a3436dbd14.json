@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\", \"P1-1\"], \"violated\": [\"8\", \"P1-1\"], \"rationale\": {\"6\": \"The applicant complained about the unfairness of the civil proceedings.\", \"8\": \"The applicant's eviction from her home interfered with her right to respect for her home.\", \"P1-1\": \"The deprivation of the applicant's title to the flat interfered with her peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 2205,
+ "completion_tokens": 98,
+ "latency_s": 1.203
+}

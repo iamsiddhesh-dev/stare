@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"5\": \"The applicant complained about his confinement in a psychiatric hospital, but the Court did not find a violation of his right to liberty.\",\n    \"6\": \"The applicant complained that the dismissal of his appeal as out of time infringed his right of access to a court and fairness of proceedings.\"\n  }\n}",
+ "prompt_tokens": 3106,
+ "completion_tokens": 103,
+ "latency_s": 1.5
+}

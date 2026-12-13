@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The length of the enforcement proceedings and the failure to enforce a final court judgment within a reasonable time violated the right to a fair trial.\",\n    \"P1-1\": \"The non-enforcement of the final judicial decision ordering the payment of salary arrears and social security contributions interfered with the applicants' peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 1909,
+ "completion_tokens": 131,
+ "latency_s": 1.485
+}

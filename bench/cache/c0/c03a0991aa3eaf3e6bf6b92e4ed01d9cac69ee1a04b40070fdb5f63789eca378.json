@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [\n    \"10\"\n  ],\n  \"rationale\": {\n    \"10\": \"The conviction of a journalist for defamation in relation to news broadcasts concerning matters of public interest interfered with his right to freedom of expression without sufficient justification.\"\n  }\n}",
+ "prompt_tokens": 4173,
+ "completion_tokens": 81,
+ "latency_s": 1.172
+}

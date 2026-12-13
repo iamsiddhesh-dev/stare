@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's pre-trial detention was extended multiple times based essentially on stereotyped grounds without sufficient justification, violating his right to liberty and security.\"\n  }\n}",
+ "prompt_tokens": 2120,
+ "completion_tokens": 79,
+ "latency_s": 1.797
+}

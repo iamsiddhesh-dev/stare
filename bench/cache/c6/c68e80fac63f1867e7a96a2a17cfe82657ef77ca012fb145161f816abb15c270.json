@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant was detained pursuant to an unjustified detention order and was denied compensation for this detention.\",\n    \"6\": \"The applicant was denied the right to participate in person in civil paternity proceedings against him while detained.\",\n    \"8\": \"The police searched the applicant's home without sufficient justification and the courts refused compensation.\"\n  }\n}",
+ "prompt_tokens": 2900,
+ "completion_tokens": 135,
+ "latency_s": 1.0
+}

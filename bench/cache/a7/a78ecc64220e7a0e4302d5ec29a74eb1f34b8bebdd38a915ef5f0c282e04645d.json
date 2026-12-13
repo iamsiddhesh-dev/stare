@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"8\",\n    \"9\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained about inadequate detention conditions, overcrowding, and a lack of medical care during his detention in the SIZO.\",\n    \"5\": \"The applicant raised issues concerning the lawfulness and procedural aspects of his arrest and detention.\",\n    \"6\": \"The applicant alleged a violation of his defence rights regarding access to a lawyer in private prior to questioning.\",\n    \"8\": \"The applicant complained about unjustified restrictions on his family visits and correspondence while in detention.\",\n    \"9\": \"The applicant alleged that his freedom of religion was violated by being denied access to a priest and having his religious items seized.\"\n  }\n}",
+ "prompt_tokens": 4382,
+ "completion_tokens": 205,
+ "latency_s": 1.469
+}

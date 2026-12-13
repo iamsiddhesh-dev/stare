@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was not properly notified of the court hearing concerning his contact rights, violating his right to a fair trial.\",\n    \"8\": \"The decision-making process regarding the restriction of the applicant's contact with his son failed to strike a fair balance and respect his family life.\"\n  }\n}",
+ "prompt_tokens": 5269,
+ "completion_tokens": 117,
+ "latency_s": 1.812
+}

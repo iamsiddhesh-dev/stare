@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The applicant complained about the unfairness of the civil proceedings resulting from the Court of Cassation's contradictory decisions on the admissibility of appeals.\", \"P1-1\": \"The applicant's property rights over his house and land were affected by the final judicial decision overturning the appeal judgment in favour of the respondents.\"}}",
+ "prompt_tokens": 2519,
+ "completion_tokens": 98,
+ "latency_s": 1.125
+}

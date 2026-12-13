@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's pre-trial detention was extended multiple times without sufficient and relevant reasons, in violation of Article 5 § 3.\",\n    \"6\": \"The applicant was convicted by a court whose composition was not in accordance with the law and was denied the opportunity to cross-examine key prosecution witnesses, violating the fairness requirements of Article 6.\"\n  }\n}",
+ "prompt_tokens": 2739,
+ "completion_tokens": 131,
+ "latency_s": 1.375
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The length of the restitution and administrative proceedings exceeded a reasonable time.\",\n    \"P1-1\": \"The prolonged non-enforcement and delayed determination of the applicants' compensation for expropriated property infringed their peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 2224,
+ "completion_tokens": 112,
+ "latency_s": 0.953
+}
