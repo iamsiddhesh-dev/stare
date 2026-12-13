@@ -27,8 +27,8 @@ dev_sample:
 systems:
   llm_only: {}
   rag:
-    retriever: tfidf  # tfidf | bge | hybrid (chosen on dev with LLM-free label voting)
-    k_cases: 10
+    retriever: tfidf  # tfidf | bge | hybrid; tf-idf won on dev label voting (docs/adr/0004)
+    k_cases: 5  # dev tune grid: 3, 5, 10, 20 -> 5 best (docs/adr/0007)
     k_articles: 4
     snippet_chars: 500
     show_votes: false
@@ -39,4 +39,8 @@ systems:
     threshold: 0.4
 
 # The runs `make eval` replays from the cache (no API key) to regenerate bench/results/dev.md.
-eval_suite: []
+eval_suite:
+  - {tag: llm-only, system: llm_only}
+  - {tag: knn-vote, system: knn}
+  - {tag: rag, system: rag, compare_to: llm-only}
+
