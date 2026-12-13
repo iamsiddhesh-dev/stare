@@ -318,8 +318,16 @@ class GraphRAG:
     uses_llm = True
 
     def __init__(
-        self, k_cases: int = 5, snippet_chars: int = 500, max_candidates: int = 6, **params
+        self,
+        k_cases: int = 5,
+        snippet_chars: int = 500,
+        max_candidates: int = 6,
+        show: str = "all",
+        **params,
     ):
+        if show not in ("all", "strong"):
+            raise ValueError(f"unknown show {show!r}")
+        self.show = show  # "all": strong, moderate and weak with lift >= 1; "strong": score >= 1
         self.params = {**DEFAULTS, **params}
         self.k_cases = k_cases
         self.snippet_chars = snippet_chars
@@ -339,8 +347,12 @@ class GraphRAG:
         # A weak candidate that is rarer among the neighbours than overall (lift < 1) is evidence
         # against the article, so it is not listed; concept routes still list it.
         shown = [c for c in cands if c.score >= 0.5 or c.lift >= 1 or c.routes["concepts"]]
+        if self.show == "strong":
+            shown = [c for c in cands if c.score >= 1]
         for c in shown[: self.max_candidates]:
             lines.append(f"- Article {c.article} ({c.title}): {c.support} support. {c.path}.")
+        if not shown:
+            lines.append("- none: no article has strong support from the graph")
         lines.append(
             "\nMOST SIMILAR PAST CASES (with the articles alleged and the articles found violated):"
         )
