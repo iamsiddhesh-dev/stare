@@ -18,20 +18,23 @@
   "accessory_articles": [
    "14"
   ],
-  "accessory_edges": 9
+  "accessory_edges": 9,
+  "protocol_sources": 31,
+  "rules": 5,
+  "values_created": 0
  },
  "seconds": {
-  "convention": 15.2,
-  "cases": 123.8,
-  "stats_rules": 55.4
+  "convention": 13.7,
+  "cases": 135.5,
+  "stats_rules": 62.3
  },
  "counts": {
   "nodes": {
-   "Entity": 9227,
-   "Source": 23,
-   "SourceVersion": 23,
-   "Chunk": 23,
-   "Evidence": 310
+   "Entity": 9338,
+   "Source": 54,
+   "SourceVersion": 54,
+   "Chunk": 54,
+   "Evidence": 520
   },
   "edges": {
    "ALLEGES": 13165,
@@ -39,8 +42,8 @@
    "ENGAGES": 190,
    "CO_ALLEGED": 86,
    "ACCESSORY_TO": 9,
-   "HAS_VALUE": 1,
-   "all_relates_incl_history": 24444
+   "HAS_VALUE": 5,
+   "all_relates_incl_history": 24536
   }
  }
 }
