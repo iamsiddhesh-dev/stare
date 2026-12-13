@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the unfairness of the civil proceedings concerning the nullity of his contracts and the lack of an independent and impartial tribunal.\",\n    \"P1-1\": \"The domestic courts' decisions declaring the applicant's property contracts null and void constituted an interference with his right to the peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 5668,
+ "completion_tokens": 130,
+ "latency_s": 1.125
+}

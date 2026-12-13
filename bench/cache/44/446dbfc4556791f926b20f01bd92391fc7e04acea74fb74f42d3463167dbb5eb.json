@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"14\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The restriction of the first applicant's parental authority and interference with family life violated his right to respect for family life.\", \"14\": \"The applicant alleged discrimination on the ground of his mental disability in the enjoyment of his family life rights.\"}}",
+ "prompt_tokens": 5578,
+ "completion_tokens": 76,
+ "latency_s": 1.031
+}

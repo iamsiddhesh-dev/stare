@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's pre-trial detention was extended repeatedly based largely on the gravity of the charges without sufficient justification.\",\n    \"6\": \"The applicant was convicted by a court whose composition raised issues and was denied the opportunity to cross-examine key prosecution witnesses whose written testimonies were read out.\"\n  }\n}",
+ "prompt_tokens": 3145,
+ "completion_tokens": 118,
+ "latency_s": 1.062
+}

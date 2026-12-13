@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"8\"], \"violated\": [\"3\", \"8\"], \"rationale\": {\"3\": \"The authorities failed to conduct an effective investigation into the credible allegations of child abuse and ill-treatment of the applicant's daughter.\", \"8\": \"The domestic proceedings concerning the determination of the child's residence and the interference with family life failed to properly protect the applicant's right to respect for his family life.\"}}",
+ "prompt_tokens": 5705,
+ "completion_tokens": 93,
+ "latency_s": 1.671
+}

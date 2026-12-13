@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness and outcome of the civil proceedings for damages related to the seizure of his property.\",\n    \"P1-1\": \"The unjustified seizure of the applicant's racing car and subsequent court decisions denying him compensation interfered with his peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 4667,
+ "completion_tokens": 116,
+ "latency_s": 1.797
+}

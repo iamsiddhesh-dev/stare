@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness and length of the civil proceedings, but the domestic courts' decisions were reasoned and not arbitrary.\",\n    \"P1-1\": \"The applicant alleged a disproportionate restriction on his property rights through court-enforced easements, but the interference was lawful and aimed at land consolidation.\"\n  }\n}",
+ "prompt_tokens": 4511,
+ "completion_tokens": 112,
+ "latency_s": 1.39
+}

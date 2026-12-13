@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was convicted of forgery and use of forged documents without being afforded the opportunity to examine or have examined the principal expert witness against him, thereby rendering the criminal proceedings unfair.\"\n  }\n}",
+ "prompt_tokens": 4221,
+ "completion_tokens": 84,
+ "latency_s": 1.032
+}

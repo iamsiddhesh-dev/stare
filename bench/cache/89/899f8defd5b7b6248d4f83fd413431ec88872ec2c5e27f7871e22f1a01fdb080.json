@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was convicted of an offence allegedly incited by police agents and the domestic courts failed to properly examine his entrapment plea and refused to hear the undercover agents.\"}}",
+ "prompt_tokens": 3300,
+ "completion_tokens": 56,
+ "latency_s": 0.969
+}

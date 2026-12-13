@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"P1-1\": \"The prolonged failure of the authorities to provide the promised compensation in kind (a garage) following the expropriation of the applicants' property violated their right to peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 2368,
+ "completion_tokens": 67,
+ "latency_s": 0.953
+}

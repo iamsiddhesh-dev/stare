@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"5\": \"The applicant complained about the lawfulness of his pre-trial detention and the decisions refusing his release on bail, but the Court found no violation of Article 5.\"\n  }\n}",
+ "prompt_tokens": 3598,
+ "completion_tokens": 74,
+ "latency_s": 1.031
+}

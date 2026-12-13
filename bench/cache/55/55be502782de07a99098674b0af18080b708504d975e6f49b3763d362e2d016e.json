@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The premature termination of the applicant's mandate as Vice-President of the Supreme Court and the lack of judicial review of that measure breached his right of access to a court.\"\n  }\n}",
+ "prompt_tokens": 2933,
+ "completion_tokens": 72,
+ "latency_s": 1.219
+}

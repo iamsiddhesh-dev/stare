@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [\n    \"8\",\n    \"14\"\n  ],\n  \"rationale\": {\n    \"8\": \"The applicant's exclusion from Russia and separation from her family solely on the ground of her HIV-positive status constituted an unjustified interference with her right to respect for her private and family life.\",\n    \"14\": \"The restriction of the applicant's rights based on her health status (HIV infection) amounted to discrimination in the enjoyment of her Convention rights.\"\n  }\n}",
+ "prompt_tokens": 4126,
+ "completion_tokens": 134,
+ "latency_s": 1.094
+}

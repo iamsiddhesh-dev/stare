@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant faced a real risk of ill-treatment upon extradition to Uzbekistan, and his detention conditions and extradition efforts engaged Article 3.\", \"5\": \"The applicant's detention pending extradition was prolonged and lacked sufficient review, violating his right to liberty and security under Article 5.\"}}",
+ "prompt_tokens": 4317,
+ "completion_tokens": 86,
+ "latency_s": 1.015
+}

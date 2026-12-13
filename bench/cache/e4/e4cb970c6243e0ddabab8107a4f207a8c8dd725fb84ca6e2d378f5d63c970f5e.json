@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"2\": \"The applicant complained about the ineffective investigation into her husband's death on board a ship and the authorities' failure to properly examine whether dangerous working conditions caused his death.\"\n  }\n}",
+ "prompt_tokens": 5488,
+ "completion_tokens": 74,
+ "latency_s": 0.953
+}

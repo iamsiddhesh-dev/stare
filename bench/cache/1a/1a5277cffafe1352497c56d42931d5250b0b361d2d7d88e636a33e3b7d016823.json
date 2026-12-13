@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the delayed enforcement of a final judicial decision awarding her an allowance.\",\n    \"P1-1\": \"The delayed enforcement of the judicial award infringed the applicant's right to peaceful enjoyment of her possessions.\"\n  }\n}",
+ "prompt_tokens": 2225,
+ "completion_tokens": 111,
+ "latency_s": 2.515
+}

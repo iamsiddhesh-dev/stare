@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\",\n    \"5\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\",\n    \"5\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"2\": \"The state was responsible for the life-threatening use of force by servicemen against the applicants and for failing to conduct an effective investigation into the shooting.\",\n    \"3\": \"The applicants were subjected to physical violence and ill-treatment by military servicemen, amounting to inhuman and degrading treatment.\",\n    \"5\": \"The applicants were unlawfully detained by military servicemen at their unit after the shooting without any legal procedure.\",\n    \"P1-1\": \"The applicants were deprived of their cattle, which were seized and consumed by the military servicemen without compensation.\"\n  }\n}",
+ "prompt_tokens": 5771,
+ "completion_tokens": 196,
+ "latency_s": 1.235
+}

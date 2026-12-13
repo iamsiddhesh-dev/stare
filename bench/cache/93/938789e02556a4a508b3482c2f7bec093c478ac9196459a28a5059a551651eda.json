@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"10\": \"The applicant complained about the restriction of his right to obtain information via the Internet while in prison.\"\n  }\n}",
+ "prompt_tokens": 4319,
+ "completion_tokens": 62,
+ "latency_s": 1.172
+}

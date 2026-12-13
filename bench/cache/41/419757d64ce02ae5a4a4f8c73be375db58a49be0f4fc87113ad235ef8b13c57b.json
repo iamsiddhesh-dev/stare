@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the length and fairness of the custody and related proceedings, but the core of the case concerns child custody and family life.\",\n    \"8\": \"The failure of the authorities to effectively enforce the applicant's custody rights and ensure her right to respect for her family life amounted to a violation of Article 8.\"\n  }\n}",
+ "prompt_tokens": 5558,
+ "completion_tokens": 121,
+ "latency_s": 1.141
+}

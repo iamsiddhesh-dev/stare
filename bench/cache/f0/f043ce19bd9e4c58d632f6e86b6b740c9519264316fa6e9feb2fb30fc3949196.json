@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant was kept in pre-trial detention for an extended period based on stereotyped grounds without relevant and sufficient justification, as acknowledged by the Government.\"}}",
+ "prompt_tokens": 2339,
+ "completion_tokens": 53,
+ "latency_s": 0.781
+}

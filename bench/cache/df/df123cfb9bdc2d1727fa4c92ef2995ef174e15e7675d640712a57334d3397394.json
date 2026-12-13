@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was questioned without a lawyer and his initial self-incriminating statements were used indirectly in his criminal conviction, rendering the proceedings unfair.\"\n  }\n}",
+ "prompt_tokens": 4164,
+ "completion_tokens": 77,
+ "latency_s": 1.11
+}
