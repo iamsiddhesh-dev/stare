@@ -38,7 +38,7 @@ systems:
     k_cases: 10
     threshold: 0.4
 
-  # Graph system, FROZEN 2026-12-13 for the test runs (docs/adr/0009). Scoring chosen LLM-free on
+  # Graph system, FROZEN 2026-12-13 for the test runs (docs/adr/0009, 0010). Scoring chosen LLM-free on
   # the 800 dev cases outside the 200-case LLM sample (scripts/tune_graph.py,
   # bench/results/graph_ablation.md). Same seeds (TF-IDF), facts budget and prompt skeleton as rag.
   graph:
@@ -52,6 +52,10 @@ systems:
     k_cases: 5  # past cases shown in the prompt (same as rag)
     snippet_chars: 500
     max_candidates: 6
+    # Prompt lists only strong candidates (score >= 1). The first freeze ("all": strong, moderate,
+    # weak) made the model over-include on the 50 tune cases (B micro 77.8 vs rag 85.2); a proxy
+    # comparison on gemini-3.1-flash-lite picked "strong" (docs/adr/0010). FINAL for test runs.
+    show: strong
   graph_vote:  # the same graph scoring with no LLM (the graph's counterpart of knn vote)
     k_seeds: 50
     sim_power: 4
