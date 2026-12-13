@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\"],\n  \"violated\": [\"3\"],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to physical ill-treatment by police while in custody and the state failed to conduct an effective investigation into his credible allegations.\",\n    \"5\": \"The applicant was arrested and detained at a police station, raising issues regarding the lawfulness and procedural safeguards of his deprivation of liberty.\"\n  }\n}",
+ "prompt_tokens": 3448,
+ "completion_tokens": 100,
+ "latency_s": 1.938
+}

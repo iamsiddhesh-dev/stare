@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The requirement for a transsexual person to undergo a compulsory, invasive, and potentially humiliating medical expert assessment as a precondition for the legal recognition of their gender identity constitutes a disproportionate interference with their right to respect for private life.\"\n  }\n}",
+ "prompt_tokens": 5150,
+ "completion_tokens": 94,
+ "latency_s": 1.468
+}

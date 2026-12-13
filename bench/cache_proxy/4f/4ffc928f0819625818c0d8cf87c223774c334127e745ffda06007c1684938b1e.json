@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The involuntary psychiatric detention of the applicant must comply with the strict procedural and substantive requirements of Article 5, which were not fully met in this case.\",\n    \"6\": \"The applicant complained about the effectiveness of his legal representation during the court proceedings for his involuntary hospitalisation.\"\n  }\n}",
+ "prompt_tokens": 2980,
+ "completion_tokens": 97,
+ "latency_s": 1.015
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"7\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant complained that the court's reformulation of the test for contempt of court during the proceedings violated the principle of legal certainty and the right to a fair trial.\",\n    \"7\": \"The applicant complained that the imposition of a custodial sentence for contempt of court based on a newly formulated test violated the prohibition against retrospective criminal law.\"\n  }\n}",
+ "prompt_tokens": 5803,
+ "completion_tokens": 107,
+ "latency_s": 2.844
+}

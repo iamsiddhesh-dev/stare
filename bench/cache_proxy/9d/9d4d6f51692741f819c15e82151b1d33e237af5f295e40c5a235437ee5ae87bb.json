@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was not properly notified of the hearing, which deprived him of the opportunity to participate in the proceedings and present his case effectively.\",\n    \"8\": \"The domestic courts failed to conduct a thorough assessment of the child's best interests and failed to facilitate contact between the father and son, thereby disproportionately interfering with the applicant's right to family life.\"\n  }\n}",
+ "prompt_tokens": 5545,
+ "completion_tokens": 133,
+ "latency_s": 1.594
+}

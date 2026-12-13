@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant was detained without a valid court order for a period, and the domestic courts failed to provide an effective remedy for this unlawful detention.\",\n    \"6\": \"The applicant was denied a fair hearing in his civil claim for compensation, specifically regarding his absence from the appeal proceedings and the failure to ensure equality of arms.\"\n  }\n}",
+ "prompt_tokens": 2549,
+ "completion_tokens": 108,
+ "latency_s": 1.875
+}

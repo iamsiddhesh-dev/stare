@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant's removal from the courtroom during the examination of witnesses and the subsequent recharacterisation of the charges by the judge violated his right to a fair trial and the principle of equality of arms.\"\n  }\n}",
+ "prompt_tokens": 3775,
+ "completion_tokens": 77,
+ "latency_s": 1.14
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\"],\n  \"violated\": [\"3\"],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to ill-treatment by police while in custody and the authorities failed to conduct an effective investigation into his credible allegations.\"\n  }\n}",
+ "prompt_tokens": 3745,
+ "completion_tokens": 64,
+ "latency_s": 0.813
+}

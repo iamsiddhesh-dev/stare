@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"8\"],\n  \"violated\": [\"5\", \"8\"],\n  \"rationale\": {\n    \"5\": \"The applicant was deprived of his liberty in a social care home without adequate judicial review or procedural safeguards to challenge his detention.\",\n    \"8\": \"The involuntary placement in a social care home and the lack of effective judicial oversight regarding his guardianship and living arrangements constituted an unjustified interference with his private life.\"\n  }\n}",
+ "prompt_tokens": 4752,
+ "completion_tokens": 103,
+ "latency_s": 1.734
+}

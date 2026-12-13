@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant complains about the length and fairness of the proceedings, specifically the inconsistent application of the law and the failure of the courts to address the divergent case-law regarding the entry into force of the Regulations.\"\n  }\n}",
+ "prompt_tokens": 2889,
+ "completion_tokens": 78,
+ "latency_s": 0.828
+}

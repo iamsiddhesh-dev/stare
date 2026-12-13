@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"6\", \"P1-1\"],\n  \"rationale\": {\n    \"6\": \"The quashing of final and enforceable judgments by way of supervisory review violates the principle of legal certainty and the right to a fair trial.\",\n    \"P1-1\": \"The quashing of final judgments that awarded the applicants social benefits or property rights constitutes an unjustified interference with their peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 1957,
+ "completion_tokens": 111,
+ "latency_s": 1.047
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was denied a fair trial because the Court of Appeal proceeded with the hearing in his absence despite him not being duly notified in time to attend.\"\n  }\n}",
+ "prompt_tokens": 1687,
+ "completion_tokens": 67,
+ "latency_s": 1.031
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The refusal of the domestic courts to allow a change of gender on civil status records, despite the applicant having undergone irreversible gender reassignment surgery, constitutes an unjustified interference with the right to respect for private life.\"\n  }\n}",
+ "prompt_tokens": 5708,
+ "completion_tokens": 78,
+ "latency_s": 1.25
+}

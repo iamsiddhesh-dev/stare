@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The state's failure to facilitate the enforcement of custody and contact orders, resulting in the prolonged separation of a parent from their children, constitutes a violation of the right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 5844,
+ "completion_tokens": 76,
+ "latency_s": 0.891
+}

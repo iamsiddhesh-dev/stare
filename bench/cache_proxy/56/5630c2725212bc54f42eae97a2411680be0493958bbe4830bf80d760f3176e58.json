@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The case concerns the domestic courts' refusal to order the return of a child under the Hague Convention, which directly impacts the applicant's right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 4701,
+ "completion_tokens": 71,
+ "latency_s": 2.0
+}

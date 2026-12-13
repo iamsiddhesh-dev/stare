@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant's removal from the courtroom during the trial and the potential influence of pre-trial media coverage on the jury raised issues regarding the fairness of the proceedings and the right to participate in one's own defence.\"\n  }\n}",
+ "prompt_tokens": 3341,
+ "completion_tokens": 81,
+ "latency_s": 6.266
+}

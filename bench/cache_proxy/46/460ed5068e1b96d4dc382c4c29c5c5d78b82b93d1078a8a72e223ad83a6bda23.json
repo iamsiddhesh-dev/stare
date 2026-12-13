@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\"],\n  \"violated\": [\"3\", \"5\"],\n  \"rationale\": {\n    \"3\": \"The authorities failed to provide adequate medical care for the applicant's serious condition, including failing to perform timely surgery and provide necessary hygiene products, which amounted to inhuman and degrading treatment.\",\n    \"5\": \"The domestic courts failed to provide relevant and sufficient reasons for the applicant's continued detention, particularly in light of his deteriorating health and the non-violent nature of the charges.\"\n  }\n}",
+ "prompt_tokens": 5834,
+ "completion_tokens": 120,
+ "latency_s": 1.047
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant's detention on remand was extended repeatedly based on generic grounds without sufficient individualised justification.\",\n    \"6\": \"The applicant was denied a fair trial because his objections to detention were decided by courts without holding a hearing and based on restricted access to the investigation file.\"\n  }\n}",
+ "prompt_tokens": 2794,
+ "completion_tokens": 99,
+ "latency_s": 1.031
+}

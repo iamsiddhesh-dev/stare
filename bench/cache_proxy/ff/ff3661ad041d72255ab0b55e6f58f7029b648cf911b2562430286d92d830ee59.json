@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant was held in police custody without access to a lawyer and without being promptly informed of his rights or provided with the necessary procedural safeguards during his initial detention.\",\n    \"6\": \"The applicant's right to a fair trial was infringed due to the lack of legal assistance during the initial stages of the criminal investigation and the subsequent use of evidence obtained in the absence of a lawyer.\"\n  }\n}",
+ "prompt_tokens": 5756,
+ "completion_tokens": 137,
+ "latency_s": 1.187
+}

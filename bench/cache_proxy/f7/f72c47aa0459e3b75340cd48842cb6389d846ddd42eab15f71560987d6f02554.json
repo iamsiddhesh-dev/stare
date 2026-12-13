@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The applicant's conviction for defamation in his capacity as a former prosecutor commenting on matters of public interest regarding the prosecution service constituted an interference with his freedom of expression that was not necessary in a democratic society.\"}}",
+ "prompt_tokens": 4844,
+ "completion_tokens": 67,
+ "latency_s": 0.891
+}

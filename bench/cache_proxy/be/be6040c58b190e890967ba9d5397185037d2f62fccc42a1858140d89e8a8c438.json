@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"7\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was convicted of contempt of court based on a reformulated legal test that was arguably unforeseeable, violating the principle of legal certainty and the right to a fair trial.\",\n    \"7\": \"The applicant complained that the retrospective application of a new legal test for contempt of court violated the prohibition against the retrospective application of criminal law.\"\n  }\n}",
+ "prompt_tokens": 4554,
+ "completion_tokens": 122,
+ "latency_s": 1.921
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant's detention between 2 and 26 April 2004 lacked a specific legal order, and the domestic courts failed to provide a remedy for this period of unlawful detention.\",\n    \"6\": \"The domestic proceedings regarding the applicant's claim for compensation were unfair due to his absence and the failure to provide him with access to the case materials.\"\n  }\n}",
+ "prompt_tokens": 2192,
+ "completion_tokens": 119,
+ "latency_s": 5.172
+}

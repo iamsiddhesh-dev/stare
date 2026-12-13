@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the lack of notification for the hearing and the failure to properly consider expert evidence, which he argued undermined the fairness of the proceedings.\",\n    \"8\": \"The domestic courts' refusal to grant the father contact rights with his son, based on insufficient evidence and without a proper balancing of the child's interests, constituted an unjustified interference with his right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 4790,
+ "completion_tokens": 120,
+ "latency_s": 1.046
+}

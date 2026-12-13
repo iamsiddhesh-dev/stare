@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"6\", \"8\", \"9\"],\n  \"violated\": [\"3\", \"6\", \"8\", \"9\"],\n  \"rationale\": {\n    \"3\": \"The poor conditions of detention, including overcrowding and lack of hygiene leading to disease, constitute inhuman and degrading treatment.\",\n    \"6\": \"The denial of a private consultation with a lawyer before the initial questioning undermined the fairness of the criminal proceedings.\",\n    \"8\": \"The arbitrary refusal of family visits and the restriction of correspondence without sufficient justification violated the right to respect for family life.\",\n    \"9\": \"The unjustified interference with the applicant's ability to practice his religion and the seizure of religious items violated his freedom of religion.\"\n  }\n}",
+ "prompt_tokens": 3834,
+ "completion_tokens": 164,
+ "latency_s": 1.234
+}

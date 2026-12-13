@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The authorities' decision to place the child in a foster home outside the family network, despite the availability of the grandparents, constituted an interference with the applicant's right to respect for family life that was not sufficiently justified.\"\n  }\n}",
+ "prompt_tokens": 5424,
+ "completion_tokens": 81,
+ "latency_s": 0.891
+}

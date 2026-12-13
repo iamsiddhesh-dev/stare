@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"2\": \"The applicant claims that his expulsion to Iran would expose him to a real risk of death due to his political activities and conversion to Christianity.\",\n    \"3\": \"The applicant claims that his expulsion to Iran would expose him to a real risk of torture or inhuman treatment due to his political activities and conversion to Christianity.\"\n  }\n}",
+ "prompt_tokens": 4407,
+ "completion_tokens": 109,
+ "latency_s": 0.937
+}

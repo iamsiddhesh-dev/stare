@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"P1-1\"],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness and outcome of the administrative and judicial proceedings regarding the fines and the permit delays.\",\n    \"P1-1\": \"The confiscation of the company's assets as a penalty for operating without a permit, despite the applicant's efforts to comply with changing regulations, constituted an interference with the peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 4139,
+ "completion_tokens": 117,
+ "latency_s": 24.765
+}

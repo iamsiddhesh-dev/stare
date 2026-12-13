@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"P1-1\"],\n  \"violated\": [\"P1-1\"],\n  \"rationale\": {\n    \"P1-1\": \"The confiscation of the applicant's proceeds from its business activities, despite the company having acted in good faith while awaiting administrative permits, constituted a disproportionate interference with its peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 3190,
+ "completion_tokens": 85,
+ "latency_s": 1.093
+}

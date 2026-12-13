@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant complains about the fairness of the proceedings and the inconsistent application of the law by the domestic courts regarding her dismissal.\"\n  }\n}",
+ "prompt_tokens": 2406,
+ "completion_tokens": 61,
+ "latency_s": 0.812
+}

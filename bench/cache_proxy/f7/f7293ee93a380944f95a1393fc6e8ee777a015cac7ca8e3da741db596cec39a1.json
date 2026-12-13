@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"6\", \"P1-1\"],\n  \"rationale\": {\n    \"6\": \"The failure of the state to ensure the enforcement of final judicial decisions within a reasonable time violates the right to a fair trial.\",\n    \"P1-1\": \"The non-enforcement of a final judgment awarding pecuniary compensation constitutes an interference with the peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 2267,
+ "completion_tokens": 106,
+ "latency_s": 2.422
+}

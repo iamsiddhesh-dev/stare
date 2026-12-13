@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant challenged the fairness of the trial proceedings, specifically the admission of hearsay evidence from a witness who refused to testify, but the domestic courts properly balanced the probative value and the procedural safeguards.\"\n  }\n}",
+ "prompt_tokens": 5475,
+ "completion_tokens": 73,
+ "latency_s": 1.359
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"8\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"8\": \"The sale of the applicant's family home for a minor debt, despite the applicant's efforts to settle, constituted a disproportionate interference with his right to respect for his home.\",\n    \"P1-1\": \"The enforcement proceedings, which resulted in the loss of the applicant's property for a disproportionately small debt, failed to strike a fair balance between the public interest and the protection of the applicant's possessions.\"\n  }\n}",
+ "prompt_tokens": 5508,
+ "completion_tokens": 153,
+ "latency_s": 1.875
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant was detained without a specific legal order for a period of time, and the domestic courts failed to provide a remedy for this unlawful detention.\",\n    \"6\": \"The applicant was denied the right to participate in the appeal proceedings and was not provided with necessary case materials, violating the principle of equality of arms.\"\n  }\n}",
+ "prompt_tokens": 1594,
+ "completion_tokens": 107,
+ "latency_s": 2.203
+}

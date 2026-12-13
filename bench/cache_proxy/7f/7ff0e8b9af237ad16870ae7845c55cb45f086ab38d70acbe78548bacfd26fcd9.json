@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"P1-1\"],\n  \"rationale\": {\n    \"6\": \"The applicant challenged the fairness of the administrative offence proceedings and the assessment of evidence by the authorities.\",\n    \"P1-1\": \"The total confiscation of the EUR 180,000 as a protective measure for a failure to declare cash upon entry was disproportionate and lacked a fair balance between the public interest and the applicant's property rights.\"\n  }\n}",
+ "prompt_tokens": 3766,
+ "completion_tokens": 121,
+ "latency_s": 1.156
+}

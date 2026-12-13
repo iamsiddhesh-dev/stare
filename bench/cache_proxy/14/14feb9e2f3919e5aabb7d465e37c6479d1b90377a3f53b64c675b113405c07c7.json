@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The applicant was subjected to involuntary psychiatric detention, which requires strict compliance with the procedural and substantive requirements of Article 5.\"\n  }\n}",
+ "prompt_tokens": 3604,
+ "completion_tokens": 61,
+ "latency_s": 1.203
+}
