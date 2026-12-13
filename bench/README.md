@@ -8,9 +8,12 @@ every number offline from the committed cache.
 ```
 make setup        # python 3.12 env via uv
 make data         # LexGLUE ECtHR (pinned revision) + the Convention text
-make index        # local bge-small embeddings + TF-IDF index (about 1 h on a 4-core laptop)
+make index        # Convention chunks (bge-small), training labels, TF-IDF index (minutes)
 make eval         # replays bench/config.yaml eval_suite from bench/cache -> bench/results/dev.md
 ```
+
+`make index-bge` (about 85 minutes on a 4-core laptop) adds the bge vectors of training
+paragraphs; only `make tune-retrieval`, the retriever comparison, needs them.
 
 `make eval` makes no network calls to an LLM: every prompt is rebuilt from code and data,
 hashed, and looked up in `bench/cache/`. A missing entry is an error, not a silent API call.

@@ -1,7 +1,7 @@
 # one line per step; see the readme for the same commands without make
 COMPOSE = docker compose -f infra/docker-compose.yml
 
-.PHONY: setup up down smoke data freeze check index tune-retrieval eval eval-fresh
+.PHONY: setup up down smoke data freeze check index index-bge tune-retrieval eval eval-fresh
 
 setup:
 	uv sync
@@ -28,8 +28,13 @@ check:
 	uv run ruff format --check
 	uv run pytest
 
+# articles, training labels, tf-idf: all that make eval needs (a few minutes)
 index:
 	uv run python -m core.embed
+
+# bge vectors of sampled training paragraphs (about 85 min); only for make tune-retrieval
+index-bge:
+	uv run python -m core.embed --train-embeddings
 
 tune-retrieval:
 	uv run python scripts/tune_retrieval.py

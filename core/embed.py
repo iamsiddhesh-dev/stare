@@ -1,6 +1,7 @@
 """Local embeddings (bge-small via fastembed) and the indexes the retrievers read.
 
-Built once by `make index` into data/index/ (gitignored, rebuilt from the dataset):
+Built once by `make index` into data/index/ (gitignored, rebuilt from the dataset); the
+training-paragraph vectors only by `make index-bge`:
 - train_chunks.npy: float16, one row per sampled training paragraph, L2-normalised.
 - train_chunks.json: for each row, the case id and paragraph number.
 - train_cases.json: for each training case, its labels for task A and task B.
@@ -86,7 +87,9 @@ def article_chunks() -> list[dict[str, str]]:
     return chunks
 
 
-def build_index() -> None:
+def build_index(train_embeddings: bool = False) -> None:
+    """Articles, training labels and the TF-IDF index (minutes). The bge vectors of training
+    paragraphs (about 85 minutes) are only needed to rerun the retriever comparison."""
     import time
 
     from core.data import ecthr
@@ -104,6 +107,13 @@ def build_index() -> None:
         for a, b in zip(train_a, train_b, strict=True)
     ]
     (INDEX_DIR / "train_cases.json").write_text(json.dumps(cases), encoding="utf-8")
+
+    from core.retrievers.rag import tfidf_index
+
+    tfidf_index()
+    print("tf-idf index: done", flush=True)
+    if not train_embeddings:
+        return
 
     meta, texts = [], []
     for case in train_b:
@@ -164,4 +174,6 @@ def article_index() -> tuple[list[dict], np.ndarray]:
 
 
 if __name__ == "__main__":
-    build_index()
+    import sys
+
+    build_index(train_embeddings="--train-embeddings" in sys.argv)
