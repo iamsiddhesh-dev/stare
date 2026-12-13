@@ -1,0 +1,48 @@
+/* Ported from the approved prototype: matters.html. */
+@layer components {
+  .pg-matters {
+  .page { padding-block: 48px 96px; display: grid; gap: 28px; }
+    .page-h { display: flex; align-items: flex-end; gap: 16px 24px; flex-wrap: wrap; }
+    .page-h > div { flex: 1 1 320px; display: grid; gap: 8px; }
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-rule); }
+    .stats > div { padding: 18px 22px; display: grid; gap: 4px; border-left: 1px solid var(--color-rule); }
+    .stats > div:first-child { border-left: 0; }
+    .stats span { font-size: 14px; color: var(--color-ink-3); }
+    .stats b { font: 900 44px/1 var(--font-dot); letter-spacing: -0.03em; }
+    @media (max-width: 760px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .stats > div:nth-child(3) { border-left: 0; } .stats > div:nth-child(n+3) { border-top: 1px solid var(--color-rule); } }
+    .tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .search { position: relative; flex: 1 1 260px; max-width: 360px; }
+    .search svg { position: absolute; left: 13px; top: 50%; width: 16px; height: 16px; transform: translateY(-50%); color: var(--color-ink-3); }
+    .search .input { height: 42px; padding-left: 38px; }
+    .tools .select { width: auto; height: 42px; font-size: 14.5px; }
+    .toggle { height: 42px; padding: 0 14px; border: 0; border-radius: var(--radius-md); background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-rule-2); display: inline-flex; gap: 8px; align-items: center; font: 500 14.5px/1 var(--font-sans); }
+    .toggle i { width: 8px; height: 8px; background: var(--color-warn-line); }
+    .toggle[aria-pressed="true"] { background: var(--color-ink); color: var(--color-paper); box-shadow: none; }
+    .tablebox { border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-rule); overflow: hidden; }
+    .t { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 15px; }
+    .t th, .t td { padding: 16px 18px; text-align: left; border-bottom: 1px solid var(--color-rule); vertical-align: middle; white-space: nowrap; }
+    .t thead th { font: 600 13px/1.2 var(--font-sans); color: var(--color-ink-3); background: rgba(235,231,218,.45); }
+    .t tbody tr { cursor: pointer; transition: background-color .15s; }
+    .t tbody tr:hover { background: #FBF9F2; }
+    .t tbody tr:last-child td, .t tbody tr:last-child th { border-bottom: 0; }
+    .t th[scope="row"] { white-space: normal; }
+    .t .m { font: 600 15.5px/1.3 var(--font-sans); color: var(--color-ink); text-decoration: none; }
+    .t tbody tr:hover .m { text-decoration: underline; text-decoration-color: var(--color-green-3); }
+    .t .d { font-variant-numeric: tabular-nums; color: var(--color-ink-2); }
+    .t .x { color: var(--color-ink-3); }
+    .status { display: inline-flex; align-items: center; gap: 8px; }
+    .status i { width: 8px; height: 8px; border-radius: 50%; background: var(--color-ink-3); }
+    .status--draft i { background: var(--color-green-3); } .status--filed i { background: var(--color-ink); } .status--wait i { background: var(--color-warn-line); } .status--intake i { background: transparent; box-shadow: inset 0 0 0 1.5px var(--color-ink-3); }
+    @media (max-width: 1080px) {
+      .t thead { display: none; }
+      .t, .t tbody, .t tr, .t td, .t th { display: block; white-space: normal; }
+      .t tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; padding: 18px 20px; border-bottom: 1px solid var(--color-rule); }
+      .t tbody tr:last-child { border-bottom: 0; }
+      .t th, .t td { padding: 0; border: 0; }
+      .t th { grid-column: 1 / -1; }
+      .t td[data-l]::before { content: attr(data-l); display: block; font-size: 12.5px; color: var(--color-ink-3); margin-bottom: 2px; }
+      .t td.lw { grid-column: 1 / -1; }
+    }
+    @media (max-width: 640px) { .tools .select { flex: 1 1 140px; } .search { max-width: none; } }
+  }
+}
