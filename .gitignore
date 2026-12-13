@@ -1,0 +1,26 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# node
+node_modules/
+*.tsbuildinfo
+npm-debug.log*
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# local data and state (root only: core/data/ is source code)
+/data/
+/.hydradb/
+*.npy
+
+# bench/cache/ is deliberately not ignored: cached llm responses are committed
