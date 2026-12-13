@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\", \"6\"], \"rationale\": {\"3\": \"The applicant, a minor at the time, was subjected to police beatings, threats of sexual violence, and psychological pressure to extract a confession, and held in inadequate conditions.\", \"5\": \"The applicant's detention during multiple remittals lacked proper justification and time-limits, and he was not promptly brought before a judge after initial arrest.\", \"6\": \"The applicant's criminal proceedings suffered from the use of confessions obtained under duress and deficiencies in legal representation at the initial stage.\"}}",
+ "prompt_tokens": 5486,
+ "completion_tokens": 135,
+ "latency_s": 1.171
+}

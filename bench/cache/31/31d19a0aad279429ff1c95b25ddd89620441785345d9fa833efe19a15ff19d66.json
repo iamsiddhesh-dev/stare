@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant's detention order and subsequent arrest via Interpol lacked sufficient justification and procedural safeguards, as she was not properly summoned and the domestic courts failed to assess the necessity of her detention.\"}}",
+ "prompt_tokens": 3261,
+ "completion_tokens": 60,
+ "latency_s": 0.89
+}

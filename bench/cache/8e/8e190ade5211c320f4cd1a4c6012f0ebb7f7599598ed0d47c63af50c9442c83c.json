@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's psychiatric confinement in a hospital engaged his right to liberty, and the prolonged deprivation of liberty stemming from flawed appeal procedures that precluded a proper review of his detention breached Article 5.\",\n    \"6\": \"The applicant complained about the fairness of the criminal proceedings and the dismissal of his appeal on points of law as out of time.\"\n  }\n}",
+ "prompt_tokens": 3486,
+ "completion_tokens": 124,
+ "latency_s": 1.672
+}

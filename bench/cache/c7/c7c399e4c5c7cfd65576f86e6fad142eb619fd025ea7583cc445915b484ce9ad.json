@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [], \"rationale\": {\"6\": \"The applicant complained about the lack of an oral hearing and insufficient reasoning by the Administrative Court of Appeal, but the Court found no violation of the right to a fair trial.\"}}",
+ "prompt_tokens": 3436,
+ "completion_tokens": 55,
+ "latency_s": 0.859
+}

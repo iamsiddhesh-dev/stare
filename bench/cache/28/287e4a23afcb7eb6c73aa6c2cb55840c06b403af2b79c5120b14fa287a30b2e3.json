@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The applicant complained about the unfairness and quashing of a final judicial decision in his favour.\", \"P1-1\": \"The quashing of the final judgment recognizing his entitlement to a disability pension interfered with his property rights.\"}}",
+ "prompt_tokens": 2300,
+ "completion_tokens": 81,
+ "latency_s": 0.984
+}

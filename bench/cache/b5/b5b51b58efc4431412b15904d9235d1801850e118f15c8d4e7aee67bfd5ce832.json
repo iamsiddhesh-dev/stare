@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"P1-1\"], \"violated\": [\"8\", \"P1-1\"], \"rationale\": {\"8\": \"The deprivation of the applicant's title to her flat and the order for her eviction interfered with her right to respect for her home.\", \"P1-1\": \"The annulment of the applicant's title to the flat and the failure to enforce the monetary award against the seller constituted an unjustified interference with her peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 3344,
+ "completion_tokens": 103,
+ "latency_s": 0.969
+}

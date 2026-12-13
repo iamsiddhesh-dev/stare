@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant complained about the length and lawfulness of his pre-trial detention and related procedural issues.\", \"6\": \"The applicant complained about a breach of his right to defend himself through legal assistance of his own choosing during the detention extension hearing.\"}}",
+ "prompt_tokens": 2585,
+ "completion_tokens": 78,
+ "latency_s": 0.843
+}

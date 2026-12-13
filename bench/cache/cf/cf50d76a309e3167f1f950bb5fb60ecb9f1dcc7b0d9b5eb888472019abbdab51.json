@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\"], \"violated\": [\"8\"], \"rationale\": {\"6\": \"The applicant complained about the fairness and reasoning of the criminal proceedings concerning his refusal to provide a DNA sample.\", \"8\": \"The compulsory taking and retention of DNA samples following a criminal conviction constituted an interference with the applicant's right to respect for his private life.\"}}",
+ "prompt_tokens": 2972,
+ "completion_tokens": 79,
+ "latency_s": 1.234
+}

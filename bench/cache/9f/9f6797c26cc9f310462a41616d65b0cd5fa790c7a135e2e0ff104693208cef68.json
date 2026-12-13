@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"P1-1\": \"The demolition of the applicant's garage following the termination of the land lease interfered with his peaceful enjoyment of possessions without adequate procedural safeguards or compensation.\"\n  }\n}",
+ "prompt_tokens": 5415,
+ "completion_tokens": 87,
+ "latency_s": 0.984
+}

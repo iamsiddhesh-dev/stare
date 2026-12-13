@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to ill-treatment during his arrest and held in severely overcrowded and unsanitary conditions of detention.\",\n    \"6\": \"The fairness of the criminal proceedings was compromised by the reliance on covert telephone intercepts without adequate judicial review or access to the authorization.\"\n  }\n}",
+ "prompt_tokens": 4257,
+ "completion_tokens": 114,
+ "latency_s": 1.391
+}

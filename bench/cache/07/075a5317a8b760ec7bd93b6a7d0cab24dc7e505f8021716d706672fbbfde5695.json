@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The refusal of family reunification interfered with the applicants' private and family life, but the Court found this interference justified and proportionate.\",\n    \"14\": \"The applicants alleged indirect discrimination regarding the attachment requirement, but the Court found no violation of Article 14 in conjunction with Article 8.\"\n  }\n}",
+ "prompt_tokens": 5474,
+ "completion_tokens": 107,
+ "latency_s": 1.344
+}

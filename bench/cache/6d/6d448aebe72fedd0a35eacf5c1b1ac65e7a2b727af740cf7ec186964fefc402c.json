@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The length of the civil proceedings concerning child custody and contact rights, lasting nearly twenty years across multiple levels of jurisdiction, raised an issue regarding the right to a fair trial within a reasonable time.\"}}",
+ "prompt_tokens": 2529,
+ "completion_tokens": 61,
+ "latency_s": 0.969
+}

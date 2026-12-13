@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [\n    \"10\"\n  ],\n  \"rationale\": {\n    \"10\": \"The applicant's conviction for defamation as a journalist reporting on matters of public interest constituted an interference with his freedom of expression that was not necessary in a democratic society.\"\n  }\n}",
+ "prompt_tokens": 4550,
+ "completion_tokens": 85,
+ "latency_s": 1.015
+}

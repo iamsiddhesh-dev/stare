@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\"],\n  \"violated\": [\"3\", \"5\"],\n  \"rationale\": {\n    \"3\": \"The applicant, suffering from severe type-1 diabetes, did not receive adequate medical care and supervision by an endocrinologist in detention, causing his health to deteriorate and amounting to degrading treatment.\",\n    \"5\": \"The length of the applicant's pre-trial detention was excessively long, and the domestic courts repeatedly failed to provide sufficient and relevant reasons for keeping him in custody.\"\n  }\n}",
+ "prompt_tokens": 5446,
+ "completion_tokens": 120,
+ "latency_s": 1.734
+}

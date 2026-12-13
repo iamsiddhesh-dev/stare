@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"2\"],\n  \"violated\": [\"2\"],\n  \"rationale\": {\n    \"2\": \"The applicants' son was shot dead by a police officer during a poorly organised police training exercise, and the State failed to properly protect his right to life and investigate the incident.\"\n  }\n}",
+ "prompt_tokens": 5502,
+ "completion_tokens": 72,
+ "latency_s": 0.89
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant, a minor at the time, was subjected to physical violence and ill-treatment by police officers at the station to extract a confession, and the authorities failed to conduct an effective investigation.\",\n    \"5\": \"The applicant was held at the police station for approximately ten hours without any formal documents concerning his detention or any legitimate reasons provided by the authorities.\"\n  }\n}",
+ "prompt_tokens": 4094,
+ "completion_tokens": 132,
+ "latency_s": 1.078
+}

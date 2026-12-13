@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"8\",\n    \"14\"\n  ],\n  \"rationale\": {\n    \"8\": \"The Court examined the applicants' exclusion from their fathers' estates as children born outside marriage under the right to respect for private and family life.\",\n    \"14\": \"The differential treatment in inheritance rights based on birth outside marriage raised an issue of discrimination in conjunction with Article 8.\",\n    \"P1-1\": \"The applicants' complaints concerning their inheritance rights were also examined in relation to the protection of property.\"\n  }\n}",
+ "prompt_tokens": 4982,
+ "completion_tokens": 155,
+ "latency_s": 1.328
+}

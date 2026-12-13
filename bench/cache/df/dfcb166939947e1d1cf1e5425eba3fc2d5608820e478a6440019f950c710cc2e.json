@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"P1-1\": \"The applicants' property was expropriated for municipal and commercial development, raising issues as to the lawfulness, proportionality, and adequacy of compensation regarding their peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 5584,
+ "completion_tokens": 92,
+ "latency_s": 1.281
+}

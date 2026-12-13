@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant complained about the discrepancies concerning the exact time of his arrest and detention.\",\n    \"6\": \"The domestic courts convicted the applicant relying heavily on the pre-trial statements of absent victims without ensuring proper examination of these key witnesses at trial.\"\n  }\n}",
+ "prompt_tokens": 2838,
+ "completion_tokens": 104,
+ "latency_s": 1.047
+}

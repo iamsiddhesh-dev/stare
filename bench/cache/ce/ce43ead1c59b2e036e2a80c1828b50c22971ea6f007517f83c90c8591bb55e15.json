@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\"], \"violated\": [\"2\"], \"rationale\": {\"2\": \"The authorities failed to conduct an effective investigation into the death of the applicant's husband, who died in a fire caused by unlawfully transported dangerous goods.\"}}",
+ "prompt_tokens": 5635,
+ "completion_tokens": 53,
+ "latency_s": 1.062
+}

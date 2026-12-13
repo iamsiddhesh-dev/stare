@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicants' relative was killed and another applicant was seriously injured by gunfire from security forces during an operation, raising an issue under the right to life.\",\n    \"3\": \"The applicants complained of the use of lethal force and the circumstances surrounding the shooting, which falls to be examined under the prohibition of inhuman or degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 5637,
+ "completion_tokens": 120,
+ "latency_s": 1.062
+}

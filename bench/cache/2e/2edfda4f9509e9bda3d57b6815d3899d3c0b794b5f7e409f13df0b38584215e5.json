@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's husband died in detention as a result of inadequate medical care and delayed treatment for HIV and tuberculosis, and the authorities failed to conduct an effective investigation into his death.\",\n    \"3\": \"The inadequate medical care provided to the detainee suffering from severe HIV and tuberculosis, leading to his death in custody, amounted to inhuman and degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 3447,
+ "completion_tokens": 131,
+ "latency_s": 1.078
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicants complained about the length and fairness of the domestic proceedings concerning property restoration.\",\n    \"P1-1\": \"The delayed enforcement and inadequate calculation of compensation for nationalised property interfered with the applicants' right to the peaceful enjoyment of their possessions.\"\n  }\n}",
+ "prompt_tokens": 3962,
+ "completion_tokens": 111,
+ "latency_s": 1.016
+}

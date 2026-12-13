@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The refusal of the applicant's interpellations and the disciplinary sanction for his political speech constituted an interference with his freedom of expression.\"}}",
+ "prompt_tokens": 3674,
+ "completion_tokens": 53,
+ "latency_s": 0.969
+}

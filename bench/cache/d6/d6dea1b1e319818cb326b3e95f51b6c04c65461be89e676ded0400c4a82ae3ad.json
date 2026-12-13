@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was detained in overcrowded and poor conditions in Kresty remand prison.\",\n    \"5\": \"The applicants' pre-trial detention was extended repeatedly without adequate individual justification or speedy review.\",\n    \"6\": \"The criminal proceedings suffered from structural fairness issues, including restrictions on defence rights and holding trials inside a detention facility.\"\n  }\n}",
+ "prompt_tokens": 5209,
+ "completion_tokens": 137,
+ "latency_s": 1.765
+}

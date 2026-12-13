@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"10\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"10\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company was denied a fair trial because the domestic courts refused to examine key witnesses and evidence requested by the defense.\",\n    \"10\": \"The tax inspection and heavy financial penalties imposed on an independent television channel interfered with its freedom of expression.\",\n    \"P1-1\": \"The imposition of substantial tax arrears, fines, and the freezing of assets constituted an interference with the applicant company's peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 3689,
+ "completion_tokens": 157,
+ "latency_s": 1.187
+}
