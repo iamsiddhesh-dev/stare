@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained that the admission of hearsay evidence from a witness who could not be cross-examined violated his right to a fair trial, but the Court found that the trial judge had properly assessed the reliability and probative value of the evidence and provided sufficient safeguards to the jury.\"\n  }\n}",
+ "prompt_tokens": 4186,
+ "completion_tokens": 89,
+ "latency_s": 19.875
+}

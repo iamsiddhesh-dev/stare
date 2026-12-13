@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The domestic courts failed to conduct a proper assessment of the child's best interests and the possibility of resuming contact, particularly by failing to enforce the expert examination and relying on the guardian's obstruction, thereby disproportionately interfering with the applicant's right to family life.\"\n  }\n}",
+ "prompt_tokens": 5619,
+ "completion_tokens": 91,
+ "latency_s": 3.015
+}

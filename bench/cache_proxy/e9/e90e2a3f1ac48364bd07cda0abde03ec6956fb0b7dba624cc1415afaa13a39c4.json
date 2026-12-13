@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The total duration of the administrative proceedings, lasting nearly twelve years, exceeded a reasonable time.\",\n    \"P1-1\": \"The applicant's expectation of obtaining a pharmacy licence did not constitute a 'possession' protected under this article until the final decision was rendered.\"\n  }\n}",
+ "prompt_tokens": 1305,
+ "completion_tokens": 99,
+ "latency_s": 1.625
+}

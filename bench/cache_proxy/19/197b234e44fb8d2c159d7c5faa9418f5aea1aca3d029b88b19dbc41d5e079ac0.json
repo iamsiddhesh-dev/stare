@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\"],\n  \"violated\": [\"3\", \"5\"],\n  \"rationale\": {\n    \"3\": \"The authorities failed to conduct an effective investigation into the applicant's credible allegations of ill-treatment by police, and the state failed to provide a plausible explanation for her documented injuries.\",\n    \"5\": \"The applicant was held in police custody without any formal arrest record or procedural safeguards, constituting an arbitrary deprivation of liberty.\"\n  }\n}",
+ "prompt_tokens": 3965,
+ "completion_tokens": 108,
+ "latency_s": 3.734
+}

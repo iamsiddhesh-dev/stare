@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant's detention during the trial period lacked a specific legal basis, and the domestic courts failed to provide an effective remedy for this unlawful deprivation of liberty.\",\n    \"6\": \"The domestic proceedings regarding the compensation claim were unfair due to the applicant's inability to attend the appeal hearing and the failure to provide him with access to relevant case materials.\"\n  }\n}",
+ "prompt_tokens": 1892,
+ "completion_tokens": 115,
+ "latency_s": 4.422
+}

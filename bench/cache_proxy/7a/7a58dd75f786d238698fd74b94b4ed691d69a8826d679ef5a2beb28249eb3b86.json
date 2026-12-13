@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\"],\n  \"violated\": [\"3\"],\n  \"rationale\": {\n    \"3\": \"The state failed to provide adequate conditions of detention and necessary assistance for a severely disabled prisoner, amounting to inhuman and degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 2811,
+ "completion_tokens": 62,
+ "latency_s": 2.344
+}

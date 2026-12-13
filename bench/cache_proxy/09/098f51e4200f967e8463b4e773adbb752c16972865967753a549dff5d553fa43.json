@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The proceedings concerning the applicant's maintenance claim lasted for over two decades without reaching a final conclusion, which constitutes a violation of the right to a trial within a reasonable time.\"\n  }\n}",
+ "prompt_tokens": 3499,
+ "completion_tokens": 72,
+ "latency_s": 2.891
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"8\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The applicant's detention was prolonged beyond the purpose of deportation because it was made conditional upon the payment of detention expenses, rendering it arbitrary.\",\n    \"8\": \"The deprivation of citizenship and subsequent deportation interfered with the applicant's private and family life, though the Court often finds such measures lawful if based on public interest grounds.\"\n  }\n}",
+ "prompt_tokens": 2967,
+ "completion_tokens": 107,
+ "latency_s": 2.657
+}

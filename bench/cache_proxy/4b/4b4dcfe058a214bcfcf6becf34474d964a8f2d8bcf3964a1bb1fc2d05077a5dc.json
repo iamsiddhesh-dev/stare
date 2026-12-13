@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"8\"],\n  \"violated\": [\"3\"],\n  \"rationale\": {\n    \"3\": \"The state failed to conduct an effective investigation into the applicant's credible allegations of ill-treatment by police, and the medical evidence supported the occurrence of injuries.\",\n    \"5\": \"The applicant alleged unlawful detention without a record, but the Court's primary focus in such cases is often the substantive and procedural failure to address the ill-treatment.\",\n    \"8\": \"The applicant alleged an unlawful forced entry into her home by police officers, which constitutes an interference with her right to respect for her home.\"\n  }\n}",
+ "prompt_tokens": 4895,
+ "completion_tokens": 147,
+ "latency_s": 1.328
+}

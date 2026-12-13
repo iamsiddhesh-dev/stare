@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The proceedings concerning the applicant's maintenance claim lasted for an excessive period of time, failing to meet the requirement of a trial within a reasonable time.\"}}",
+ "prompt_tokens": 3797,
+ "completion_tokens": 53,
+ "latency_s": 1.047
+}

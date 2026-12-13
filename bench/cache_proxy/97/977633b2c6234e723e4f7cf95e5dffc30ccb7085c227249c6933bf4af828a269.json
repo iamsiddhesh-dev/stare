@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The participation of the same members in both the first-instance disciplinary panel and the appellate disciplinary council violated the requirement of an impartial tribunal.\"\n  }\n}",
+ "prompt_tokens": 2434,
+ "completion_tokens": 64,
+ "latency_s": 1.532
+}

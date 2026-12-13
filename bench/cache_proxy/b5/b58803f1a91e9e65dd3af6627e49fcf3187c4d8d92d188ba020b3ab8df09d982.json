@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant's involuntary psychiatric detention lacked sufficient procedural safeguards, particularly regarding the effective participation of his legal representative in the court proceedings.\"}}",
+ "prompt_tokens": 3635,
+ "completion_tokens": 49,
+ "latency_s": 4.172
+}

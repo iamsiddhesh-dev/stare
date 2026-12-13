@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"6\"],\n  \"violated\": [\"3\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The authorities failed to conduct an effective investigation into the applicant's credible allegations of ill-treatment while in police custody.\",\n    \"6\": \"The applicant's right to a fair trial was violated due to the use of self-incriminating statements obtained in the absence of a lawyer during initial police questioning.\"\n  }\n}",
+ "prompt_tokens": 5047,
+ "completion_tokens": 106,
+ "latency_s": 1.157
+}

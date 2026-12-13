@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"4\", \"13\"],\n  \"violated\": [\"4\", \"13\"],\n  \"rationale\": {\n    \"3\": \"The Court found that the summary expulsion did not reach the threshold of severity required for a violation of Article 3.\",\n    \"4\": \"The collective expulsion of aliens without an individual assessment of their situation violated Article 4 of Protocol No. 4.\",\n    \"13\": \"The lack of an effective remedy to challenge the collective expulsion violated Article 13 in conjunction with Article 4 of Protocol No. 4.\"\n  }\n}",
+ "prompt_tokens": 2403,
+ "completion_tokens": 136,
+ "latency_s": 1.922
+}

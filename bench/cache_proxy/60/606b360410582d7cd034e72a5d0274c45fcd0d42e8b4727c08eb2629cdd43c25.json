@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"8\"],\n  \"violated\": [\"5\", \"8\"],\n  \"rationale\": {\n    \"5\": \"The applicant was deprived of his liberty in a social care home without a court order or a procedure to review the lawfulness of his detention, which constitutes a violation of his right to liberty.\",\n    \"8\": \"The placement of the applicant in a social care home against his will and the lack of effective judicial oversight over his guardian's decisions interfered with his right to respect for his private life.\"\n  }\n}",
+ "prompt_tokens": 5068,
+ "completion_tokens": 124,
+ "latency_s": 2.031
+}

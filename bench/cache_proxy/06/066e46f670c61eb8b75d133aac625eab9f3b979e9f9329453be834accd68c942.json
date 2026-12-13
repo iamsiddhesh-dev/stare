@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"6\", \"8\", \"9\"],\n  \"violated\": [\"3\", \"6\", \"8\", \"9\"],\n  \"rationale\": {\n    \"3\": \"The detention conditions, including overcrowding and lack of hygiene leading to Hepatitis B, amounted to inhuman and degrading treatment.\",\n    \"6\": \"The applicant was denied the right to consult with his lawyer in private immediately following his arrest, which prejudiced his defence.\",\n    \"8\": \"The authorities failed to provide sufficient justification for the repeated and blanket refusal of family visits and correspondence.\",\n    \"9\": \"The prison administration's failure to facilitate the applicant's access to a priest and the seizure of religious items violated his right to manifest his religion.\"\n  }\n}",
+ "prompt_tokens": 4161,
+ "completion_tokens": 167,
+ "latency_s": 3.172
+}

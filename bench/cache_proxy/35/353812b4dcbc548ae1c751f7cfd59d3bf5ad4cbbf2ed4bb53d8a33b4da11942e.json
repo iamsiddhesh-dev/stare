@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"13\"],\n  \"violated\": [\"3\", \"13\"],\n  \"rationale\": {\n    \"3\": \"The applicants were subjected to ill-treatment by law-enforcement officials and denied medical assistance while in a vulnerable state.\",\n    \"13\": \"The summary expulsion of the applicants without any identification or individual assessment deprived them of an effective remedy to challenge their removal.\"\n  }\n}",
+ "prompt_tokens": 2382,
+ "completion_tokens": 99,
+ "latency_s": 1.609
+}

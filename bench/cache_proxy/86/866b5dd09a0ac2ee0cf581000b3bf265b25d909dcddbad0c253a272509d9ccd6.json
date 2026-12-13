@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"7\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was convicted of contempt of court based on a test for criminal liability that was reformulated by the court during the proceedings, raising issues regarding the foreseeability and clarity of the law applied to her.\",\n    \"7\": \"The applicant's complaint regarding the lack of foreseeability of the criminal offence of contempt of court as applied to her conduct falls under the principle of nullum crimen sine lege.\"\n  }\n}",
+ "prompt_tokens": 4839,
+ "completion_tokens": 121,
+ "latency_s": 2.297
+}

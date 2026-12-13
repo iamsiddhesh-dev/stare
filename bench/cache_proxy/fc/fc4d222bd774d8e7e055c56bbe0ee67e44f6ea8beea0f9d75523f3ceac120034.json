@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The authorities failed to provide the applicant with adequate medical care for his serious neurological condition while in detention, amounting to inhuman and degrading treatment.\",\n    \"5\": \"The domestic courts failed to provide sufficient and relevant grounds for the prolonged detention of the applicant, relying on repetitive and generic justifications.\"\n  }\n}",
+ "prompt_tokens": 4222,
+ "completion_tokens": 117,
+ "latency_s": 4.297
+}

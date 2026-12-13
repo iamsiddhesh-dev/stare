@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The authorities failed to conduct an effective investigation into the applicant's credible allegations of ill-treatment while in police custody.\",\n    \"5\": \"The applicant's detention for 'minor public disorder' was arbitrary and lacked a clear legal basis, and he was not brought promptly before a judge.\",\n    \"6\": \"The applicant's right to a fair trial was violated due to the use of self-incriminating statements obtained in the absence of a lawyer and under alleged duress.\"\n  }\n}",
+ "prompt_tokens": 5393,
+ "completion_tokens": 149,
+ "latency_s": 2.468
+}

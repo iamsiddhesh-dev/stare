@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"10\"],\n  \"violated\": [\"10\"],\n  \"rationale\": {\n    \"10\": \"The Court found that the domestic courts' conviction of the journalist for defamation, despite the article addressing a matter of public interest, constituted a disproportionate interference with his right to freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 4058,
+ "completion_tokens": 78,
+ "latency_s": 3.282
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"10\"],\n  \"violated\": [\"10\"],\n  \"rationale\": {\n    \"10\": \"The conviction of a journalist for an editorial concerning a public figure and a matter of public interest, without sufficient justification for the interference, violated the right to freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 5217,
+ "completion_tokens": 74,
+ "latency_s": 1.531
+}

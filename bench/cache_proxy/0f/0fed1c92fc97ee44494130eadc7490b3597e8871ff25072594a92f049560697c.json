@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"5\": \"The applicant's involuntary psychiatric detention was based on a clear medical diagnosis, followed a judicial procedure with legal representation, and was subject to appellate review, meeting the requirements of Article 5 § 1 (e).\"\n  }\n}",
+ "prompt_tokens": 3185,
+ "completion_tokens": 78,
+ "latency_s": 0.984
+}

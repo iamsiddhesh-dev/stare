@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant's removal from the courtroom for the duration of the trial, including the examination of key witnesses, deprived him of the right to participate effectively in his own defence and to confront witnesses against him.\"\n  }\n}",
+ "prompt_tokens": 2286,
+ "completion_tokens": 78,
+ "latency_s": 1.25
+}

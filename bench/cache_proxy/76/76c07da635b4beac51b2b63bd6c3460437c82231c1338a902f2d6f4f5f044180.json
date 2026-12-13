@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the lack of proper notification for the hearing and the failure to properly assess expert evidence, which affected the fairness of the proceedings.\",\n    \"8\": \"The domestic courts failed to make sufficient efforts to facilitate contact between the father and his son, relying on outdated information and failing to enforce their own orders for psychological assessment.\"\n  }\n}",
+ "prompt_tokens": 5139,
+ "completion_tokens": 108,
+ "latency_s": 1.219
+}

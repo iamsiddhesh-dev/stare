@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The Administrative Court failed to hold an oral hearing despite the applicant's explicit request, which was necessary to resolve the factual dispute regarding his household status.\",\n    \"P1-1\": \"The revocation of benefits was based on a domestic legal assessment of the applicant's household status, which did not constitute an arbitrary interference with his possessions.\"\n  }\n}",
+ "prompt_tokens": 1123,
+ "completion_tokens": 126,
+ "latency_s": 1.187
+}

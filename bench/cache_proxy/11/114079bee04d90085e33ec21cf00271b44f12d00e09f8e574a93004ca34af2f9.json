@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"2\", \"3\"],\n  \"violated\": [\"2\", \"3\"],\n  \"rationale\": {\n    \"2\": \"The Court found that the applicant's expulsion to Iran would expose him to a real risk of treatment contrary to Article 2 due to his conversion to Christianity.\",\n    \"3\": \"The Court found that the applicant's expulsion to Iran would expose him to a real risk of treatment contrary to Article 3 due to his conversion to Christianity.\"\n  }\n}",
+ "prompt_tokens": 3844,
+ "completion_tokens": 113,
+ "latency_s": 1.719
+}

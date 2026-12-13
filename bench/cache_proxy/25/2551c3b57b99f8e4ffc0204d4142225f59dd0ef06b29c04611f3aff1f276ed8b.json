@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"4-P4\", \"13\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"3\": \"The applicants alleged that their summary return to Morocco exposed them to a risk of ill-treatment.\",\n    \"4-P4\": \"The applicants alleged that their immediate expulsion without individual assessment constituted a collective expulsion of aliens.\",\n    \"13\": \"The applicants alleged that they had no effective remedy to challenge their summary return.\"\n  }\n}",
+ "prompt_tokens": 1394,
+ "completion_tokens": 112,
+ "latency_s": 0.859
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"10\"],\n  \"violated\": [\"10\"],\n  \"rationale\": {\n    \"10\": \"The conviction of the applicant for his statements in a newspaper interview constituted an interference with his freedom of expression that was not necessary in a democratic society, particularly given his role as a former prosecutor commenting on matters of public interest.\"\n  }\n}",
+ "prompt_tokens": 4281,
+ "completion_tokens": 84,
+ "latency_s": 1.125
+}

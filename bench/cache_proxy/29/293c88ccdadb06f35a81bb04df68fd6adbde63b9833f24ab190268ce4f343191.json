@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The Court found that the length of the applicant's pre-trial detention was excessive and that the domestic courts failed to provide sufficient reasons for its continuation.\",\n    \"6\": \"The Court found that the overall length of the criminal proceedings, which remained pending for over 16 years without reaching a first-instance judgment, exceeded a reasonable time.\"\n  }\n}",
+ "prompt_tokens": 2658,
+ "completion_tokens": 114,
+ "latency_s": 3.969
+}

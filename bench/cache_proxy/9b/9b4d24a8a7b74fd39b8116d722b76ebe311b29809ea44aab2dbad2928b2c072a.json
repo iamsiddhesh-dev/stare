@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The domestic courts failed to provide relevant and sufficient reasons for the applicant's continued detention on remand, relying on stereotyped grounds.\",\n    \"6\": \"The applicant was denied the right to an adversarial procedure because his objections to the detention orders were decided without a hearing and without access to the investigation file.\"\n  }\n}",
+ "prompt_tokens": 1856,
+ "completion_tokens": 106,
+ "latency_s": 1.203
+}

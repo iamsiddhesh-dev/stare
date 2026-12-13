@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\", \"8\", \"14\"],\n  \"violated\": [\"5\", \"6\", \"8\"],\n  \"rationale\": {\n    \"5\": \"The applicant was placed in a social care home against his will without a court order or a procedure to challenge his detention, violating his right to liberty.\",\n    \"6\": \"The applicant was denied access to a court and legal representation because his guardian refused to sign a power of attorney, and the courts failed to address his complaints.\",\n    \"8\": \"The involuntary placement in a social care home and the lack of judicial oversight regarding his personal situation constituted an unjustified interference with his private life.\",\n    \"14\": \"The applicant alleged discrimination in the enjoyment of his rights due to his status as a person deprived of legal capacity, though the Court typically finds the core violations under Articles 5 and 8.\"\n  }\n}",
+ "prompt_tokens": 5333,
+ "completion_tokens": 198,
+ "latency_s": 4.485
+}

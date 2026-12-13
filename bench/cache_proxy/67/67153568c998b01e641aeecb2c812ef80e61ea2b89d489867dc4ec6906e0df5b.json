@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\"],\n  \"violated\": [\"3\", \"5\"],\n  \"rationale\": {\n    \"3\": \"The state failed to conduct an effective investigation into the applicant's credible allegations of ill-treatment by police, and the medical evidence supported the occurrence of injuries.\",\n    \"5\": \"The applicant was held in police custody without a formal arrest record, which constitutes a complete negation of the fundamental guarantees of Article 5.\"\n  }\n}",
+ "prompt_tokens": 4762,
+ "completion_tokens": 108,
+ "latency_s": 3.657
+}

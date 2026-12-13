@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The maintenance proceedings, which have been pending for over two decades, failed to meet the requirement of a trial within a reasonable time.\"\n  }\n}",
+ "prompt_tokens": 2850,
+ "completion_tokens": 63,
+ "latency_s": 2.156
+}

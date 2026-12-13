@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\", \"8\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The applicant was deprived of his liberty in a social care home without a court order or a procedure to review the lawfulness of his detention.\",\n    \"6\": \"The applicant's access to court was restricted due to the refusal to recognize his legal representation, but the core issue of his detention is addressed under Article 5.\",\n    \"8\": \"The placement in a social care home and the deprivation of legal capacity interfered with the applicant's private life, but the Court typically subsumes these issues under Article 5 when detention is the primary complaint.\"\n  }\n}",
+ "prompt_tokens": 5396,
+ "completion_tokens": 157,
+ "latency_s": 1.281
+}
