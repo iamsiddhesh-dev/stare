@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness of his trial regarding the admission of hearsay evidence from an absent witness, but the domestic courts properly addressed the safeguards and requirements of a fair trial.\"\n  }\n}",
+ "prompt_tokens": 5378,
+ "completion_tokens": 70,
+ "latency_s": 1.031
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant complained about a lack of impartiality in disciplinary proceedings resulting in his removal from office, given that members of the first-instance panel also sat on the appellate disciplinary body.\"}}",
+ "prompt_tokens": 2553,
+ "completion_tokens": 58,
+ "latency_s": 0.891
+}

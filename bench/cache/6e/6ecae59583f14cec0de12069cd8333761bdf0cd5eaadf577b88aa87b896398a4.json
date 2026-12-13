@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [], \"rationale\": {\"10\": \"The restriction on publishing identifiable photographs of the defendant interfered with the applicant media companies' freedom of expression, but was justified by the protection of the defendant's personality rights.\"}}",
+ "prompt_tokens": 3043,
+ "completion_tokens": 57,
+ "latency_s": 0.969
+}

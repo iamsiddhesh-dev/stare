@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The domestic courts' decisions regarding the application of the Hague Convention and the child custody and return proceedings were examined under Article 8, but the Court found no violation as the decision-making process was fair and adequately protected the best interests of the child.\"\n  }\n}",
+ "prompt_tokens": 4751,
+ "completion_tokens": 85,
+ "latency_s": 1.078
+}

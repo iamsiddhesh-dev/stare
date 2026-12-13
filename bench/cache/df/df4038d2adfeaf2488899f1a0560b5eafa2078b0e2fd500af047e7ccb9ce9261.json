@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to inhuman and degrading treatment due to the lack of adequate medical care and poor conditions of detention in view of his severe illnesses, including rectal cancer and fecal incontinence.\",\n    \"5\": \"The applicant complained about the lawfulness and length of his detention, as well as the refusals to release him despite his failing health.\"\n  }\n}",
+ "prompt_tokens": 5390,
+ "completion_tokens": 123,
+ "latency_s": 1.172
+}

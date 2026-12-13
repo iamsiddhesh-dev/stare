@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was denied access to court when the High Administrative Court declined jurisdiction over his salary dispute after three years of proceedings, rendering his subsequent civil action time-barred.\"}}",
+ "prompt_tokens": 2900,
+ "completion_tokens": 56,
+ "latency_s": 1.532
+}

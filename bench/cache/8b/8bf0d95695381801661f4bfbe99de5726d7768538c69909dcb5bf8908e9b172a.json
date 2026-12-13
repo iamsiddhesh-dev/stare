@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant complained about inadequate conditions of detention and medical care in view of his severe disability and paralysis.\"}}",
+ "prompt_tokens": 3106,
+ "completion_tokens": 43,
+ "latency_s": 1.032
+}

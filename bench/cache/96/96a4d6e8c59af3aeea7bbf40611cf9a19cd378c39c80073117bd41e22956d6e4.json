@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The case concerned court proceedings regarding the return of a child under the Hague Convention, which engages the right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 4788,
+ "completion_tokens": 67,
+ "latency_s": 0.985
+}

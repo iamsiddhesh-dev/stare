@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The conviction of a journalist for defamation on account of an editorial critical of a public figure interfered disproportionately with his freedom of expression.\"}}",
+ "prompt_tokens": 5402,
+ "completion_tokens": 52,
+ "latency_s": 1.61
+}

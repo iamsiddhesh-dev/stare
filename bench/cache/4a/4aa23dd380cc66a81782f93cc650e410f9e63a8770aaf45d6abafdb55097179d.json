@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the lack of impartiality of the disciplinary tribunal due to overlapping membership between the first-instance panel and the appellate body.\"\n  }\n}",
+ "prompt_tokens": 2590,
+ "completion_tokens": 64,
+ "latency_s": 1.547
+}

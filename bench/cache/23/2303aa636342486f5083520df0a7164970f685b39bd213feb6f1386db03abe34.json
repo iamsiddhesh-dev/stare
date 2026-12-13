@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The imposition of special police supervision and compulsory residence restricted the applicant's personal liberty amounting to a deprivation of liberty under Article 5.\"}}",
+ "prompt_tokens": 3970,
+ "completion_tokens": 50,
+ "latency_s": 1.11
+}

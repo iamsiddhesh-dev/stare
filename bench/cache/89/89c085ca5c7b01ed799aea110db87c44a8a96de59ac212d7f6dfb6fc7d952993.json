@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\",\n    \"8\",\n    \"9\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained about inadequate detention conditions in the SIZO and lack of proper medical care, which the Court assessed under Article 3.\",\n    \"6\": \"The applicant raised complaints regarding his defense rights and fairness of the criminal proceedings.\",\n    \"8\": \"The applicant complained about restrictions on family visits and correspondence while in detention.\",\n    \"9\": \"The applicant alleged that his freedom of religion was violated due to restrictions on accessing a priest and religious literature in detention.\"\n  }\n}",
+ "prompt_tokens": 4508,
+ "completion_tokens": 167,
+ "latency_s": 1.297
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The length of the civil proceedings concerning spousal maintenance, lasting well over two decades across multiple levels of jurisdiction, breached the reasonable time requirement.\"\n  }\n}",
+ "prompt_tokens": 3876,
+ "completion_tokens": 77,
+ "latency_s": 1.5
+}

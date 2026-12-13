@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant was detained in a psychiatric hospital and the hospital failed to lodge the application for judicial authorisation within the statutory 48-hour time-limit.\"}}",
+ "prompt_tokens": 3757,
+ "completion_tokens": 54,
+ "latency_s": 2.204
+}

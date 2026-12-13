@@ -58,7 +58,7 @@ systems:
     show: strong
   # P2c: rag's exact context + one graph-evidence block (docs/adr/0012). Rag params repeat rag's.
   graph_rag:
-    variant: flags  # flags | check (check adds one sentence on weak evidence)
+    variant: check  # flags | check; check won on the 50 tune ids (B micro 85.3 vs 83.9)
     retriever: tfidf
     k_cases: 5
     k_articles: 4

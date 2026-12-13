@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\", \"6\"], \"rationale\": {\"3\": \"The applicant was subjected to pressure and confession was obtained while in prolonged administrative detention, raising issues of ill-treatment.\", \"5\": \"The applicant suffered from arbitrary deprivation of liberty through consecutive administrative detentions used to keep him in custody.\", \"6\": \"The fairness of the criminal proceedings was compromised by the use of self-incriminating statements obtained without proper procedural safeguards.\"}}",
+ "prompt_tokens": 2829,
+ "completion_tokens": 109,
+ "latency_s": 1.422
+}
