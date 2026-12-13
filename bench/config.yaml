@@ -38,9 +38,34 @@ systems:
     k_cases: 10
     threshold: 0.4
 
+  # Graph system, FROZEN 2026-12-13 for the test runs (docs/adr/0009). Scoring chosen LLM-free on
+  # the 800 dev cases outside the 200-case LLM sample (scripts/tune_graph.py,
+  # bench/results/graph_ablation.md). Same seeds (TF-IDF), facts budget and prompt skeleton as rag.
+  graph:
+    k_seeds: 50  # seed cases traversed in hydradb; rag's top 5 are the first 5
+    sim_power: 4  # seed weight = similarity^4
+    alpha: 0.25  # base-rate correction: threshold grows with prior^alpha
+    threshold: 0.5
+    concept_weight: 0.1  # concept route bonus = weight * log(lift)
+    co_alleged_weight: 0.0  # co-allegation boost hurt on dev (not used)
+    use_rules: false  # holding back a lone article 14 hurt on dev; the rule stays a shown path
+    k_cases: 5  # past cases shown in the prompt (same as rag)
+    snippet_chars: 500
+    max_candidates: 6
+  graph_vote:  # the same graph scoring with no LLM (the graph's counterpart of knn vote)
+    k_seeds: 50
+    sim_power: 4
+    alpha: 0.25
+    threshold: 0.5
+    concept_weight: 0.1
+    co_alleged_weight: 0.0
+    use_rules: false
+    violated_threshold: 0.6
+
 # The runs `make eval` replays from the cache (no API key) to regenerate bench/results/dev.md.
 eval_suite:
   - {tag: llm-only, system: llm_only}
   - {tag: knn-vote, system: knn}
   - {tag: rag, system: rag, compare_to: llm-only}
+  - {tag: graph-vote, system: graph_vote, compare_to: knn-vote}
 
