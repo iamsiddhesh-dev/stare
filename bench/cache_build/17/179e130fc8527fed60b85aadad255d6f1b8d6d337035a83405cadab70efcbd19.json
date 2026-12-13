@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 17\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"abuse of rights\"\n    },\n    {\n      \"from_entity\": \"Article 17\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"destruction of rights and freedoms\"\n    },\n    {\n      \"from_entity\": \"Article 17\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"limitation of rights and freedoms\"\n    }\n  ]\n}",
+ "prompt_tokens": 544,
+ "completion_tokens": 140,
+ "latency_s": 1.234
+}

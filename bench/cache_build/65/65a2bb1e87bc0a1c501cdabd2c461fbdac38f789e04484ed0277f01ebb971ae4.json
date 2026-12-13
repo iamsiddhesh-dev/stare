@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"private life\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"family life\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"home\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"correspondence\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"interference by a public authority\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"national security\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"public safety\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"economic well-being of the country\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"prevention of disorder or crime\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"protection of health or morals\"\n    },\n    {\n      \"from_entity\": \"Article 8\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"protection of the rights and freedoms of others\"\n    }\n  ]\n}",
+ "prompt_tokens": 591,
+ "completion_tokens": 481,
+ "latency_s": 3.094
+}

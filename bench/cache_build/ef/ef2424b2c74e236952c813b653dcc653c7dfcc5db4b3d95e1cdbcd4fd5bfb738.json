@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 2\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"Right to life\"\n    },\n    {\n      \"from_entity\": \"Article 2\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"Intentional deprivation of life\"\n    },\n    {\n      \"from_entity\": \"Article 2\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"Execution of a sentence of a court\"\n    },\n    {\n      \"from_entity\": \"Article 2\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"Defence of any person from unlawful violence\"\n    },\n    {\n      \"from_entity\": \"Article 2\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"Lawful arrest\"\n    },\n    {\n      \"from_entity\": \"Article 2\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"Prevention of escape of a person lawfully detained\"\n    },\n    {\n      \"from_entity\": \"Article 2\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"Quelling a riot or insurrection\"\n    }\n  ]\n}",
+ "prompt_tokens": 621,
+ "completion_tokens": 329,
+ "latency_s": 1.453
+}

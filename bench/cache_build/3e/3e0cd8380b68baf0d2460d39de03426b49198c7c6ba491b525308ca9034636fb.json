@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"entities\": [\n    {\n      \"name\": \"Article 16\",\n      \"type\": \"Article\"\n    },\n    {\n      \"name\": \"Article 10\",\n      \"type\": \"Article\"\n    },\n    {\n      \"name\": \"Article 11\",\n      \"type\": \"Article\"\n    },\n    {\n      \"name\": \"Article 14\",\n      \"type\": \"Article\"\n    },\n    {\n      \"name\": \"political activity of aliens\",\n      \"type\": \"Concept\"\n    },\n    {\n      \"name\": \"High Contracting Parties\",\n      \"type\": \"Concept\"\n    }\n  ]\n}",
+ "prompt_tokens": 436,
+ "completion_tokens": 161,
+ "latency_s": 1.265
+}

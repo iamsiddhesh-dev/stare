@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 6\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"fair and public hearing\"\n    },\n    {\n      \"from_entity\": \"Article 6\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"presumption of innocence\"\n    },\n    {\n      \"from_entity\": \"Article 6\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"right to be informed of accusation\"\n    },\n    {\n      \"from_entity\": \"Article 6\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"right to adequate time and facilities for defence\"\n    },\n    {\n      \"from_entity\": \"Article 6\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"right to legal assistance\"\n    },\n    {\n      \"from_entity\": \"Article 6\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"right to examine witnesses\"\n    },\n    {\n      \"from_entity\": \"Article 6\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"right to free assistance of an interpreter\"\n    },\n    {\n      \"from_entity\": \"Article 6\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"publicity of judgment\"\n    }\n  ]\n}",
+ "prompt_tokens": 789,
+ "completion_tokens": 346,
+ "latency_s": 1.891
+}

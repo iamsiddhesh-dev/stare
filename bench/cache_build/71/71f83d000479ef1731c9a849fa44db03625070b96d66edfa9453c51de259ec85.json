@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"freedom of expression\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"freedom to hold opinions\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"freedom to receive and impart information and ideas\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"licensing of broadcasting, television or cinema enterprises\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"national security\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"territorial integrity\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"public safety\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"prevention of disorder or crime\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"protection of health or morals\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"protection of the reputation or rights of others\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"preventing the disclosure of information received in confidence\"\n    },\n    {\n      \"from_entity\": \"Article 10\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"maintaining the authority and impartiality of the judiciary\"\n    }\n  ]\n}",
+ "prompt_tokens": 645,
+ "completion_tokens": 569,
+ "latency_s": 1.985
+}

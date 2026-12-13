@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 9\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"freedom of thought\"\n    },\n    {\n      \"from_entity\": \"Article 9\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"freedom of conscience\"\n    },\n    {\n      \"from_entity\": \"Article 9\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"freedom of religion\"\n    },\n    {\n      \"from_entity\": \"Article 9\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"public safety\"\n    },\n    {\n      \"from_entity\": \"Article 9\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"public order\"\n    },\n    {\n      \"from_entity\": \"Article 9\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"health\"\n    },\n    {\n      \"from_entity\": \"Article 9\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"morals\"\n    },\n    {\n      \"from_entity\": \"Article 9\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"rights and freedoms of others\"\n    }\n  ]\n}",
+ "prompt_tokens": 606,
+ "completion_tokens": 346,
+ "latency_s": 1.985
+}

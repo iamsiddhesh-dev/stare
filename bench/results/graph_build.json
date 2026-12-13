@@ -1,0 +1,46 @@
+{
+ "extraction": {
+  "model": "gemini-3.1-flash-lite",
+  "calls": 46,
+  "fresh_calls": 0,
+  "prompt_tokens": 25607,
+  "completion_tokens": 11668,
+  "unreadable_answers": 0,
+  "sources": 23
+ },
+ "concepts": 175,
+ "stats": {
+  "co_alleged": 86,
+  "engages": 190,
+  "concepts_matched": 143
+ },
+ "rules": {
+  "accessory_articles": [
+   "14"
+  ],
+  "accessory_edges": 9
+ },
+ "seconds": {
+  "convention": 15.2,
+  "cases": 123.8,
+  "stats_rules": 55.4
+ },
+ "counts": {
+  "nodes": {
+   "Entity": 9227,
+   "Source": 23,
+   "SourceVersion": 23,
+   "Chunk": 23,
+   "Evidence": 310
+  },
+  "edges": {
+   "ALLEGES": 13165,
+   "VIOLATES": 10640,
+   "ENGAGES": 190,
+   "CO_ALLEGED": 86,
+   "ACCESSORY_TO": 9,
+   "HAS_VALUE": 1,
+   "all_relates_incl_history": 24444
+  }
+ }
+}

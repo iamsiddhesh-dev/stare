@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"entities\": [\n    {\n      \"name\": \"Article 3 of Protocol No. 1\",\n      \"type\": \"Article\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"free elections\",\n      \"type\": \"Right\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"secret ballot\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"free expression of the opinion of the people\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"choice of the legislature\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    }\n  ]\n}",
+ "prompt_tokens": 443,
+ "completion_tokens": 172,
+ "latency_s": 1.141
+}

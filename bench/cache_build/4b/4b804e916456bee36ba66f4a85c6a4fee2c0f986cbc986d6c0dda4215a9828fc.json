@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"entities\": [\n    {\n      \"name\": \"Article 2 of Protocol No. 1\",\n      \"type\": \"Article\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"right to education\",\n      \"type\": \"Right\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"education\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"teaching\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"religious convictions\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"philosophical convictions\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    }\n  ]\n}",
+ "prompt_tokens": 456,
+ "completion_tokens": 193,
+ "latency_s": 1.859
+}

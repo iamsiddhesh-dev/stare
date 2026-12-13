@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"entities\": [\n    {\n      \"name\": \"Article 15\",\n      \"type\": \"Article\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"public emergency\",\n      \"type\": \"Concept\",\n      \"aliases\": [\n        \"war\"\n      ]\n    },\n    {\n      \"name\": \"derogation\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"international law\",\n      \"type\": \"Concept\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"right of derogation\",\n      \"type\": \"Right\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"Secretary General of the Council of Europe\",\n      \"type\": \"Person\",\n      \"aliases\": []\n    },\n    {\n      \"name\": \"Council of Europe\",\n      \"type\": \"Organization\",\n      \"aliases\": []\n    }\n  ]\n}",
+ "prompt_tokens": 580,
+ "completion_tokens": 234,
+ "latency_s": 3.516
+}

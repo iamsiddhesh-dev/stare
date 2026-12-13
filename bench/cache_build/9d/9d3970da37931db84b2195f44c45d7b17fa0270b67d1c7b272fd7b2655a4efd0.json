@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 3 of Protocol No. 1\",\n      \"type\": \"PROTECTS\",\n      \"to_entity\": \"Right to free elections\"\n    },\n    {\n      \"from_entity\": \"Article 3 of Protocol No. 1\",\n      \"type\": \"COVERS\",\n      \"to_entity\": \"free elections\"\n    },\n    {\n      \"from_entity\": \"Article 3 of Protocol No. 1\",\n      \"type\": \"COVERS\",\n      \"to_entity\": \"secret ballot\"\n    },\n    {\n      \"from_entity\": \"Article 3 of Protocol No. 1\",\n      \"type\": \"COVERS\",\n      \"to_entity\": \"free expression of the opinion of the people\"\n    }\n  ]\n}",
+ "prompt_tokens": 528,
+ "completion_tokens": 196,
+ "latency_s": 2.5
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"same\": false}",
+ "prompt_tokens": 126,
+ "completion_tokens": 5,
+ "latency_s": 2.531
+}

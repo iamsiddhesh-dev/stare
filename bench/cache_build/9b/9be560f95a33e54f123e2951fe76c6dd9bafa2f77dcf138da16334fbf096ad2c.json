@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 35\",\n      \"type\": \"COVERS\",\n      \"to_entity\": \"Admissibility criteria\"\n    },\n    {\n      \"from_entity\": \"Article 35\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"anonymous applications\"\n    },\n    {\n      \"from_entity\": \"Article 35\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"repetitive applications\"\n    },\n    {\n      \"from_entity\": \"Article 35\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"abuse of the right of individual application\"\n    },\n    {\n      \"from_entity\": \"Article 35\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"applications incompatible with the Convention\"\n    },\n    {\n      \"from_entity\": \"Article 35\",\n      \"type\": \"PROHIBITS\",\n      \"to_entity\": \"manifestly ill-founded applications\"\n    }\n  ]\n}",
+ "prompt_tokens": 719,
+ "completion_tokens": 266,
+ "latency_s": 2.516
+}

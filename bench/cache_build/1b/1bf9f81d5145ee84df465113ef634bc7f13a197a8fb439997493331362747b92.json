@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"relations\": [\n    {\n      \"from_entity\": \"Article 16\",\n      \"type\": \"PERMITS_RESTRICTION\",\n      \"to_entity\": \"political activity of aliens\"\n    },\n    {\n      \"from_entity\": \"Article 16\",\n      \"type\": \"APPLIES_WITH\",\n      \"to_entity\": \"Article 10\"\n    },\n    {\n      \"from_entity\": \"Article 16\",\n      \"type\": \"APPLIES_WITH\",\n      \"to_entity\": \"Article 11\"\n    },\n    {\n      \"from_entity\": \"Article 16\",\n      \"type\": \"APPLIES_WITH\",\n      \"to_entity\": \"Article 14\"\n    }\n  ]\n}",
+ "prompt_tokens": 521,
+ "completion_tokens": 190,
+ "latency_s": 1.532
+}
