@@ -89,3 +89,8 @@ eval_suite:
   - {tag: rag-rest, system: rag, ids: rest, compare_to: llm-only-rest}
   - {tag: graph, system: graph, ids: rest, compare_to: rag-rest}
 
+  # P2c: graph_rag = rag's exact context + a graph evidence block (docs/adr/0012)
+  - {tag: rag-tune, system: rag, ids: tune}
+  - {tag: graph-rag-flags-tune, system: graph_rag, ids: tune, set: {variant: flags}, compare_to: rag-tune}
+  - {tag: graph-rag-tune, system: graph_rag, ids: tune, compare_to: rag-tune}
+  - {tag: graph-rag, system: graph_rag, ids: rest, compare_to: rag-rest}
