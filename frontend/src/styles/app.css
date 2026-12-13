@@ -1,0 +1,68 @@
+/* What a working app needs beyond the prototype. Everything reuses its tokens and parts. */
+
+@keyframes slide { from { transform: translateX(40px); opacity: 0; } }
+
+@layer components {
+  .skip { border: 0; position: absolute; left: 12px; top: -48px; z-index: 60; padding: 10px 14px; border-radius: var(--radius-md); background: var(--color-ink); color: var(--color-paper); font-weight: 600; font-size: 14px; }
+  .skip:focus { top: 10px; }
+  button.cite { border: 0; cursor: pointer; }
+  .problem { color: var(--color-bad); }
+  .load-error { display: grid; gap: 14px; justify-items: start; padding: 24px; }
+
+  /* side panel, shared by the analyze and matter screens (prototype: analyze.html) */
+  .drawer { margin: 0 0 0 auto; height: 100vh; height: 100dvh; max-height: none; width: min(520px, 100vw); max-width: 100vw; border: 0; padding: 0; background: var(--color-paper); color: var(--color-ink); box-shadow: -24px 0 48px -24px rgba(23,24,26,.35); }
+  .drawer::backdrop { background: rgba(23,24,26,.38); backdrop-filter: blur(2px); }
+  .drawer[open] { animation: slide .3s var(--ease-out-soft); }
+  .drawer__h { display: flex; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--color-rule); }
+  .drawer__h h2 { font: 400 24px/1.2 var(--font-serif); flex: 1; }
+  .drawer__b { padding: 20px; display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+  .drawer .textarea { min-height: 260px; }
+
+  .pg-landing .stamp:empty { display: none; }
+
+  .pg-analyze {
+    .v { animation: vin .4s var(--ease-out-soft) both; }
+    .h1--panel { font-size: clamp(30px, 3.4vw, 40px); }
+    .samples button { height: auto; min-height: 34px; padding-block: 8px; line-height: 1.35; text-align: left; }
+    .meter__l { gap: 12px; }
+    .mini-field--date { gap: 10px; font: 600 13.5px/1.3 var(--font-sans); color: var(--color-ink-2); }
+    .mini-field--date > span { white-space: nowrap; }
+    .mini-field--date .input { width: 170px; padding-left: 12px; font-weight: 400; }
+    .why { display: grid; gap: 12px; padding-top: 14px; }
+    .why-words { font-size: 15.5px; line-height: 1.6; color: var(--color-ink-2); }
+    .why-words b { color: var(--color-ink); font-weight: 600; }
+    .why-concepts { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+    .force + .force { margin-top: -6px; }
+    .in-force-h { font: 600 15px/1.3 var(--font-sans); }
+    .sample { padding: 10px 12px; border-radius: var(--radius-md); background: var(--color-hl-soft); color: var(--color-ink); }
+    @media (max-width: 999px) { .res__side .sample { display: block; } }
+    /* phones show each row as a card, so the card is marked, not its separate cells */
+    @media (max-width: 860px) {
+      .et tbody tr.is-sel { background: #FBF9F0; box-shadow: inset 3px 0 0 var(--color-green-3); }
+      .et tbody tr.is-sel th, .et tbody tr.is-sel td { background: none; box-shadow: none; }
+    }
+    @media (max-width: 640px) { .mini-field--date .input { flex: 1; width: auto; } }
+  }
+
+  .pg-matters .empty { padding: 24px; }
+
+  .pg-matter {
+    .meta dd.none { color: var(--color-ink-3); font-weight: 400; }
+    .note-b + .note-b { margin-top: 8px; }
+    .watch__lead { font-size: 15px; line-height: 1.55; color: var(--color-on-green-2); }
+    .watch__foot { font-size: 13.5px; color: var(--color-on-green-2); border-top: 1px solid var(--color-green-rule); padding-top: 14px; }
+  }
+
+  .pg-benchmark {
+    .b-title { font-size: clamp(40px, 5.4vw, 72px); }
+    .res-mark { font: 800 26px/1.1 var(--font-dot); }
+    .res-mark.right { color: var(--color-green-3); }
+    .res-mark.wrong { color: var(--color-bad); }
+    .asof-score b.us { color: var(--color-green); }
+    .asof-score b.them { color: var(--color-ink); }
+    .term pre { min-height: 250px; }
+    /* three short columns: no need to scroll them on a laptop */
+    .two .t { min-width: 420px; }
+    .two > * { min-width: 0; }
+  }
+}

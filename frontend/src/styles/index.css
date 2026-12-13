@@ -1,0 +1,59 @@
+/*
+ * Tailwind without its reset: the approved prototype brings its own element defaults (base.css),
+ * and keeping them is what keeps the port faithful.
+ */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+/* Design tokens (the Tailwind config). `bg-paper`, `text-ink-3`, `font-serif` and so on. */
+@theme static {
+  --color-*: initial;
+  --color-paper: #F4F1E8;
+  --color-paper-2: #EBE7DA;
+  --color-surface: #FFFDF8;
+  --color-rule: #DEDACD;
+  --color-rule-2: #C9C4B3;
+  --color-ink: #17181A;
+  --color-ink-2: #44464B;
+  --color-ink-3: #686A6F;
+  --color-green: #14382B;
+  --color-green-2: #1F5640;
+  --color-green-3: #2E7357;
+  --color-green-tint: #DDE9E1;
+  --color-hl: #E8F05A;
+  --color-hl-soft: #F3F7B5;
+  --color-warn: #8A5A00;
+  --color-warn-tint: #F8ECCB;
+  --color-warn-line: #C99A3B;
+  --color-bad: #9B2C1F;
+  --color-bad-tint: #F6DFDA;
+  --color-on-green: #F4F1E8;
+  --color-on-green-2: #B9CBBF;
+  --color-green-rule: rgba(244, 241, 232, 0.14);
+
+  --font-dot: 'Doto', 'IBM Plex Mono', monospace;
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Schibsted Grotesk', 'Inter', -apple-system, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root {
+  --wrap: 1200px;
+  --head: 64px;
+  --notch: polygon(4px 0, calc(100% - 4px) 0, calc(100% - 4px) 4px, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 4px calc(100% - 4px), 0 calc(100% - 4px), 0 4px, 4px 4px);
+}
+
+@import './base.css';
+@import './components.css';
+@import './landing.css';
+@import './analyze.css';
+@import './matters.css';
+@import './matter.css';
+@import './benchmark.css';
+@import './app.css';
