@@ -17,6 +17,7 @@ dependencies = [
     "pypdf>=7.3.1",
     "python-dotenv>=1.2.4",
     "pyyaml>=6.0.4",
+    "scikit-learn>=1.6",
     "selfgraph[llm,ner]>=0.3.0",
     "uvicorn>=0.56.0",
 ]
