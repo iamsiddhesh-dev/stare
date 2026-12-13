@@ -12,8 +12,9 @@ def make_system(name: str, params: dict[str, Any]):
         from core.retrievers.rag import KNNVote, VectorRAG
 
         return VectorRAG(**params) if name == "rag" else KNNVote(**params)
-    if name in ("graph", "graph_vote"):
-        from core.retrievers.graph import GraphRAG, GraphVote
+    if name in ("graph", "graph_vote", "graph_rag"):
+        from core.retrievers.graph import GraphPlusRAG, GraphRAG, GraphVote
 
-        return GraphRAG(**params) if name == "graph" else GraphVote(**params)
+        cls = {"graph": GraphRAG, "graph_vote": GraphVote, "graph_rag": GraphPlusRAG}[name]
+        return cls(**params)
     raise ValueError(f"unknown system {name!r}")
