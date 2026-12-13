@@ -66,7 +66,9 @@ published paid price; the actual cost on the free tier is $0.
   `results/runs.jsonl`, including the bad ones.
 - `run.py --split test` refuses to run without `--final`; final runs are logged with
   `"final": true`. Each final system runs on the test ids once.
-- Debug runs with another model (Groq) write to `bench/cache_debug/` (gitignored) and are never
+- Proxy runs on another Gemini model (prompt exploration, `gemini-3.1-flash-lite`) write to
+  `bench/cache_proxy/` (committed, logged in `runs.jsonl` with their model) and are never
+  reported as benchmark numbers. Debug runs with Groq write to `bench/cache_debug/` (gitignored) and are never
   reported.
 
 Data: LexGLUE ECtHR (CC BY 4.0), `coastalcph/lex_glue`. Cached answers contain model output

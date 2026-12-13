@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"8\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The applicant's detention was prolonged beyond the purpose of deportation by making his release conditional on the payment of detention expenses, which is not a lawful ground for detention under Article 5.\",\n    \"8\": \"The deprivation of citizenship and subsequent deportation interfered with the applicant's private and family life, but the Court generally finds such measures lawful when based on public interest grounds like criminal activity.\"\n  }\n}",
+ "prompt_tokens": 3210,
+ "completion_tokens": 119,
+ "latency_s": 1.141
+}

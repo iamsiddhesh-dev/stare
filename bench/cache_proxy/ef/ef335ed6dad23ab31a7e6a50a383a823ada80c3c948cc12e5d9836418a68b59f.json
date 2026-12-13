@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The Russian authorities failed to make adequate and effective efforts to enforce the applicant's contact rights and to facilitate the return of his children, thereby failing to protect his right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 4037,
+ "completion_tokens": 88,
+ "latency_s": 1.562
+}

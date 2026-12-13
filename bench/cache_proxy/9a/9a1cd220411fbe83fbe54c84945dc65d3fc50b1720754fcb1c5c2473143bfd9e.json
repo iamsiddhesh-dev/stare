@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant's pre-trial detention was prolonged without sufficient justification and he was not brought promptly before a judge for review of his detention.\",\n    \"6\": \"The criminal proceedings against the applicant exceeded a reasonable time, and the repeated delays in appointing experts and the denial of access to the case file violated his right to a fair trial.\"\n  }\n}",
+ "prompt_tokens": 3631,
+ "completion_tokens": 112,
+ "latency_s": 2.532
+}

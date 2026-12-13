@@ -162,7 +162,11 @@ def run(args: argparse.Namespace, config: dict[str, Any], log: bool = True) -> d
         min_interval=config["llm"]["min_interval_s"] if provider == "gemini" else None,
     )
     if provider != config["llm"]["provider"] or model != config["llm"]["model"]:
-        llm.cache_dir = BENCH / "cache_debug"  # debug answers are never committed or reported
+        # Another model never produces a benchmark number. Gemini proxy runs (prompt exploration on
+        # a model with its own free quota) are committed so every variant tried can be replayed;
+        # Groq debug answers are not.
+        proxy = provider == "gemini"
+        llm.cache_dir = BENCH / ("cache_proxy" if proxy else "cache_debug")
     budget = config["facts_max_chars"]
 
     by_id = {c["id"]: c for c in load_cases(args.split)}

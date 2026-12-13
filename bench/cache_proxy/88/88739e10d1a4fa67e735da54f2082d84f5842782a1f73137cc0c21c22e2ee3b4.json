@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The domestic courts failed to conduct a sufficiently thorough and balanced assessment of the applicant's request for contact, particularly by failing to enforce the psychological examination of the child and by relying on the guardian's obstructionism to justify the denial of contact.\"\n  }\n}",
+ "prompt_tokens": 5269,
+ "completion_tokens": 86,
+ "latency_s": 2.797
+}

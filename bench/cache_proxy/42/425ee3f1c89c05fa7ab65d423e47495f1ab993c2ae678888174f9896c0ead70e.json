@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"P1-1\", \"8\"],\n  \"violated\": [\"P1-1\"],\n  \"rationale\": {\n    \"P1-1\": \"The sale of the applicant's house for a minor debt of 124 EUR was disproportionate and failed to strike a fair balance between the public interest and the protection of the applicant's property rights.\",\n    \"8\": \"The loss of the applicant's home as a consequence of the disproportionate enforcement measure constituted an interference with his right to respect for his home.\"\n  }\n}",
+ "prompt_tokens": 4282,
+ "completion_tokens": 127,
+ "latency_s": 6.344
+}

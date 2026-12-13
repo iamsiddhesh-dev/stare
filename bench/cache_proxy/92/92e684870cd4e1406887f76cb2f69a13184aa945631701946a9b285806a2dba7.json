@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The involuntary psychiatric detention of the applicant lacked sufficient procedural safeguards, particularly regarding the quality of legal representation and the adequacy of the judicial review of the necessity of his continued confinement.\"\n  }\n}",
+ "prompt_tokens": 3383,
+ "completion_tokens": 71,
+ "latency_s": 1.313
+}

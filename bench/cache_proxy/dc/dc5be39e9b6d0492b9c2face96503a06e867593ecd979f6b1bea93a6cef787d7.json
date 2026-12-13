@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The Court found that the trial judge properly exercised his discretion under the Criminal Justice Act 2003 to admit hearsay evidence, provided sufficient safeguards and directions to the jury, and that the proceedings as a whole remained fair.\"\n  }\n}",
+ "prompt_tokens": 5241,
+ "completion_tokens": 80,
+ "latency_s": 1.516
+}

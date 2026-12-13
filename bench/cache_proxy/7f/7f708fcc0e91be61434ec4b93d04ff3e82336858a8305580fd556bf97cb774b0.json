@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The Court found that the applicant's pre-trial detention was not based on 'reasonable suspicion' of a criminal offence, as the acts he was charged with did not constitute a crime under domestic law.\",\n    \"6\": \"The applicant complained about the fairness of the proceedings, but the Court found no violation of the right to a fair trial.\"\n  }\n}",
+ "prompt_tokens": 4212,
+ "completion_tokens": 111,
+ "latency_s": 3.031
+}

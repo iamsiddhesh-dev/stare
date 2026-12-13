@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [], \"rationale\": {\"6\": \"The trial judge carefully considered the admissibility of the hearsay evidence under the Criminal Justice Act 2003, provided clear directions to the jury on the limitations of that evidence, and the overall fairness of the proceedings was maintained.\"}}",
+ "prompt_tokens": 5262,
+ "completion_tokens": 66,
+ "latency_s": 12.718
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The court order requiring the pixelation of the defendant's face constituted an interference with the applicants' freedom of expression, which was not sufficiently justified by the need to protect the defendant's personality rights given the public interest in the trial.\"}}",
+ "prompt_tokens": 2898,
+ "completion_tokens": 74,
+ "latency_s": 3.016
+}

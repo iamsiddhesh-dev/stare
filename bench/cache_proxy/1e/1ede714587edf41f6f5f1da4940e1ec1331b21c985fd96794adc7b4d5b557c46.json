@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The state's failure to take adequate and effective measures to enforce court orders regarding the applicant's contact with his children and their return, following their abduction, constituted a violation of the right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 5159,
+ "completion_tokens": 81,
+ "latency_s": 1.437
+}

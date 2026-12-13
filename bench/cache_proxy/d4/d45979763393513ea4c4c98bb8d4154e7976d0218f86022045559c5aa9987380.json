@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The state failed to take adequate and effective measures to facilitate the applicant's contact with his children and to enforce court orders regarding their return, thereby failing to respect his right to family life.\"\n  }\n}",
+ "prompt_tokens": 5274,
+ "completion_tokens": 75,
+ "latency_s": 1.297
+}

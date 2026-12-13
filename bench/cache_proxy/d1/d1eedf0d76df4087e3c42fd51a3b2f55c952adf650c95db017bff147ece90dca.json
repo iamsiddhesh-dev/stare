@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant's pre-trial detention was extended without sufficient justification or adequate review of the necessity of continued deprivation of liberty.\",\n    \"6\": \"The criminal proceedings against the applicant were unfair due to the lack of clear legal basis for the charges and the failure of the domestic courts to properly address the applicant's arguments regarding the legality of his actions.\"\n  }\n}",
+ "prompt_tokens": 5177,
+ "completion_tokens": 115,
+ "latency_s": 1.312
+}

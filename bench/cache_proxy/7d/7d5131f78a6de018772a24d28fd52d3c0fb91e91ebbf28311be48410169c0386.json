@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\", \"10\", \"11\"],\n  \"violated\": [\"5\", \"6\", \"10\", \"11\"],\n  \"rationale\": {\n    \"5\": \"The applicants were subjected to arbitrary arrest and detention without sufficient legal basis or procedural safeguards.\",\n    \"6\": \"The administrative proceedings against the applicants lacked fairness, particularly regarding the right to be informed of hearings and to present a defence.\",\n    \"10\": \"The interference with the applicants' peaceful demonstrations constituted a disproportionate restriction on their freedom of expression.\",\n    \"11\": \"The authorities' actions in dispersing and penalizing the applicants for peaceful assembly violated their right to freedom of assembly.\"\n  }\n}",
+ "prompt_tokens": 5236,
+ "completion_tokens": 161,
+ "latency_s": 8.562
+}

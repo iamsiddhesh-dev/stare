@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The applicant was detained for more than forty-eight hours without judicial authorisation, violating the procedural requirements for lawful detention under Article 5.\",\n    \"6\": \"The court's decision to hold the hearing in camera to protect the applicant's privacy did not violate the right to a fair trial, as it was a measure taken in the interest of the applicant's own medical confidentiality.\"\n  }\n}",
+ "prompt_tokens": 3600,
+ "completion_tokens": 119,
+ "latency_s": 1.688
+}

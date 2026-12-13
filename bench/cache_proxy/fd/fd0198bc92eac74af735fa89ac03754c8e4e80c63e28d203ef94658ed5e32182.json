@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to ill-treatment and psychological pressure while in detention to extract a confession.\",\n    \"5\": \"The applicant was subjected to arbitrary administrative detention used as a pretext to hold him for criminal investigation without proper procedural safeguards.\",\n    \"6\": \"The criminal proceedings were rendered unfair due to the use of evidence obtained through coercion and the excessive length of the proceedings.\"\n  }\n}",
+ "prompt_tokens": 2591,
+ "completion_tokens": 126,
+ "latency_s": 1.438
+}

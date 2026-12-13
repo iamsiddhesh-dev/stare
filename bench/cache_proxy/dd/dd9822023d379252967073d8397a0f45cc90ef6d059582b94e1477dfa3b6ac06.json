@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant was held in police custody without being brought promptly before a judge and without effective judicial review of his detention.\",\n    \"6\": \"The applicant was denied access to a lawyer during the initial stages of his detention and questioning, which prejudiced the fairness of the criminal proceedings.\"\n  }\n}",
+ "prompt_tokens": 4051,
+ "completion_tokens": 99,
+ "latency_s": 2.735
+}

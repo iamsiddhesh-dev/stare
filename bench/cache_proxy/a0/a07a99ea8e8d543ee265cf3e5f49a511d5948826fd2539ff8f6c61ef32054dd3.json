@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company was denied a fair hearing because the domestic courts failed to properly address its arguments regarding the impossibility of complying with new administrative procedures that were not yet fully implemented at the time of its application.\",\n    \"P1-1\": \"The confiscation of the company's assets was a lawful measure taken in the public interest to sanction the operation of a business without the required permits, and did not constitute a disproportionate interference with the peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 3580,
+ "completion_tokens": 151,
+ "latency_s": 1.359
+}

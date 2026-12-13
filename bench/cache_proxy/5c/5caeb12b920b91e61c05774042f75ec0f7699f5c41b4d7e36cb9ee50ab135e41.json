@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The length of the applicant's pre-trial detention and the lack of effective review of its necessity violated his right to liberty.\",\n    \"6\": \"The excessive length of the criminal proceedings, which remained pending for over 16 years, violated the requirement to be tried within a reasonable time.\"\n  }\n}",
+ "prompt_tokens": 3566,
+ "completion_tokens": 104,
+ "latency_s": 13.141
+}

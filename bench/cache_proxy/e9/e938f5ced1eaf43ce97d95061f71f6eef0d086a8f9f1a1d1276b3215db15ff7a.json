@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The domestic authorities conducted a thorough assessment of the child's best interests, including expert testimony, and provided relevant and sufficient reasons for their decision not to place the child with the grandparents.\"\n  }\n}",
+ "prompt_tokens": 4866,
+ "completion_tokens": 72,
+ "latency_s": 0.969
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant's pre-trial detention was extended without sufficient justification or adequate review, violating the right to liberty.\",\n    \"6\": \"The criminal proceedings against the applicant for abuse of power lacked the necessary legal certainty and fairness, as his actions were based on a reasonable interpretation of a Constitutional Court judgment.\"\n  }\n}",
+ "prompt_tokens": 5560,
+ "completion_tokens": 106,
+ "latency_s": 3.156
+}

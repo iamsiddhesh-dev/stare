@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"P1-1\"],\n  \"violated\": [\"P1-1\"],\n  \"rationale\": {\n    \"P1-1\": \"The total confiscation of the applicant's funds as a protective measure for a failure to declare currency was disproportionate and lacked a fair balance between the public interest and the protection of the individual's property rights.\"\n  }\n}",
+ "prompt_tokens": 2709,
+ "completion_tokens": 89,
+ "latency_s": 1.078
+}

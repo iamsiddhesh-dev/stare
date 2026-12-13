@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was denied access to a court because the domestic courts' conflicting jurisdictional rulings and the resulting delay caused his claim to be time-barred.\",\n    \"P1-1\": \"The complaint regarding the withholding of salary was inextricably linked to the procedural failure to provide access to a court to determine the merits of the claim.\"\n  }\n}",
+ "prompt_tokens": 1748,
+ "completion_tokens": 109,
+ "latency_s": 2.39
+}

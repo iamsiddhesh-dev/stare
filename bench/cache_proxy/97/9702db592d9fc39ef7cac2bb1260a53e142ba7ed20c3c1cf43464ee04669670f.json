@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"7\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"7\": \"The applicant complained that the law on contempt of court was not sufficiently foreseeable, but the Court found that the principles of legal certainty were satisfied as the applicant's conduct was clearly prohibited and she was aware of the judge's directions.\"\n  }\n}",
+ "prompt_tokens": 3999,
+ "completion_tokens": 82,
+ "latency_s": 1.719
+}

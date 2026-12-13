@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to psychological pressure and manipulation by a cell-mate acting as an agent of the police while in detention, amounting to inhuman treatment.\",\n    \"5\": \"The applicant's repeated administrative detentions were used as a pretext to hold him in custody for the purpose of extracting a confession, lacking a lawful basis for the deprivation of liberty.\",\n    \"6\": \"The use of evidence obtained through police-orchestrated manipulation and the excessive length of the criminal proceedings violated the right to a fair trial.\"\n  }\n}",
+ "prompt_tokens": 2677,
+ "completion_tokens": 154,
+ "latency_s": 1.531
+}

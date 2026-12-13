@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The domestic courts failed to conduct a proper assessment of the child's best interests and the applicant's right to family life by denying contact without sufficient evidence or a thorough examination of the current situation.\"\n  }\n}",
+ "prompt_tokens": 4237,
+ "completion_tokens": 89,
+ "latency_s": 1.844
+}

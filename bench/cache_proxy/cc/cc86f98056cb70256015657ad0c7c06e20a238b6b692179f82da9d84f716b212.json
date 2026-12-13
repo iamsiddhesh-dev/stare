@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The detention on remand was extended repeatedly based on stereotyped grounds without sufficient individualised justification.\",\n    \"6\": \"The applicant was denied the right to an adversarial procedure because his objections to detention were decided without a hearing and without access to the full investigation file.\"\n  }\n}",
+ "prompt_tokens": 1920,
+ "completion_tokens": 97,
+ "latency_s": 1.484
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"7\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was convicted of contempt of court based on a test that was reformulated during the proceedings, which violated the principle of legal certainty and the right to a fair trial.\",\n    \"7\": \"Article 7 is not applicable as the applicant was not charged with a criminal offence under national law in the sense of a statutory crime, but rather punished for contempt of court.\"\n  }\n}",
+ "prompt_tokens": 5242,
+ "completion_tokens": 115,
+ "latency_s": 1.609
+}

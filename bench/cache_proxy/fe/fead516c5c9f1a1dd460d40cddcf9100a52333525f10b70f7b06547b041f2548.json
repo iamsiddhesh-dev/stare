@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The applicant was detained in a psychiatric facility without a court order for a period exceeding the statutory forty-eight-hour limit, violating the requirement for prompt judicial review of involuntary detention.\"\n  }\n}",
+ "prompt_tokens": 3116,
+ "completion_tokens": 73,
+ "latency_s": 2.719
+}

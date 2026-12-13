@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [], \"rationale\": {\"3\": \"The applicant failed to demonstrate a real risk of ill-treatment upon return to Iran, as the domestic authorities thoroughly assessed his claims regarding political activities and religious conversion, finding them unsubstantiated or inconsistent.\"}}",
+ "prompt_tokens": 5050,
+ "completion_tokens": 61,
+ "latency_s": 1.156
+}

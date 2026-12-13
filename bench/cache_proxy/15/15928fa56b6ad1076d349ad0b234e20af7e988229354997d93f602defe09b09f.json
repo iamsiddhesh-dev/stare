@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"P1-1\"],\n  \"rationale\": {\n    \"6\": \"The applicant company had access to courts and received reasoned decisions, even if the outcomes were unfavorable.\",\n    \"P1-1\": \"The confiscation of the company's entire revenue for a period during which it was awaiting permit renewal due to administrative delays constituted a disproportionate interference with its peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 3284,
+ "completion_tokens": 110,
+ "latency_s": 4.844
+}

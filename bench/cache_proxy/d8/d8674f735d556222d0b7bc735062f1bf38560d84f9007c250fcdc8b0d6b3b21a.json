@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"6\": \"The applicant failed to demonstrate that the inclusion of the transcripts in the case file rendered the overall criminal proceedings unfair, particularly given his eventual acquittal.\",\n    \"8\": \"The interception and subsequent inclusion in the case file of the applicant's telephone conversations, including those with his legal counsel, constituted an interference with his right to respect for private life and correspondence that was not sufficiently safeguarded against abuse.\"\n  }\n}",
+ "prompt_tokens": 2913,
+ "completion_tokens": 120,
+ "latency_s": 2.093
+}

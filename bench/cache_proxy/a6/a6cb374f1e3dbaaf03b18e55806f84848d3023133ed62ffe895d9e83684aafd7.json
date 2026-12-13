@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was convicted of contempt of court based on a reformulated legal test that was arguably unforeseeable and applied retrospectively, violating the principle of legal certainty and the right to a fair trial.\"\n  }\n}",
+ "prompt_tokens": 5018,
+ "completion_tokens": 76,
+ "latency_s": 1.672
+}

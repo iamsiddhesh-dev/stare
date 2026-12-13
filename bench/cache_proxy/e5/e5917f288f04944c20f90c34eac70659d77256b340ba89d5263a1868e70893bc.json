@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"6\", \"8\", \"9\"],\n  \"violated\": [\"3\", \"8\"],\n  \"rationale\": {\n    \"3\": \"The poor conditions of detention, including overcrowding and lack of hygiene, amounted to inhuman and degrading treatment.\",\n    \"6\": \"The applicant failed to demonstrate that the restriction on private consultation with his lawyer rendered the overall criminal proceedings unfair.\",\n    \"8\": \"The authorities' unjustified refusal to allow the applicant to correspond with his family and receive visits violated his right to respect for family life.\",\n    \"9\": \"The applicant failed to substantiate his claim that his right to manifest his religion was interfered with by the prison authorities.\"\n  }\n}",
+ "prompt_tokens": 3270,
+ "completion_tokens": 156,
+ "latency_s": 1.719
+}

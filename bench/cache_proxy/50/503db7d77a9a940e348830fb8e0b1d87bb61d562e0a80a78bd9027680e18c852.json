@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"2\", \"3\", \"5\", \"8\", \"P1-1\"],\n  \"violated\": [\"2\", \"3\", \"5\", \"8\", \"P1-1\"],\n  \"rationale\": {\n    \"2\": \"The state failed to protect the applicant's daughter's life and failed to conduct an effective investigation into her disappearance following a special operation.\",\n    \"3\": \"The disappearance of the applicant's daughter and the authorities' failure to investigate caused the applicant intense mental suffering amounting to inhuman treatment.\",\n    \"5\": \"The applicant's daughter was abducted by state agents and held in unacknowledged detention without any legal safeguards.\",\n    \"8\": \"The destruction of the applicant's home during the special operation constituted an unjustified interference with her right to respect for her home.\",\n    \"P1-1\": \"The destruction of the applicant's house by state agents during the special operation amounted to an unlawful deprivation of her possessions.\"\n  }\n}",
+ "prompt_tokens": 4392,
+ "completion_tokens": 219,
+ "latency_s": 1.531
+}

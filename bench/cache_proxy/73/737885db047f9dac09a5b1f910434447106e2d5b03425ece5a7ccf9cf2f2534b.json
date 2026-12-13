@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"P1-1\"],\n  \"violated\": [\"P1-1\"],\n  \"rationale\": {\n    \"P1-1\": \"The confiscation of the company's entire turnover for the period during which it operated without a permit, despite having applied for a renewal in good time, constituted a disproportionate interference with its right to peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 2637,
+ "completion_tokens": 91,
+ "latency_s": 2.188
+}

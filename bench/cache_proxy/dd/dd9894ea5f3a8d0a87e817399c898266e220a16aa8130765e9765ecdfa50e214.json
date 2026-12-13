@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\"],\n  \"violated\": [\"3\"],\n  \"rationale\": {\n    \"3\": \"The applicant sustained injuries while in police custody, and the state failed to conduct an effective investigation into his credible allegations of ill-treatment.\"\n  }\n}",
+ "prompt_tokens": 3356,
+ "completion_tokens": 64,
+ "latency_s": 1.718
+}

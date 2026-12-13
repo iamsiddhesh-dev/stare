@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\"],\n  \"violated\": [\"3\"],\n  \"rationale\": {\n    \"3\": \"The detention of a severely disabled person in conditions that do not accommodate his specific needs, combined with the failure to provide adequate nursing assistance, constitutes inhuman and degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 2909,
+ "completion_tokens": 70,
+ "latency_s": 2.828
+}

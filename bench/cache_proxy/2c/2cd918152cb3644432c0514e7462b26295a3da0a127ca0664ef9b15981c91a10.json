@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"10\"],\n  \"violated\": [\"10\"],\n  \"rationale\": {\n    \"10\": \"The applicant's criminal conviction and the imposition of a fine for his critical statements about the prosecution service constituted an interference with his freedom of expression that was not necessary in a democratic society.\"\n  }\n}",
+ "prompt_tokens": 4172,
+ "completion_tokens": 77,
+ "latency_s": 3.562
+}

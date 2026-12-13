@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"6\", \"P1-1\"],\n  \"rationale\": {\n    \"6\": \"The Court of Cassation violated the principle of legal certainty by admitting a second appeal on points of law after having already declared a previous appeal inadmissible in the same case.\",\n    \"P1-1\": \"The quashing of a final and binding judgment that had already been executed resulted in an unjustified interference with the applicant's peaceful enjoyment of his possessions.\"\n  }\n}",
+ "prompt_tokens": 1567,
+ "completion_tokens": 121,
+ "latency_s": 0.828
+}

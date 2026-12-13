@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"6\"],\n  \"violated\": [\"3\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The applicant was held incommunicado and denied access to a lawyer during the initial period of police custody, which constitutes inhuman and degrading treatment.\",\n    \"6\": \"The denial of access to a lawyer during the initial stages of detention and the subsequent use of statements obtained in those conditions undermined the fairness of the criminal proceedings.\"\n  }\n}",
+ "prompt_tokens": 4784,
+ "completion_tokens": 108,
+ "latency_s": 3.109
+}

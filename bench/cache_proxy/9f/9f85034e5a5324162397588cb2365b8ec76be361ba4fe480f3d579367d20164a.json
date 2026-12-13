@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The proceedings concerning the pharmacy licence lasted from 2001 to 2013, which exceeded a reasonable time for the determination of the applicant's civil rights.\"\n  }\n}",
+ "prompt_tokens": 2078,
+ "completion_tokens": 73,
+ "latency_s": 1.875
+}

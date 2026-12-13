@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was denied effective access to a court because the domestic courts' conflicting rulings on jurisdiction resulted in his claim being time-barred, thereby depriving him of a judicial determination on the merits.\"\n  }\n}",
+ "prompt_tokens": 2779,
+ "completion_tokens": 75,
+ "latency_s": 1.172
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"P1-1\"],\n  \"violated\": [\"P1-1\"],\n  \"rationale\": {\n    \"6\": \"The applicant had access to court and the proceedings were conducted in accordance with domestic law, with the applicant failing to exercise his procedural rights despite proper service.\",\n    \"P1-1\": \"The sale of the applicant's house for a minor debt of 124 euros was a disproportionate measure that failed to strike a fair balance between the public interest and the protection of the applicant's property rights.\"\n  }\n}",
+ "prompt_tokens": 5321,
+ "completion_tokens": 130,
+ "latency_s": 1.703
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"10\"],\n  \"violated\": [\"10\"],\n  \"rationale\": {\n    \"10\": \"The Court found that the domestic court's order requiring the pixelation of the defendant's face constituted an interference with the applicants' freedom of expression that was not sufficiently justified by the protection of the defendant's personality rights.\"\n  }\n}",
+ "prompt_tokens": 1756,
+ "completion_tokens": 86,
+ "latency_s": 1.093
+}

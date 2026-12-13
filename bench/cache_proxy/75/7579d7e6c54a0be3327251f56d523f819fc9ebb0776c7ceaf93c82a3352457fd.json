@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The applicant's pre-trial detention was extended without adequate justification or sufficient review of the necessity of continued deprivation of liberty.\",\n    \"6\": \"The criminal proceedings against the applicant lacked the necessary clarity and foreseeability regarding the criminal nature of his actions, violating the principle of legality and the right to a fair trial.\"\n  }\n}",
+ "prompt_tokens": 5416,
+ "completion_tokens": 108,
+ "latency_s": 1.812
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\", \"6\"],\n  \"rationale\": {\n    \"5\": \"The preventive measures imposed, including strict limitations on movement and daily life, amounted to a deprivation of liberty that lacked sufficient legal clarity and foreseeability.\",\n    \"6\": \"The domestic proceedings failed to provide a public hearing, which is a fundamental requirement for a fair trial under the Convention.\"\n  }\n}",
+ "prompt_tokens": 3854,
+ "completion_tokens": 102,
+ "latency_s": 1.563
+}
