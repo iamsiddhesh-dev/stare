@@ -8,7 +8,7 @@ import { Header } from '../components/chrome'
 import { clock, cx, day } from '../lib/format'
 import { useTitle } from '../lib/hooks'
 import { Result } from './analyze/Result'
-import { EMPTY_REQUEST, FACTS_LIMIT, PACKS, packName } from './analyze/shared'
+import { EMPTY_REQUEST, FACTS_LIMIT, KEY_DATE_HINT, PACKS, packName } from './analyze/shared'
 
 type View = 'compose' | 'waking' | 'loading' | 'error' | 'result'
 
@@ -215,8 +215,8 @@ function Compose({ draft, onChange, onSubmit }: {
           </div>
           <div className="composer__bar">
             <label className="mini-field mini-field--date">
-              <span>Relevant date</span>
-              <input className="input" type="date" required value={draft.date} onChange={(e) => onChange({ ...draft, date: e.target.value })} />
+              <span>Key date</span>
+              <input className="input" type="date" required aria-describedby="date-hint" value={draft.date} onChange={(e) => onChange({ ...draft, date: e.target.value })} />
             </label>
             <div className="mini-field">
               <label className="sr" htmlFor="pack">
@@ -236,6 +236,9 @@ function Compose({ draft, onChange, onSubmit }: {
               </button>
             </span>
           </div>
+          <p className="composer__hint" id="date-hint">
+            <b>Key date:</b> {KEY_DATE_HINT}
+          </p>
         </form>
         <div className="samples">
           <span>No matter to hand?</span>

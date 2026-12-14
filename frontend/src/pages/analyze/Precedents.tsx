@@ -1,5 +1,6 @@
 import type { Precedent, Precedents as Data } from '../../api/types'
 import { Badge } from '../../components/ui'
+import { CASE_NOTE } from './shared'
 
 /** Similar past cases that alleged the article: those it helped, and those it did not. */
 export function Precedents({ data, onOpen }: { data: Data; onOpen: (number: number) => void }) {
@@ -39,6 +40,7 @@ export function Precedents({ data, onOpen }: { data: Data; onOpen: (number: numb
       <summary>
         Precedents for and against <span className="count">{shown}</span>
       </summary>
+      {shown > 0 && <p className="small">{CASE_NOTE}</p>}
       <div className="prec">
         {column('Supports you', 'alleged, and the Court found a violation', 'var(--color-green-3)', data.supports, data.supports_total)}
         {column('May be used against you', 'alleged, but no violation found', 'var(--color-bad)', data.against, data.against_total)}

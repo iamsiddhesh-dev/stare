@@ -127,7 +127,7 @@ function precedents(article: string): Precedents {
   }
 }
 
-const SUMMARY = 'On these facts, Article 5 likely applies: fourteen months of pre-trial detention without any review of its lawfulness, and release refused without reasons [1][2][3]. Article 10 likely applies too, because the arrest followed articles criticising the regional government [4][5]. Article 6 needs counsel’s review: the 48 hours without a lawyer matter only if charges followed and anything said was used later [6][7]. On 3 March 2021 the time limit to apply to the Court was six months from the final domestic decision; it became four months for decisions from 1 February 2022 [8].'
+const SUMMARY = 'On these facts, Article 5 likely applies: fourteen months of pre-trial detention without any review of its lawfulness, and release refused without reasons [1][2][3]. Article 10 likely applies too, because the arrest followed articles criticising the regional government [4][5]. Article 6 needs counsel’s review: the 48 hours without a lawyer matter only if charges followed and anything said was used later [6][7]. The time limit to apply to the Court runs from the final domestic decision: six months if it was taken before 1 February 2022, four months if on or after that day [8].'
 
 interface Mid {
   kind: 'concept' | 'precedent'
@@ -190,7 +190,7 @@ function inForce(date: string): InForce {
     version: `Convention as amended by Protocol No. ${beforeP15 ? 14 : 15}`,
     valid_from: beforeP15 ? '2010-06-01' : '2021-08-01',
     valid_to: beforeP15 ? '2021-07-31' : null,
-    notes: 'The four-month filing limit applies to final domestic decisions from 1 February 2022.',
+    notes: 'The filing limit goes by the date of the final domestic decision, not the hearing date: six months if that decision was taken before 1 February 2022, four months if on or after it.',
     compare_date: date < '2022-02-01' ? '2022-03-01' : '2022-01-28',
     rules: [
       {
@@ -199,8 +199,8 @@ function inForce(date: string): InForce {
         provision: 'Article 35 § 1',
         unit: 'months',
         versions: [
-          { value: '6', valid_from: null, valid_to: '2022-01-31', note: 'From the final domestic decision.', summary: 'The original rule.' },
-          { value: '4', valid_from: '2022-02-01', valid_to: null, note: 'Protocol No. 15, for final decisions from 1 Feb 2022.', summary: 'For final decisions from 1 Feb 2022, Protocol No. 15.' },
+          { value: '6', valid_from: null, valid_to: '2022-01-31', note: 'For a final domestic decision taken before 1 February 2022.', summary: 'For final domestic decisions taken before 1 February 2022.' },
+          { value: '4', valid_from: '2022-02-01', valid_to: null, note: 'For a final domestic decision taken on or after 1 February 2022 (Protocol No. 15).', summary: 'For final domestic decisions taken on or after 1 February 2022 (Protocol No. 15).' },
         ],
       },
     ],
@@ -567,10 +567,10 @@ export const mockApi: Api = {
   async lawWatch(id) {
     await sleep(120)
     const matter = findMatter(id)
-    const texts = ['For final decisions from this date.', 'Adds subsidiarity and the margin of appreciation.', null]
+    const texts = ['For final domestic decisions taken on or after this date. Earlier ones keep six months.', 'Adds subsidiarity and the margin of appreciation.', null]
     const changes: LawChange[] = CHANGE_LOG.map((c, i) => ({ ...c, affects: false, text: texts[i] }))
     if (id === 'ilyin') {
-      changes[0] = { ...changes[0], affects: true, text: 'For final decisions from this date. Here the final decision was 28 Jan 2022, so six months still applies.' }
+      changes[0] = { ...changes[0], affects: true, text: 'For final domestic decisions taken on or after this date. Here the final decision was 28 Jan 2022, before it, so six months still applies.' }
     }
     return clone({
       since_opened: changes.filter((c) => c.date > matter.opened),

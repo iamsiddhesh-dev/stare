@@ -303,7 +303,7 @@ function GraphArt() {
 }
 
 const STEPS = [
-  { title: 'Describe the matter', text: 'Write the facts as you would in a case note and pick the date that matters. Names can stay out.' },
+  { title: 'Describe the matter', text: 'Write the facts as you would in a case note and pick the key date, the one that decides which law applies. Names can stay out.' },
   { title: 'Walk the graph', text: 'The facts are matched to legal concepts and to the 50 most similar past cases, then followed to the provisions they engage.' },
   { title: 'Check the answer', text: 'Each provision arrives with its path, numbered sources and the version in force. Verify it, or send it back for review.' },
 ]
@@ -368,7 +368,7 @@ function HowItWorks() {
                       </span>
                     </div>
                   </div>
-                  <p className="small">Up to 16,000 characters. The date sets which version of the law Stare reads.</p>
+                  <p className="small">Up to 16,000 characters. The key date sets which version of the law Stare reads.</p>
                 </div>
                 <div {...panel(1)} style={{ padding: 0 }}>
                   <GraphArt />
@@ -388,12 +388,12 @@ function HowItWorks() {
                   <div className="force2">
                     <div style={{ background: 'var(--color-green-tint)' }}>
                       <div className="small" style={{ color: 'var(--color-green)' }}>
-                        In force on 3 Mar 2021
+                        Final decision before 1 Feb 2022
                       </div>
                       <b>Filing limit 6 months</b>
                     </div>
                     <div style={{ background: 'var(--color-paper)' }}>
-                      <div className="small">From 1 Feb 2022</div>
+                      <div className="small">On or after 1 Feb 2022</div>
                       <b>4 months</b>
                     </div>
                   </div>
@@ -438,7 +438,7 @@ function DateTile() {
       <p className="body">
         {date === 'before'
           ? 'The final decision came before 1 February 2022, so the old six-month limit still applies.'
-          : 'Protocol No. 15 applies to final decisions from 1 February 2022: four months.'}
+          : 'Protocol No. 15 applies to final decisions taken on or after 1 February 2022: four months.'}
       </p>
     </Reveal>
   )
