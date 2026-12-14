@@ -50,6 +50,7 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
             <Link to="/app" aria-current={/^\/app(\/matters|\/?$)/.test(location.pathname) ? 'page' : undefined}>
               Matters
             </Link>
+            <NavLink to="/app/packs">Law packs</NavLink>
           </nav>
         ) : (
           <nav className="nav" aria-label="Main">
@@ -80,6 +81,7 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
           <>
             <Link to="/app/analyze">Analyze</Link>
             <Link to="/app">Matters</Link>
+            <Link to="/app/packs">Law packs</Link>
             <Link to="/benchmark">Benchmark</Link>
             <Link to="/">About Stare</Link>
           </>
@@ -124,7 +126,7 @@ export function Footer() {
             <ul>
               <li><span>[1]</span><Link to="/app/analyze">Analyze a matter</Link></li>
               <li><span>[2]</span><Link to="/app">Matters</Link></li>
-              <li><span>[3]</span><Link to="/#check">The ten-second check</Link></li>
+              <li><span>[3]</span><Link to="/app/packs">Law packs</Link></li>
             </ul>
           </div>
           <div>

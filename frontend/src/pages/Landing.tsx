@@ -126,7 +126,12 @@ function Hero() {
       <div className="wrap hero__in">
         <div className="hero__copy">
           <Reveal as="span" className="kicker">
-            Legal provision finder for the European Convention on Human Rights
+            <span>
+              Courts have flagged AI-invented citations in 2,419 cases so far.{' '}
+              <a href="https://www.damiencharlotin.com/hallucinations/" style={{ color: 'inherit', whiteSpace: 'nowrap' }}>
+                Source, 12 Dec 2026
+              </a>
+            </span>
           </Reveal>
           <h1 ref={ref} className={cx('display words', seen && 'is-in')}>
             {['Stand', 'by', 'the'].map((word, i) => (
@@ -600,6 +605,7 @@ function Numbers() {
 const FAQ: [string, ReactNode][] = [
   ['What does Stare do?', 'From the facts of a matter, Stare lists the provisions of the European Convention on Human Rights that are likely to apply. Each comes with the path that led to it, numbered quotes from the law and from past cases, and the version of the law in force on the date you give.'],
   ['Is this legal advice?', 'No. It is a research tool for people trained to check sources. Every answer is meant to be verified, and anything the graph does not back is marked “needs review” on purpose.'],
+  ['Can Stare invent a citation?', 'Every numbered citation has to resolve to a real document: an article of the Convention or a past case in the dataset. If the model cites something that doesn’t resolve, Stare hides it and tells you, instead of showing it. Resolving means the document exists, not that it proves the point, so read it. Courts take this seriously: in Mata v. Avianca (New York, 2023) lawyers were sanctioned over six invented cases, and in 2026 India’s Supreme Court called unverified AI precedents misconduct.'],
   ['Where do the sources come from?', 'The Convention text comes from the Council of Europe’s official version. The 9,000 past cases are European Court of Human Rights judgments from 2001 to 2016 in the public LexGLUE dataset. The dataset carries no case names, so past cases are cited by their dataset number.'],
   ['Why a graph, and not just vector search?', 'Vector search finds similar text. The graph adds structure: which concepts engage which articles, how often similar cases alleged an article compared with cases in general, and which version of a rule was in force when. That structure is what lets Stare show a path instead of a guess.'],
   ['How accurate is it?', 'On 150 held-out development cases, Stare scores 84.3 micro-F1 on which articles a case raises, against 86.4 for vector RAG and 83.4 for the model alone. On violations found it is level with vector RAG, 75.3 against 75.6. Without the language model, the graph beats nearest-case voting by 2.2 points on all 1,000 development cases, 800 of which also chose its settings; on the other 200 the two are level. The final test on 300 frozen cases runs once, and its result will be published whatever it is.'],
