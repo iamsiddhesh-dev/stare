@@ -1,12 +1,13 @@
 # API contract
 
-What the web app expects from the backend. The exact types are in
+What the web app expects from the backend, and what `backend/app/` serves. The exact types are in
 [`frontend/src/api/types.ts`](../frontend/src/api/types.ts), and
 [`frontend/src/api/mock.ts`](../frontend/src/api/mock.ts) is a working example of every response.
-If this page and `types.ts` disagree, `types.ts` wins.
+If this page and `types.ts` disagree, `types.ts` wins. `tests/test_api.py` fails when the backend
+and `types.ts` drift apart.
 
 Build the app with `VITE_API_URL=https://host` to use a real backend. Without it the app runs on
-the mock.
+the mock. Run the backend with `make api` (needs HydraDB, the graph and the indexes).
 
 ## Conventions
 
@@ -39,12 +40,16 @@ the mock.
 | `POST /matters/{id}/notes` | `{by, text}` | `MatterNote` |
 | `GET /matters/{id}/law-watch` | | `LawWatchResponse` |
 | `GET /benchmark` | | `BenchmarkResponse` |
+| `GET /cases/{number}` | | `CaseDetail` |
+| `GET /packs/in-bns` | | `IndiaPack` |
 
 ### `GET /health`
 
 `status` is `ready` or `waking`. On a free host the server sleeps, so the app calls this before
 every analysis and shows the "waking up" screen until it answers `ready` (it polls every second and
-gives up after three minutes). It should answer at once, even while the graph is still loading.
+gives up after three minutes). It answers at once; indexes, the embedding model and the graph load
+in the background, and a failed load is retried on the next call. `nodes` and `edges` are the
+counts of the last graph build (a live count scans every edge and times out).
 
 ### `POST /analyze`
 
@@ -101,8 +106,24 @@ The response, shortened:
     }
   }],
   "out_of_scope": [{"id": "18", "title": "Limitation on use of restrictions", "note": "..."}],
-  "evidence_table": [{ "...": "info[\"evidence_table\"], all 10 articles" }]
+  "evidence_table": [{ "...": "info[\"evidence_table\"], all 10 articles" }],
+  "summary": {"text": "... [1][2]. On 3 March 2021 the time limit ... [4].", "hidden": []},
+  "citations_verified": true,
+  "citation_count": 14
 }
+```
+
+Each provision also carries `precedents` and `citations`:
+
+```json
+"precedents": {
+  "supports": [{"id": "case:8698", "number": 8698, "similarity": 0.078, "excerpt": "...",
+                "violation": true, "url": "/cases/8698"}],
+  "against": [ "... the same shape, violation false ..." ],
+  "supports_total": 36, "against_total": 4, "seeds": 50,
+  "query": "MATCH (c:Entity)-[r:RELATES]->(a:Entity) WHERE c.id IN $ids AND r.etype = $t ..."
+},
+"citations": {"verified": 4, "hidden": [{"ref": "LexGLUE #91277", "reason": "..."}]}
 ```
 
 Rules the UI relies on:
@@ -120,6 +141,36 @@ Rules the UI relies on:
   `valid_from`/`valid_to` range holds that day (`null` means open ended).
 - **`sample`** is `true` only for canned data. The UI then says so.
 
+### How an answer is produced
+
+1. Retrieval and the context block are exactly the frozen `graph_rag` system (`bench/config.yaml`),
+   and the first model call is the benchmarked prompt: it names the articles. A development case
+   gives a byte-identical prompt.
+2. A provision is `likely` when the model and the graph agree (graph score 1 or more, or lift 1.2
+   or more), and `needs_review` when only one of them names it.
+3. A second call writes the cited answers, the summary and, at most, two out-of-scope articles
+   from the numbered sources. It never writes a source.
+4. The closing sentence of the summary (the filing limit) is written from the graph's dated rule,
+   not by the model.
+
+`graph_only` mode skips both calls: the graph's strong candidates, each `needs_review`, with
+`answer`, `summary` and `model` null.
+
+### The citation guarantee
+
+- Every source and precedent is looked up in HydraDB before it is shown: a past case as its
+  `Entity` node, a Convention or Protocol article as its SelfGraph `Source` node with an
+  `Evidence` record (`node` and `evidence` on each source). One that does not resolve is dropped.
+- Every sentence the model wrote is checked (`backend/app/citations.py`). An `[n]` without a
+  source loses the marker. A sentence naming a case, an application number, a law report, or an
+  article or protocol the graph holds no text for is removed whole, unless the user's facts use
+  those words. What was removed is in `hidden`.
+- `citations_verified` is computed on the finished response: every `[n]` has a source and every
+  document shown resolves.
+
+Verified means the document exists and is the one shown. It does not mean the sentence follows
+from it; that check stays with the reader.
+
 ### Graph evidence shown under "Why"
 
 The fields of `graph` are exactly `Candidate.as_dict()` from
@@ -136,9 +187,9 @@ The UI turns `lift` into words with the same bands as `lift_words` in
 
 `graph` is `null` when the model named an article the graph did not rank.
 
-The frozen `graph_rag` system returns `evidence_table` but no candidates. Build them for the response
-with `score(paths, params)` from `core/retrievers/graph.py`: it is plain arithmetic over the same
-traversal, needs no model call, and supplies `support`, `path` and `routes`.
+The frozen `graph_rag` system returns `evidence_table` but no candidates. The backend builds them
+with `score(paths, params)` from `core/retrievers/graph.py`: plain arithmetic over the same
+traversal, with no model call.
 
 ### `POST /audit/{run_id}/verify`
 
@@ -154,7 +205,8 @@ needs review). The returned `AuditEvent` is added to the matter that holds the r
 `MattersResponse.stats` are counted by the server (hearings in the next 60 days depend on today's
 date). `law_changes` is the number of entries in the pack's change log dated after the matter was
 opened; `GET /matters/{id}/law-watch` returns those as `since_opened` and the rest as `earlier`.
-`affects` marks a change that alters the answer for this matter.
+The dates come from the graph's dated rule values. `affects` marks the filing limit when it
+changed while the matter was open and after its relevant date.
 
 `MatterDetail.audit` is newest first; `notes` are oldest first.
 
@@ -165,12 +217,18 @@ or test results, and `test_status` stays `pending` until the frozen test cases h
 `ablation.held_out_delta_micro` is the graph's lead over nearest-case voting on the development
 cases that were **not** used to choose its settings; the page shows it next to the all-cases figure.
 
-The mock holds the development results as of 13 December 2026, where the `graph` system id means
-the frozen `graph_rag`. When new runs land
-(`bench/results/dev.md`, then the test tables), the backend serves them from here and the pages
-follow without code changes, except the three example cases and their written verdicts, which are
-part of this response too.
+The backend serves `backend/app/data/benchmark.json`, which the mock imports too. It holds the
+development results as of 13 December 2026, where the `graph` system id means the frozen
+`graph_rag`. When the test results land, edit that file: the pages follow without code changes,
+except the three example cases and their written verdicts, which are part of the file too.
+
+### `GET /cases/{number}`, `GET /packs/in-bns`
+
+A past case's full facts and labels, for the drawer a case citation opens. The India preview pack
+reads `core.packs.india` when it is present; otherwise it serves illustrative rows with
+`sample: true`.
 
 ## Not covered
 
-Sign-in. The app shows a fixed demo user ("A. Novak") and sends that name as `by`.
+Sign-in and rate limiting. The app shows a fixed demo user ("A. Novak") and sends that name as
+`by`. Matters live in SQLite under `var/` and are seeded again when that file is gone.

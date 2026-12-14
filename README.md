@@ -29,6 +29,21 @@ uv run python scripts/smoke_selfgraph.py
 uv run python scripts/fetch_data.py
 ```
 
+## app
+
+```
+make graph ARGS=--offline   # the legal graph in hydradb, no api key
+make index                  # indexes the retrievers read
+make api                    # the api on http://127.0.0.1:8000
+npm --prefix frontend ci
+npm --prefix frontend run dev   # set VITE_API_URL=http://127.0.0.1:8000 in frontend/.env.local
+```
+
+the sample matter replays from the committed answers with no key. anything else needs
+`GEMINI_API_KEY` in `.env` (free tier), or choose the graph-only result. without `VITE_API_URL` the
+web app runs on sample data. the api is described in [`docs/api.md`](docs/api.md). stare is a
+research tool, not legal advice.
+
 ## benchmark
 
 the test subset (300 cases of the official lexglue ecthr test split, seed 42) is frozen in
