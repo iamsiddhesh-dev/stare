@@ -13,7 +13,9 @@ all 212,878 training paragraphs would take over three hours. We embed up to
 (docs/adr/0004). The query side uses the same sampling, so both sides match.
 """
 
+import ctypes
 import json
+import os
 import re
 from collections.abc import Sequence
 from functools import cache
@@ -33,9 +35,22 @@ PARAGRAPHS_PER_CASE = 8
 def embedder():
     from fastembed import TextEmbedding
 
-    model = TextEmbedding(MODEL, cache_dir=str(MODEL_DIR))
+    options = {}
+    if os.environ.get("STARE_LOW_MEMORY"):  # a small server: same model, no spare buffers
+        options = {"threads": 1, "enable_cpu_mem_arena": False}
+    model = TextEmbedding(MODEL, cache_dir=str(MODEL_DIR), **options)
     model.model.tokenizer.enable_truncation(max_length=MAX_TOKENS)
+    if options:
+        release_memory()
     return model
+
+
+def release_memory() -> None:
+    """Hand the buffers freed while loading a model back to the system (glibc only)."""
+    try:
+        ctypes.CDLL("libc.so.6").malloc_trim(0)
+    except (OSError, AttributeError):
+        pass
 
 
 def clean_paragraph(text: str) -> str:
