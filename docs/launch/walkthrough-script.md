@@ -84,7 +84,7 @@ Face and screen, your own voice. These are points to say in your own words, not 
 
 ## 4:45 reproduce it (20 s)
 
-**Terminal tab with the finished `make eval` output. Then run `git status --short bench`, which should print nothing.**
+**Terminal tab with the finished `make eval` output. Then run `git diff --stat bench`, which should list no files.** On Windows it may print a line-ending warning; that is not a change. Do not use `git status` here: it flags the rewritten files for their line endings alone.
 
 - "No API key. It rebuilds the tables from the cached answers, and nothing changes."
 - "I ran this just before recording; it takes a while, so here is the output."
