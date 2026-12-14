@@ -9,7 +9,7 @@ every number offline from the committed cache.
 make setup        # python 3.12 env via uv
 make data         # LexGLUE ECtHR (pinned revision) + the Convention text
 make index        # Convention chunks (bge-small), training labels, TF-IDF index (minutes)
-make eval         # replays bench/config.yaml eval_suite from bench/cache -> bench/results/dev.md
+make eval         # replays the dev suite and the test runs -> results/dev.md, results/test.md
 ```
 
 The graph rows also need the graph in HydraDB (no API key: the Convention extraction replays
@@ -28,6 +28,20 @@ paragraphs; only `make tune-retrieval`, the retriever comparison, needs them.
 hashed, and looked up in `bench/cache/`. A missing entry is an error, not a silent API call.
 `make eval-fresh` re-calls the model for the same runs (needs a free `GEMINI_API_KEY`).
 
+## The test runs
+
+`bench/results/test.md` holds the final numbers. The frozen systems ran once on the frozen test
+ids, in alternating chunks of 25 (`docs/adr/0013`):
+
+```
+uv run python -m bench.final_run                      # rag and graph_rag (needs GEMINI_API_KEY)
+uv run python -m bench.final_run --systems llm_only
+uv run python -m bench.test_report                    # offline: cache + HydraDB -> test.md
+```
+
+A logged chunk is never run again, so on this repository the first two commands do nothing for
+the completed systems.
+
 ## What is where
 
 | path | what |
@@ -40,7 +54,8 @@ hashed, and looked up in `bench/cache/`. A missing entry is an error, not a sile
 | `cache/` | one JSON per LLM answer, keyed by sha256(model + messages + params). Committed |
 | `results/runs.jsonl` | one line per real run: config, git sha, scores + CI, tokens, cost, latency. Append-only |
 | `results/retrieval_tuning.json` | LLM-free label-voting grid used to pick the RAG retriever and k |
-| `results/dev.md` | the table `make eval` regenerates |
+| `results/dev.md`, `results/test.md` | the tables `make eval` regenerates |
+| `final_run.py`, `results/test_attempts.jsonl` | the test-run driver and a line for every attempt, stopped ones included |
 | `cache_build/` | the cached LLM answers of the graph build (Convention extraction, `gemini-3.1-flash-lite`) |
 | `results/graph_build.json` | graph build log: extraction calls and tokens, timings, node and edge counts |
 | `results/graph_tuning.json`, `results/graph_ablation.md` | LLM-free graph tuning grid and ablation table |
