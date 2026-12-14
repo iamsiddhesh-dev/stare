@@ -9,6 +9,7 @@ with no LLM calls (scripts/tune_retrieval.py, docs/adr/0004). P2's graph system 
 same seed cases, so a better retriever here also helps the system that has to beat it.
 """
 
+import os
 from collections.abc import Sequence
 from functools import cache
 from typing import Any
@@ -51,7 +52,10 @@ def tfidf_index():
     import joblib
 
     if TFIDF_PATH.exists():
-        return joblib.load(TFIDF_PATH)
+        # On a small server the arrays stay in the file and are paged in as they are read.
+        return joblib.load(
+            TFIDF_PATH, mmap_mode="r" if os.environ.get("STARE_LOW_MEMORY") else None
+        )
     from sklearn.feature_extraction.text import TfidfVectorizer
 
     docs = ["\n".join(clean_paragraph(p) for p in facts) for facts in _train_rows()["text"]]
