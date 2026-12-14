@@ -155,11 +155,11 @@ function ScoreTable({ boards, caption }: { boards: TaskBoard[]; caption: string 
               {boards.flatMap((b) => {
                 const s = b.scores[i]
                 return [
-                  <td key={`${b.task}-micro`} className="r">
+                  <td key={`${b.task}-micro`} className="r" data-l={`ECtHR-${b.task} micro-F1`}>
                     {s.micro.toFixed(1)}
                     <small>{interval(s.ci_micro)}</small>
                   </td>,
-                  <td key={`${b.task}-macro`} className="r">
+                  <td key={`${b.task}-macro`} className="r" data-l={`ECtHR-${b.task} macro-F1`}>
                     {s.macro.toFixed(1)}
                     <small>{interval(s.ci_macro)}</small>
                   </td>,
@@ -174,8 +174,8 @@ function ScoreTable({ boards, caption }: { boards: TaskBoard[]; caption: string 
 }
 
 function PairTable({ boards }: { boards: TaskBoard[] }) {
-  const cell = (delta: number, ci: [number, number], p: number) => (
-    <td className="r">
+  const cell = (metric: string, delta: number, ci: [number, number], p: number) => (
+    <td className="r" data-l={metric}>
       {signed(delta)}
       <small>
         {signed(ci[0])} to {signed(ci[1])} · p {p.toFixed(3)}
@@ -201,8 +201,8 @@ function PairTable({ boards }: { boards: TaskBoard[] }) {
                   {capital(NAMES[c.system])} minus {NAMES[c.against]}
                   <small>{TASKS[b.task]}</small>
                 </th>
-                {cell(c.delta_micro, c.ci_micro, c.p_micro)}
-                {cell(c.delta_macro, c.ci_macro, c.p_macro)}
+                {cell('micro-F1', c.delta_micro, c.ci_micro, c.p_micro)}
+                {cell('macro-F1', c.delta_macro, c.ci_macro, c.p_macro)}
               </tr>
             )),
           )}
@@ -389,7 +389,7 @@ function AsOf({ track }: { track: AsofTrack }) {
             <div className="track__line" style={{ left: '49%', right: 0 }} />
             <span className="track__brk" aria-hidden="true" />
             {YEARS.map((year) => (
-              <span key={year} className="track__yr" style={{ left: `${position(`${year}-01-01`)}%` }}>
+              <span key={year} className="track__yr" data-year={year} style={{ left: `${position(`${year}-01-01`)}%` }}>
                 {year}
               </span>
             ))}
@@ -567,8 +567,8 @@ function Published({ data }: { data: BenchmarkResponse }) {
                       {p.system}
                       <small>{p.source}</small>
                     </th>
-                    <td className="r">{p.micro.toFixed(1)}</td>
-                    <td className="r">{p.macro.toFixed(1)}</td>
+                    <td className="r" data-l="Micro-F1">{p.micro.toFixed(1)}</td>
+                    <td className="r" data-l="Macro-F1">{p.macro.toFixed(1)}</td>
                   </tr>
                 ))}
               </tbody>

@@ -27,7 +27,7 @@
     .cx { display: grid; gap: 24px; }
     @media (min-width: 1000px) { .cx { grid-template-columns: 300px minmax(0, 1fr); gap: 40px; } }
     .cx__tabs { display: grid; gap: 8px; align-content: start; }
-    @media (max-width: 999px) { .cx__tabs { grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); overflow-x: auto; } }
+    @media (max-width: 999px) { .cx__tabs { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); } }
     .ctab { text-align: left; border: 0; border-radius: var(--radius-lg); padding: 16px 18px; background: transparent; box-shadow: inset 0 0 0 1px var(--color-rule); display: grid; gap: 6px; }
     .ctab:hover { background: var(--color-surface); }
     .ctab[aria-selected="true"] { background: var(--color-surface); box-shadow: inset 0 0 0 1.5px var(--color-ink); }
@@ -72,7 +72,8 @@
     .track__q::after { content: ''; width: 1.5px; height: 44px; background: repeating-linear-gradient(to bottom, var(--color-ink-3) 0 3px, transparent 3px 6px); }
     .track__q:hover b { transform: translateY(-2px); }
     .track__q[aria-pressed="true"] b { background: var(--color-hl); }
-    @media (max-width: 700px) { .track { margin: 0 10px; } .track__ev span { font-size: 11px; max-width: 70px; white-space: normal; text-align: center; } .track__yr { font-size: 11px; } }
+    /* the last two changes are close together: on a phone their labels sit on two lines */
+    @media (max-width: 700px) { .track { margin: 0 22px; } .track__ev span { font-size: 11px; } .track__ev:last-of-type span { margin-top: 28px; } .track__yr { font-size: 11px; } .track__yr[data-year="2020"] { display: none; } }
     .qcard { border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-rule); padding: 26px; display: grid; gap: 16px; }
     @media (max-width: 640px) { .qcard { padding: 20px; } }
     .qcard q { font: 400 22px/1.45 var(--font-serif); quotes: none; }
@@ -120,6 +121,18 @@
     .t .r { text-align: right; font-variant-numeric: tabular-nums; }
     .t th small, .t td small { display: block; font-weight: 400; font-size: 13px; color: var(--color-ink-3); }
     .t caption { padding: 16px 18px; text-align: left; font: 600 16px/1.35 var(--font-sans); }
+    /* a phone shows each row as a card: four columns of figures do not fit side by side */
+    @media (max-width: 640px) {
+      .tbox { overflow: visible; }
+      .t { min-width: 0; }
+      .t, .t caption, .t tbody, .t tbody th, .t td { display: block; }
+      .t thead { display: none; }
+      .t tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; padding: 16px 18px; border-top: 1px solid var(--color-rule); }
+      .t th, .t td { padding: 0; border: 0; }
+      .t tbody th { grid-column: 1 / -1; }
+      .t .r { text-align: left; }
+      .t td::before { content: attr(data-l); display: block; font-size: 12.5px; color: var(--color-ink-3); margin-bottom: 2px; }
+    }
     .two { display: grid; gap: 48px; }
     @media (min-width: 1000px) { .two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; } }
     .tline { list-style: none; margin: 0; padding: 0; display: grid; }

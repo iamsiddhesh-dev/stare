@@ -87,7 +87,7 @@
     .asof-score b.them { color: var(--color-ink); }
     .term pre { min-height: 250px; }
     /* three short columns: no need to scroll them on a laptop */
-    .two .t { min-width: 420px; }
+    @media (min-width: 641px) { .two .t { min-width: 420px; } }
     .two > * { min-width: 0; }
   }
 }
