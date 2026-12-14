@@ -165,6 +165,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
               </button>
             )}
           </div>
+          {!matterId && <p className="small">Saved matters are visible to anyone using this demo.</p>}
           {problem && (
             <p className="small problem" role="alert">
               {problem}
