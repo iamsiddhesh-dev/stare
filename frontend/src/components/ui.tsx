@@ -105,9 +105,11 @@ export function Badge({ tone, children }: { tone: 'ok' | 'warn' | 'muted' | 'bad
 }
 
 /** A side panel over the page. Closes on Escape, the close button or a click outside. */
-export function Drawer({ open, title, onClose, children }: {
+export function Drawer({ open, title, kicker, onClose, children }: {
   open: boolean
   title: string
+  /** What kind of thing the panel shows, in small text above the title. */
+  kicker?: string
   onClose: () => void
   children: ReactNode
 }) {
@@ -122,7 +124,10 @@ export function Drawer({ open, title, onClose, children }: {
   return (
     <dialog ref={ref} className="drawer" aria-label={title} onClose={onClose} onClick={(e) => e.target === ref.current && onClose()}>
       <div className="drawer__h">
-        <h2>{title}</h2>
+        <div className="drawer__t">
+          {kicker && <span className="drawer__k">{kicker}</span>}
+          <h2>{title}</h2>
+        </div>
         <button className="icon-btn" type="button" onClick={onClose} aria-label="Close">
           <CloseIcon />
         </button>

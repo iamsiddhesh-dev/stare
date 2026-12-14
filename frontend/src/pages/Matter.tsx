@@ -233,7 +233,7 @@ function Page({ matter, watch, watchFailed, onChange }: {
         </Reveal>
       </div>
 
-      <Drawer open={editing} title="Edit details" onClose={() => setEditing(false)}>
+      <Drawer open={editing} title="Edit details" kicker="Matter" onClose={() => setEditing(false)}>
         <EditForm
           matter={matter}
           onCancel={() => setEditing(false)}
