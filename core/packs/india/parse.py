@@ -5,10 +5,14 @@ carries its position. Cells are therefore read from the drawn borders, not guess
 the four columns come from the vertical borders, the rows from the horizontal ones.
 """
 
+from __future__ import annotations
+
 from dataclasses import dataclass, field
 from pathlib import Path
+from typing import TYPE_CHECKING
 
-from pypdf import PageObject, PdfReader
+if TYPE_CHECKING:  # pypdf only reads the source pdf at build time; a server does not ship it
+    from pypdf import PageObject
 
 COLUMNS = 4  # bns section, subject, ipc section(s), summary of comparison
 BORDER_WIDTH = 2.0  # a filled rectangle thinner than this is a border
@@ -99,6 +103,8 @@ def read_table(path: Path) -> list[Row]:
     """Return the table's rows in order. A row split over a page break is merged back."""
     rows: list[Row] = []
     started = False  # the title above the table falls inside its columns
+    from pypdf import PdfReader
+
     for number, page in enumerate(PdfReader(path).pages, start=1):
         for bns, subject, ipc, summary in page_cells(page):
             if not started:
