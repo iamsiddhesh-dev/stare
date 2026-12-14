@@ -10,3 +10,11 @@
 - *Why not work out the other date's version in the browser?* The dated rules live in the graph. A second copy in the front end could disagree with it.
 - *Why disable the button instead of hiding the India option?* The option tells people the pack exists; the note says what it can do and links to it.
 - *Why warn about public matters instead of adding accounts?* It is a demo with no sign-in, and a plain sentence is honest and safe to ship on the last day.
+
+## Phones
+
+**The bug.** On an older iPhone, boxes cut their text. The build had rewritten `max-width: 640px` as `width <= 640px`, which iOS reads only from 16.4, so every screen-size rule was silently ignored.
+
+**The fix.** Tell the build which browsers to write for (`vite.config.ts`), then measure every page at 320 to 393px for text that leaves its box.
+
+**Interview question.** *Why did it look fine on the laptop?* The laptop's browser understands the new form. A bug in what the build emits only shows in a browser older than the form.
