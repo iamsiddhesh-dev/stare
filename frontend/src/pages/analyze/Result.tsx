@@ -9,6 +9,7 @@ import { prefersReducedMotion } from '../../lib/hooks'
 import { CaseDrawer } from './CaseDrawer'
 import { Detail, type Decision, type DetailHandle } from './Detail'
 import { Evidence } from './Evidence'
+import { PackNotice } from './PackNotice'
 import { Summary } from './Summary'
 import { CASE_NOTE, FACTS_LIMIT, KEY_DATE_HINT, PACKS, headline, packName, shortTitle } from './shared'
 
@@ -251,9 +252,10 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
               ))}
             </select>
           </div>
+          {edit.pack !== 'echr' && <PackNotice className="hint" />}
           <div className={cx('flex gap-2.5')}>
             <span className="lift">
-              <button className="btn btn--primary" type="submit">
+              <button className="btn btn--primary" type="submit" disabled={edit.pack !== 'echr'}>
                 Analyze again
               </button>
             </span>
