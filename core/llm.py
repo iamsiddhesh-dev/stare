@@ -70,6 +70,7 @@ class LLM:
     cache_dir: Path = CACHE_DIR
     min_interval: float | None = None
     max_retries: int = 6
+    timeout: float | None = None  # seconds per HTTP call; None keeps the client default
     _client: Any = field(default=None, init=False, repr=False)
     _last_call: float = field(default=0.0, init=False, repr=False)
     calls_made: int = field(default=0, init=False)
@@ -94,7 +95,8 @@ class LLM:
             if not key:
                 raise RuntimeError(f"{spec['key_env']} is not set (see .env.example)")
             # Retries are ours (with backoff that respects the free-tier limits).
-            self._client = OpenAI(base_url=spec["base_url"], api_key=key, max_retries=0)
+            extra = {} if self.timeout is None else {"timeout": self.timeout}
+            self._client = OpenAI(base_url=spec["base_url"], api_key=key, max_retries=0, **extra)
         return self._client
 
     def _wait_for_slot(self) -> None:

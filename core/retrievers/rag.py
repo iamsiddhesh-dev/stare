@@ -32,6 +32,10 @@ TFIDF_PATH = INDEX_DIR / "tfidf.joblib"
 
 @cache
 def _train_rows():
+    from core.data import casedb
+
+    if casedb.CASES_DB.exists():  # the exported facts a server ships with (no dataset library)
+        return casedb.CaseDB()
     from core.data import ecthr
 
     return ecthr._dataset("b", "train")  # memory-mapped arrow table, random access by id
@@ -50,7 +54,10 @@ def tfidf_index():
         return joblib.load(TFIDF_PATH)
     from sklearn.feature_extraction.text import TfidfVectorizer
 
-    docs = ["\n".join(clean_paragraph(p) for p in facts) for facts in _train_rows()["text"]]
+    from core.data import ecthr
+
+    rows = ecthr._dataset("b", "train")["text"]  # fitting reads every case: use the dataset
+    docs = ["\n".join(clean_paragraph(p) for p in facts) for facts in rows]
     vectorizer = TfidfVectorizer(
         sublinear_tf=True,
         ngram_range=(1, 2),
