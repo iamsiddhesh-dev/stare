@@ -20,13 +20,13 @@ Face and screen, your own voice. These are points to say in your own words, not 
 
 ## 0:30 live demo (110 s)
 
-**Analyze tab. Click "Try a sample: journalist detained without review". Show the facts and the key date. Click "Analyze".**
+**Analyze tab. Under "Try an example", click "Detention without review". Show the facts and the key date. Click "Analyze".**
 
 - "Facts in plain words, and one date. The date decides which version of the law applies."
 
 **Result appears. Point at the left list.**
 
-- "Article 5 likely applies. 6 and 10 need review. 13 is out of scope, and it says so."
+- "Article 5 likely applies. 6 and 10 need review. And underneath: check Article 13 by hand, because Stare does not rank it, and it says so."
 
 **Article 5. Point at the answer, click the small number 1, then 2.**
 
