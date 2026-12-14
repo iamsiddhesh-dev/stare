@@ -8,7 +8,7 @@ import { Footer, Header, REPO_URL } from '../components/chrome'
 import { PathDiagram } from '../components/PathDiagram'
 import { Badge, CountUp, Reveal, Seg } from '../components/ui'
 import { cx } from '../lib/format'
-import { useAsync, useInView, useReducedMotion, useTitle, useTypewriter } from '../lib/hooks'
+import { useAsync, useInView, useMediaQuery, useReducedMotion, useTitle, useTypewriter } from '../lib/hooks'
 
 /** The illustrative diagram of the hero and the "how it works" stage. */
 function miniPaths(withCites: boolean, precedent: string): GraphPath[] {
@@ -247,8 +247,10 @@ const seeded = () => {
 /** A faint web of nodes with one highlighted route, from the facts to Article 5. */
 function GraphArt() {
   const reduced = useReducedMotion()
-  const W = 640
-  const H = 470
+  // A phone gets a tall drawing of its own: shrinking the wide one makes its labels unreadable.
+  const narrow = useMediaQuery('(max-width: 640px)')
+  const W = narrow ? 340 : 640
+  const H = narrow ? 440 : 470
   const rnd = seeded()
   const dots = Array.from({ length: 52 }, () => ({ x: 24 + rnd() * (W - 48), y: 24 + rnd() * (H - 48), r: 1.6 + rnd() * 2.2 }))
   const links = dots.flatMap((n, i) =>
@@ -259,12 +261,10 @@ function GraphArt() {
       .filter(({ j }) => j > i)
       .map(({ j }) => [n, dots[j]] as const),
   )
-  const hot = [
-    { x: 82, y: 235, l: 'Facts' },
-    { x: 300, y: 125, l: '“pre-trial detention”' },
-    { x: 300, y: 350, l: '40 similar cases' },
-    { x: 548, y: 235, l: 'Article 5' },
-  ]
+  const at = narrow
+    ? [[170, 62], [100, 190], [240, 288], [170, 406]]
+    : [[82, 235], [300, 125], [300, 350], [548, 235]]
+  const hot = ['Facts', '“pre-trial detention”', '40 similar cases', 'Article 5'].map((l, i) => ({ x: at[i][0], y: at[i][1], l }))
   return (
     <svg className="graph" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label="Graph: the facts lead to the concept pre-trial detention and to 40 similar cases, and both lead to Article 5">
       {links.map(([a, b], i) => (
@@ -286,7 +286,7 @@ function GraphArt() {
         </g>
       ))}
       {hot.map((h, i) => {
-        const w = h.l.length * 7.4 + 20
+        const w = h.l.length * (narrow ? 8.4 : 7.4) + 20
         const tx = Math.min(W - w / 2 - 8, Math.max(w / 2 + 8, h.x))
         return (
           <g key={h.l}>
@@ -618,6 +618,14 @@ const FAQ: [string, ReactNode][] = [
   ['Can I run it myself?', <>Yes. The code and the benchmark are open source. <code>make eval</code> rebuilds the result tables from the cached answers, with no API key.</>],
 ]
 
+/** `name` already does this in current browsers; older iPhones need telling. */
+function onlyOneOpen(opened: HTMLDetailsElement) {
+  if (!opened.open) return
+  opened.parentElement?.querySelectorAll('details[open]').forEach((other) => {
+    if (other !== opened) other.removeAttribute('open')
+  })
+}
+
 function Faq() {
   return (
     <section className="sec" id="faq">
@@ -633,7 +641,7 @@ function Faq() {
         <Reveal d={1}>
           {FAQ.map(([question, answer], i) => (
             // one name for all: opening a question closes the one that was open
-            <details key={question} className="qa" name="faq" open={i === 0}>
+            <details key={question} className="qa" name="faq" open={i === 0} onToggle={(e) => onlyOneOpen(e.currentTarget)}>
               <summary>
                 {question}
                 <i />

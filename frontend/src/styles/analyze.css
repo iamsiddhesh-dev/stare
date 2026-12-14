@@ -88,9 +88,11 @@
     .side-actions .lift > .btn { flex: 1; }
     .src__open { margin-top: 10px; }
     .summ__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    @media (max-width: 640px) { .summ__actions { width: 100%; } .summ__actions .btn { flex: 1 1 100%; } }
     @media (max-width: 999px) {
-      .plist { grid-auto-flow: column; grid-auto-columns: minmax(210px, 1fr); overflow-x: auto; padding-bottom: 4px; scroll-snap-type: x mandatory; }
-      .pitem { scroll-snap-align: start; background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-rule); }
+      /* every article on screen at once: nothing to swipe for */
+      .plist { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+      .pitem { grid-template-columns: minmax(0, 1fr); align-content: start; justify-items: start; gap: 8px; padding: 12px; background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-rule); }
       .side-actions { grid-auto-flow: column; justify-content: start; border-top: 0; padding-top: 0; }
       .res__side .meta { display: none; }
     }
@@ -138,7 +140,7 @@
     /* evidence table */
     .ev { padding-block: 8px 96px; display: grid; gap: 18px; }
     .ev__h { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 24px; justify-content: space-between; }
-    .ev__h > div { display: grid; gap: 8px; max-width: 640px; }
+    .ev__h > div:first-child { display: grid; gap: 8px; max-width: 640px; }
     .ev__h h2 { font: 400 30px/1.1 var(--font-serif); letter-spacing: -0.012em; }
     .evbox { border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-rule); overflow: hidden; }
     .et { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 15px; }

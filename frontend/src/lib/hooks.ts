@@ -14,6 +14,18 @@ export function useReducedMotion(): boolean {
   }, prefersReducedMotion)
 }
 
+/** Whether a CSS media query holds, kept up to date. */
+export function useMediaQuery(media: string): boolean {
+  return useSyncExternalStore(
+    (onChange) => {
+      const query = window.matchMedia(media)
+      query.addEventListener('change', onChange)
+      return () => query.removeEventListener('change', onChange)
+    },
+    () => window.matchMedia(media).matches,
+  )
+}
+
 /**
  * True once the element has been on screen. Anything already visible when it mounts counts at
  * once, without waiting for the observer. Returns a callback ref, so it also works for elements
