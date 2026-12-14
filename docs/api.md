@@ -47,7 +47,7 @@ the mock. Run the backend with `make api` (needs HydraDB, the graph and the inde
 
 `status` is `ready` or `waking`. On a free host the server sleeps, so the app calls this before
 every analysis and shows the "waking up" screen until it answers `ready` (it polls every second and
-gives up after three minutes). It answers at once; indexes, the embedding model and the graph load
+gives up after five minutes). It answers at once; indexes, the embedding model and the graph load
 in the background, and a failed load is retried on the next call. `nodes` and `edges` are the
 counts of the last graph build (a live count scans every edge and times out).
 

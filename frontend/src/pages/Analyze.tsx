@@ -13,7 +13,7 @@ import { EMPTY_REQUEST, FACTS_LIMIT, KEY_DATE_HINT, PACKS, packName } from './an
 type View = 'compose' | 'waking' | 'loading' | 'error' | 'result'
 
 const WAKE_ESTIMATE_S = 60
-const WAKE_LIMIT_S = 180
+const WAKE_LIMIT_S = 300 // a cold start on a tenth of a core can pass three minutes
 const STEP_MS = 650
 
 const wait = (ms: number, signal: AbortSignal) =>
@@ -120,6 +120,11 @@ function Screen({ preview, savedRun }: { preview?: (typeof PREVIEWS)[number]; sa
   }, [open, preview, fail])
 
   useEffect(() => () => running.current?.abort(), [])
+
+  // A free host sleeps when idle: start waking it while the facts are still being typed.
+  useEffect(() => {
+    api.health().catch(() => {})
+  }, [])
 
   const toCompose = () => {
     running.current?.abort()
