@@ -210,7 +210,7 @@ function Page({ matter, watch, watchFailed, onChange }: {
           </Reveal>
         </div>
 
-        <Reveal as="aside" className="watch ruled-green" aria-label="Law Watch">
+        <Reveal as="aside" className="watch" aria-label="Law Watch">
           <h2>
             <PixelIcon name="clock" size={24} />
             Law Watch
