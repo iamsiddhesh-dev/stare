@@ -80,7 +80,7 @@ function Hero({ data }: { data: BenchmarkResponse }) {
   const heldOut = data.split === 'dev'
   const cases = `${data.cases} ${heldOut ? 'held-out development' : 'frozen test'} cases`
   return (
-    <section className="on-green ruled-green">
+    <section className="on-green">
       <div className="wrap b-hero">
         <div className="sec-head" style={{ margin: 0, maxWidth: 820 }}>
           <Reveal as="span" className="kicker">
@@ -458,7 +458,7 @@ function Ablation({ data }: { data: BenchmarkResponse }) {
   const span = ablation.axis_max - ablation.axis_min
   const ticks = Array.from({ length: 5 }, (_, i) => ablation.axis_min + (span * i) / 4)
   return (
-    <section className="sec on-green ruled-green">
+    <section className="sec on-green">
       <div className="wrap">
         <div className="sec-head">
           <Reveal as="h2" className="h2">

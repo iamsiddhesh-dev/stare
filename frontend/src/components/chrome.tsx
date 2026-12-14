@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { api } from '../api'
-import { useAsync, useInView } from '../lib/hooks'
-import { cx, day } from '../lib/format'
+import { useInView } from '../lib/hooks'
+import { cx } from '../lib/format'
 import { Brand, CloseIcon, MenuIcon } from './art'
 
 export const REPO_URL = 'https://github.com/iamsiddhesh-dev/stare'
@@ -45,12 +44,13 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
           <b>Stare</b>
         </Link>
         {app ? (
-          <nav className="nav" aria-label="App">
+          <nav className="nav nav--app" aria-label="App">
             <NavLink to="/app/analyze">Analyze</NavLink>
             <Link to="/app" aria-current={/^\/app(\/matters|\/?$)/.test(location.pathname) ? 'page' : undefined}>
               Matters
             </Link>
             <NavLink to="/app/packs">Law packs</NavLink>
+            <NavLink to="/benchmark">Benchmark</NavLink>
           </nav>
         ) : (
           <nav className="nav" aria-label="Main">
@@ -101,11 +101,9 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
 }
 
 export function Footer() {
-  const { data } = useAsync(() => api.benchmark(), 'snapshot')
-  const snapshot = data?.graph_snapshot
   const [line, seen] = useInView<HTMLHeadingElement>()
   return (
-    <footer className="foot ruled-green">
+    <footer className="foot">
       <div className="wrap">
         <div className="foot__top">
           <h2 ref={line} className={cx('h2', seen && 'is-in')} style={{ maxWidth: '12em' }}>
@@ -158,12 +156,6 @@ export function Footer() {
         <p className="foot__mark">stare</p>
       </div>
       <div className="wrap foot__bar">
-        {snapshot && (
-          <span>
-            <span className="live-dot" />
-            Graph snapshot {day(snapshot.date)} · {snapshot.nodes.toLocaleString('en-GB')} nodes · {snapshot.edges.toLocaleString('en-GB')} edges
-          </span>
-        )}
         <span>Built for the HydraDB “Prove It” hackathon, 2026.</span>
         <span style={{ marginLeft: 'auto' }}>A research tool, not legal advice.</span>
       </div>

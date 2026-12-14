@@ -13,7 +13,8 @@ function ScrollToTarget() {
   const { pathname, hash, key } = useLocation()
   useEffect(() => {
     if (!hash) {
-      window.scrollTo(0, 0)
+      // a new page starts at the top at once; the smooth scroll is for jumps within a page
+      window.scrollTo({ top: 0, behavior: 'instant' })
       return
     }
     // The page may still be loading its code or data, so look for the target for a moment.

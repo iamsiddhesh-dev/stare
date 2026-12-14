@@ -123,12 +123,12 @@ function Hero() {
   const [ref, seen] = useInView<HTMLHeadingElement>()
   const delay = (i: number): CSSProperties => ({ transitionDelay: `${i * 0.055}s` })
   return (
-    <section className="hero ruled">
+    <section className="hero">
       <div className="wrap hero__in">
         <div className="hero__copy">
           <Reveal as="span" className="kicker">
             <span>
-              Courts have flagged AI-invented citations in 2,419 cases so far.{' '}
+              Courts have flagged AI-invented citations in 2,419 cases.{' '}
               <a href="https://www.damiencharlotin.com/hallucinations/" style={{ color: 'inherit', whiteSpace: 'nowrap' }}>
                 Source, 12 Dec 2026
               </a>
@@ -163,7 +163,6 @@ function Hero() {
           <Reveal className="proof" d={4}>
             <span className="chip"><PixelIcon name="graph" size={14} />Graph stored in HydraDB</span>
             <span className="chip"><PixelIcon name="search" size={14} />Benchmarked on LexGLUE</span>
-            <span className="chip"><PixelIcon name="scroll" size={14} />Open source</span>
           </Reveal>
         </div>
         <Demo />
@@ -328,7 +327,7 @@ function HowItWorks() {
   const panel = (i: number) => ({ className: cx('stage__p', step === i && 'is-on'), role: 'tabpanel', id: `how-panel-${i}`, inert: step !== i })
 
   return (
-    <section className="sec on-green ruled-green" id="how">
+    <section className="sec on-green" id="how">
       <div className="wrap">
         <div className="sec-head">
           <Reveal as="h2" className="h2">
@@ -552,7 +551,7 @@ function Numbers() {
   const board = data?.boards.find((b) => b.task === task)
   const asof = data?.asof
   return (
-    <section className="sec on-green ruled-green" id="numbers">
+    <section className="sec on-green" id="numbers">
       <div className="wrap">
         <div className="sec-head" style={{ maxWidth: 780 }}>
           <Reveal as="h2" className="h2">
@@ -633,7 +632,8 @@ function Faq() {
         </div>
         <Reveal d={1}>
           {FAQ.map(([question, answer], i) => (
-            <details key={question} className="qa" open={i === 0}>
+            // one name for all: opening a question closes the one that was open
+            <details key={question} className="qa" name="faq" open={i === 0}>
               <summary>
                 {question}
                 <i />
