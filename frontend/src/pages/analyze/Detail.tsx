@@ -258,6 +258,13 @@ function InForceSection({ inForce, date }: { inForce: InForce; date: string }) {
         )}
       </div>
       {inForce.rules.length === 0 && <p className="small">{inForce.version}. No dated rule changes this answer.</p>}
+      {/* The version is known for the key date only, and not for a date before it began. */}
+      {inForce.rules.length > 0 && readOn === date && date >= inForce.valid_from && (
+        <p className="small">
+          {inForce.version}, in force from {day(inForce.valid_from)}
+          {inForce.valid_to ? ` to ${day(inForce.valid_to)}` : ''}.
+        </p>
+      )}
       {inForce.rules.map((rule) => {
         const current = versionOn(rule, readOn)
         if (!current) return null
