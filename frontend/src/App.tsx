@@ -6,6 +6,7 @@ const Analyze = lazy(() => import('./pages/Analyze'))
 const Matters = lazy(() => import('./pages/Matters'))
 const Matter = lazy(() => import('./pages/Matter'))
 const Benchmark = lazy(() => import('./pages/Benchmark'))
+const Packs = lazy(() => import('./pages/Packs'))
 
 /** Top of the page on a new route; the named section when the address has a hash. */
 function ScrollToTarget() {
@@ -37,6 +38,7 @@ export function App() {
           <Route path="/app" element={<Matters />} />
           <Route path="/app/matters/:id" element={<Matter />} />
           <Route path="/app/analyze" element={<Analyze />} />
+          <Route path="/app/packs" element={<Packs />} />
           <Route path="/benchmark" element={<Benchmark />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
