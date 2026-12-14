@@ -33,6 +33,7 @@ uv run python scripts/fetch_data.py
 
 the test subset (300 cases of the official lexglue ecthr test split, seed 42) is frozen in
 [`bench/test_ids.json`](bench/test_ids.json), committed before any system was built.
+final numbers, with confidence intervals: [`bench/results/test.md`](bench/results/test.md).
 
 ## data
 
