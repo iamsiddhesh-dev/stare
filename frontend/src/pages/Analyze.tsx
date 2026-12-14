@@ -16,6 +16,7 @@ type View = 'compose' | 'waking' | 'loading' | 'error' | 'result'
 const WAKE_ESTIMATE_S = 60
 const WAKE_LIMIT_S = 300 // a cold start on a tenth of a core can pass three minutes
 const STEP_MS = 650
+const MODEL_RETRY_MS = 5000
 
 const wait = (ms: number, signal: AbortSignal) =>
   new Promise<void>((resolve, reject) => {
@@ -85,7 +86,12 @@ function Screen({ preview, savedRun }: { preview?: (typeof PREVIEWS)[number]; sa
       }
       signal.throwIfAborted()
       setView('loading')
-      const response = await api.analyze(request, signal)
+      // the free model is sometimes overloaded for a moment: ask once more before saying so
+      const response = await api.analyze(request, signal).catch(async (cause) => {
+        if (!(cause instanceof ApiError) || cause.code !== 'llm_unavailable') throw cause
+        await wait(MODEL_RETRY_MS, signal)
+        return api.analyze(request, signal)
+      })
       setResult(response)
       setView('result')
       window.scrollTo(0, 0)
@@ -305,7 +311,7 @@ function Waking({ onCancel }: { onCancel: () => void }) {
         </span>
       </div>
       <h1 className="h1 h1--panel">Waking up the engine…</h1>
-      <p className="body">Stare runs on a free server that sleeps when nobody is using it. The first request takes about a minute while it loads the graph. After that, answers take seconds.</p>
+      <p className="body">Stare runs on a free server that sleeps when nobody is using it. The first request usually takes about a minute, sometimes longer, while it loads the graph. After that, answers take seconds.</p>
       <div className="meter">
         <div className="meter__t" role="progressbar" aria-label="Starting the engine" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(share)}>
           <div className="meter__f" style={{ width: `${share}%` }} />
