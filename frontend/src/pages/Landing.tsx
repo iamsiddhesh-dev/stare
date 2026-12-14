@@ -28,8 +28,9 @@ function miniPaths(withCites: boolean, precedent: string): GraphPath[] {
   }))
 }
 
-const DEMO_PATHS = miniPaths(true, '27 of 50 similar cases')
-const HOW_PATHS = miniPaths(false, '27 of 50 cases')
+// The counts and quotes on this page are from the recorded analysis of the sample matter.
+const DEMO_PATHS = miniPaths(true, '40 of 50 similar cases')
+const HOW_PATHS = miniPaths(false, '40 of 50 cases')
 /** The hero and the steps tell the matter without its last sentence, as the design does. */
 const LANDING_FACTS = SAMPLE_FACTS.slice(0, SAMPLE_FACTS.indexOf(' During detention'))
 const DEMO_FACTS = `${LANDING_FACTS.slice(0, 158)}…`
@@ -101,13 +102,13 @@ function Demo() {
               <div className="mini-src">
                 <span className="cite">1</span>
                 <span>
-                  <small>Convention, Article 5 § 3</small>“… entitled to trial within a reasonable time or to release pending trial.”
+                  <small>Convention, Article 5 § 4</small>“… the lawfulness of his detention shall be decided speedily by a court …”
                 </span>
               </div>
               <div className="mini-src">
                 <span className="cite">2</span>
                 <span>
-                  <small>Past case, LexGLUE #4211</small>“Detention was extended four times, each time citing only the gravity of the charges.”
+                  <small>Past case, LexGLUE #8698</small>“… he unsuccessfully appealed against the court decisions prolonging the pre-trial detention or house arrest.”
                 </span>
               </div>
             </div>
@@ -262,11 +263,11 @@ function GraphArt() {
   const hot = [
     { x: 82, y: 235, l: 'Facts' },
     { x: 300, y: 125, l: '“pre-trial detention”' },
-    { x: 300, y: 350, l: '27 similar cases' },
+    { x: 300, y: 350, l: '40 similar cases' },
     { x: 548, y: 235, l: 'Article 5' },
   ]
   return (
-    <svg className="graph" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label="Graph: the facts lead to the concept pre-trial detention and to 27 similar cases, and both lead to Article 5">
+    <svg className="graph" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label="Graph: the facts lead to the concept pre-trial detention and to 40 similar cases, and both lead to Article 5">
       {links.map(([a, b], i) => (
         <line key={i} className="ge" x1={a.x} y1={a.y} x2={b.x} y2={b.y} />
       ))}
@@ -455,13 +456,13 @@ function CiteTile() {
     <Reveal as="article" className="tile tile--2 cite-demo">
       <h3>Every claim has a number.</h3>
       <p className="claim">
-        The detention was never reviewed {marker(1)} and release was refused without reasons {marker(2)}.
+        A detained person can ask a court to review it {marker(1)}. Release has been refused on the gravity of the charges alone {marker(2)}.
       </p>
       <div className={cx('cite-q', on === 1 && 'is-on')}>
         <small>1 · Convention, Article 5 § 4</small>“… the lawfulness of his detention shall be decided speedily by a court …”
       </div>
       <div className={cx('cite-q', on === 2 && 'is-on')}>
-        <small>2 · Past case, LexGLUE #917</small>“… appeals dismissed in summary form, without reasons being given.”
+        <small>2 · Past case, LexGLUE #6369</small>“… rejected them on the ground of the gravity of charges.”
       </div>
     </Reveal>
   )
@@ -492,7 +493,7 @@ function SignoffTile() {
       <div className="audit">
         <div>
           <time>14:02</time>
-          <span>Analysis 3: Art. 5 and 10 likely, Art. 6 review</span>
+          <span>Analysis 3: Art. 5 likely, Art. 6 and 10 review</span>
           <Badge tone="muted">engine</Badge>
         </div>
         <div>
