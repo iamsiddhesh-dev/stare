@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [], \"rationale\": {\"3\": \"The applicant complained about the conditions of transport and the use of handcuffs and leg irons, but he refused to go on the trip and was never subjected to the contested conditions.\"}}",
+ "prompt_tokens": 1770,
+ "completion_tokens": 55,
+ "latency_s": 1.25
+}

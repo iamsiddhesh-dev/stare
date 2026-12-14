@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to police ill-treatment and the authorities failed to conduct an effective investigation into her credible allegations.\",\n    \"6\": \"The applicant's defense rights were severely restricted during the pre-trial stage, notably by being denied prompt access to a lawyer and having her self-incriminating statements used to convict her.\"\n  }\n}",
+ "prompt_tokens": 4214,
+ "completion_tokens": 126,
+ "latency_s": 1.61
+}

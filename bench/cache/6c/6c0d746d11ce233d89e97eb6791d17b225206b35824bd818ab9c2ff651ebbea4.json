@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicants' pre-trial detention and lack of adversarial procedure regarding the review of detention violated their rights under Article 5.\",\n    \"6\": \"The non-communication of the public prosecutor's written opinions in respect of the detention objections violated the adversarial principle under Article 6.\"\n  }\n}",
+ "prompt_tokens": 1611,
+ "completion_tokens": 117,
+ "latency_s": 1.109
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The Court examined the conditions of detention and medical care in prison and found a violation regarding inadequate medical care for ulcerative colitis.\", \"5\": \"The Court found violations concerning the excessive length of pre-trial detention and lack of proper reasoning in certain detention extension decisions.\", \"6\": \"The applicant raised complaints regarding the fairness and length of the criminal proceedings.\"}}",
+ "prompt_tokens": 4371,
+ "completion_tokens": 102,
+ "latency_s": 1.484
+}

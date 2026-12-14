@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The criminal proceedings against the applicant lasted for more than thirteen years for three levels of jurisdiction, which violated the reasonable time requirement.\"}}",
+ "prompt_tokens": 1008,
+ "completion_tokens": 48,
+ "latency_s": 1.218
+}

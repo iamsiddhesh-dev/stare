@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"P1-1\": \"The applicant was deprived of her property (the rooms) in good faith due to flaws in previous transactions, amounting to an unjustified interference with her peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 1260,
+ "completion_tokens": 91,
+ "latency_s": 1.141
+}

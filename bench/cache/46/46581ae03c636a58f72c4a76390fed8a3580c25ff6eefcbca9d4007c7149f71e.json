@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"14\"], \"violated\": [\"6\", \"14\"], \"rationale\": {\"6\": \"The applicant was subjected to judicial proceedings concerning her late husband's will that resulted in discriminatory outcomes without adequate access to a fair determination of rights.\", \"14\": \"The application of Sharia law to the estate of a Greek Muslim who had chosen to make a public will under the Civil Code resulted in discriminatory treatment based on religion, in conjunction with other rights.\"}}",
+ "prompt_tokens": 3728,
+ "completion_tokens": 104,
+ "latency_s": 1.281
+}

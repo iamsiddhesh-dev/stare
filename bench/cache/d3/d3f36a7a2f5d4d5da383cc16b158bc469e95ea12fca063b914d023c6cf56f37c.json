@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The domestic courts' finding of liability for defamation in respect of a journalist's article on a matter of public interest violated the right to freedom of expression.\"}}",
+ "prompt_tokens": 3569,
+ "completion_tokens": 57,
+ "latency_s": 1.203
+}

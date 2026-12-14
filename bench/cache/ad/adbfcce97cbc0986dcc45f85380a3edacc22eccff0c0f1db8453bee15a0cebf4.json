@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicants' close relatives disappeared after being detained by state servicemen, and the authorities failed to conduct an effective investigation into the deaths/disappearances.\",\n    \"3\": \"The disappearance of the applicants' relatives and the authorities' inadequate response caused them mental suffering amounting to inhuman and degrading treatment.\",\n    \"5\": \"The unacknowledged detentions of the applicants' relatives constituted a complete negation of their right to liberty and security.\"\n  }\n}",
+ "prompt_tokens": 4465,
+ "completion_tokens": 158,
+ "latency_s": 1.578
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"6\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant complained about inadequate medical care for his tuberculosis and hepatitis C in detention.\", \"6\": \"The applicant complained about procedural issues concerning access to documents related to his criminal proceedings.\"}}",
+ "prompt_tokens": 1788,
+ "completion_tokens": 62,
+ "latency_s": 2.5
+}

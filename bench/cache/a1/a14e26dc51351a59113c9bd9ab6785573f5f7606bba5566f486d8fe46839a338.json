@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [\n    \"2\"\n  ],\n  \"rationale\": {\n    \"2\": \"The Court examined the fatal shooting of the applicants' relatives by state agents and the subsequent lack of effective investigations into their deaths under Article 2.\"\n  }\n}",
+ "prompt_tokens": 4428,
+ "completion_tokens": 78,
+ "latency_s": 1.265
+}

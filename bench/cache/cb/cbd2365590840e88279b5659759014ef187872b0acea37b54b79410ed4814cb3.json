@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"9\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The authorities' forceful intervention and refusal to allow the applicants to bury their children in the cemetery of their choice constituted an interference with their right to respect for private and family life.\", \"9\": \"The applicants raised a complaint regarding the interference with their freedom of religion concerning the burial arrangements and lack of religious ceremony.\"}}",
+ "prompt_tokens": 1884,
+ "completion_tokens": 88,
+ "latency_s": 6.297
+}

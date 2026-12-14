@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"11\"], \"violated\": [\"3\", \"5\", \"11\"], \"rationale\": {\"3\": \"The applicant was subjected to degrading conditions of detention at the police station.\", \"5\": \"The applicant's arrest, detention at the police station, and subsequent procedures breached her right to liberty and security.\", \"11\": \"The dispersal of the demonstration at Bolotnaya Square and the applicant's arrest violated her freedom of peaceful assembly.\"}}",
+ "prompt_tokens": 2172,
+ "completion_tokens": 106,
+ "latency_s": 1.593
+}

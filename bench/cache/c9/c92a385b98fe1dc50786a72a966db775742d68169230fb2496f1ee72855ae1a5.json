@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"5\": \"The applicants complained about their arrest and detention by the 'MRT' authorities, but the Court examined the responsibility of Moldova and found no violation regarding positive obligations.\",\n    \"6\": \"The applicants complained about unfair criminal proceedings before the 'MRT' courts, but the Court found no responsibility attributable to Moldova under this head.\"\n  }\n}",
+ "prompt_tokens": 938,
+ "completion_tokens": 110,
+ "latency_s": 1.406
+}

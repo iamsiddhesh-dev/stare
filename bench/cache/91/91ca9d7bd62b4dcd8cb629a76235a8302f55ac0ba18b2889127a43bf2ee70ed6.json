@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The domestic courts failed to properly address the applicants' arguments regarding the valuation of their land and did not order an independent expert examination despite a clear dispute.\",\n    \"P1-1\": \"The compulsory expropriation of the applicants' land for commercial mining under the guise of State needs, with inadequate procedural safeguards and underestimated compensation, violated their property rights.\"\n  }\n}",
+ "prompt_tokens": 2013,
+ "completion_tokens": 136,
+ "latency_s": 1.344
+}

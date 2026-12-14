@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was denied the right to present witnesses in his defence and challenge expert evidence effectively, rendering the criminal proceedings unfair.\"\n  }\n}",
+ "prompt_tokens": 2364,
+ "completion_tokens": 61,
+ "latency_s": 5.359
+}

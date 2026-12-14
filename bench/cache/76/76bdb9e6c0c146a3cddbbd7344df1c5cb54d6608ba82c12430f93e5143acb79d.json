@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"3\": \"The Court examined whether the State failed to protect certain applicants from physical ill-treatment by private security personnel and investigate it effectively.\",\n    \"6\": \"The Court assessed whether the applicants' absence from appeal hearings in administrative proceedings breached the fairness of the proceedings.\",\n    \"11\": \"The Court considered whether the physical harassment of protesters and their arrest and conviction for peaceful protest activities breached their freedom of peaceful assembly.\"\n  }\n}",
+ "prompt_tokens": 4106,
+ "completion_tokens": 155,
+ "latency_s": 1.375
+}

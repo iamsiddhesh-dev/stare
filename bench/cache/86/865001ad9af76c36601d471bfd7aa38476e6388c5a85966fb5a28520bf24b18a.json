@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The Court found a violation of Article 3 on account of the inadequate conditions of detention and the lack of appropriate medical care for the applicant's chronic health conditions.\",\n    \"8\": \"The Court found a violation of Article 8 due to the systematic monitoring and opening of the applicant's correspondence by the prison authorities.\"\n  }\n}",
+ "prompt_tokens": 2788,
+ "completion_tokens": 125,
+ "latency_s": 1.391
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"34\"], \"violated\": [], \"rationale\": {\"34\": \"The case concerns the alleged hindrance of the applicants' right of individual application due to the interception of correspondence with their lawyer concerning forms of authority.\"}}",
+ "prompt_tokens": 3099,
+ "completion_tokens": 51,
+ "latency_s": 1.203
+}

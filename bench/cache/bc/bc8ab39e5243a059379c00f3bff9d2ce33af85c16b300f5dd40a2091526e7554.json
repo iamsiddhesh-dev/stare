@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The State failed to protect the applicants' physical and moral integrity against serious public threats and insults following the publication of their human rights report, and the domestic courts failed to provide effective civil remedies.\"\n  }\n}",
+ "prompt_tokens": 4092,
+ "completion_tokens": 75,
+ "latency_s": 1.579
+}

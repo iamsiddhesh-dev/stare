@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicants were summarily deported to Turkey where they faced a real risk of torture or ill-treatment.\",\n    \"5\": \"The applicants were arbitrarily arrested, deprived of their liberty without proper legal procedures, and prevented from challenging their detention and expulsion.\"\n  }\n}",
+ "prompt_tokens": 2457,
+ "completion_tokens": 110,
+ "latency_s": 1.515
+}

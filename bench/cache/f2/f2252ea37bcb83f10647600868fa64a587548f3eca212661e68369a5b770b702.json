@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicants complained about the length and fairness of the court proceedings regarding their property.\",\n    \"P1-1\": \"The applicants complained about the expropriation of their land and the lack of proper compensation or return of unused land.\"\n  }\n}",
+ "prompt_tokens": 2147,
+ "completion_tokens": 107,
+ "latency_s": 1.187
+}

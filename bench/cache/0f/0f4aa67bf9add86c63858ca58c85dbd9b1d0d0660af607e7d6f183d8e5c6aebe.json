@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\"\n  ],\n  \"rationale\": {\n    \"2\": \"The authorities failed to conduct an effective and prompt investigation into the deaths caused by gunfire during the December 1989 events.\",\n    \"3\": \"The authorities failed to conduct an effective investigation into the ill-treatment and injuries inflicted by gunfire during the events.\"\n  }\n}",
+ "prompt_tokens": 1146,
+ "completion_tokens": 113,
+ "latency_s": 1.531
+}

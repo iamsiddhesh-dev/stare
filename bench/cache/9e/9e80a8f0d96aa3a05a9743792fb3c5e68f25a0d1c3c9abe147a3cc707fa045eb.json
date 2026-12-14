@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The applicant complained that the refusal to authorise his marriage under the protective supervision regime violated his right to marry and found a family under Article 8.\"\n  }\n}",
+ "prompt_tokens": 2784,
+ "completion_tokens": 70,
+ "latency_s": 0.938
+}

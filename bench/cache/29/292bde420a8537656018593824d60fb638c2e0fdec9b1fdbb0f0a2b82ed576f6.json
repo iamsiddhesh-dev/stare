@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [], \"rationale\": {\"8\": \"The domestic courts balanced the applicant's right to respect for his private and family life against the public interest in his expulsion due to repeated serious drug-related and violent offenses, and the interference was found to be proportionate.\"}}",
+ "prompt_tokens": 3402,
+ "completion_tokens": 65,
+ "latency_s": 1.281
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"6\"], \"violated\": [\"2\", \"3\", \"6\"], \"rationale\": {\"2\": \"The applicant's brother died shortly after being imprisoned due to severe medical conditions and inadequate care, and the authorities failed to conduct an effective investigation into his death.\", \"3\": \"The conditions of detention and lack of appropriate medical care for a severely ill prisoner amounted to inhuman and degrading treatment, coupled with a failure to investigate.\", \"6\": \"The applicant was denied access to a court to challenge the prosecutor's decision not to institute criminal proceedings regarding his brother's death.\"}}",
+ "prompt_tokens": 2656,
+ "completion_tokens": 131,
+ "latency_s": 1.015
+}

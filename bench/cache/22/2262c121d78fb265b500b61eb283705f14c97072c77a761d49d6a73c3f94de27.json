@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"14\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company suffered from excessively lengthy bankruptcy proceedings and issues concerning the fairness and impartiality of the commercial courts.\",\n    \"14\": \"The applicant company's general allegations of discriminatory treatment in the context of commercial proceedings did not disclose a distinct violation.\",\n    \"P1-1\": \"The quashing of the final judicial decision recognizing the applicant's debt through 'newly discovered circumstances' violated its right to peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 4097,
+ "completion_tokens": 161,
+ "latency_s": 1.625
+}

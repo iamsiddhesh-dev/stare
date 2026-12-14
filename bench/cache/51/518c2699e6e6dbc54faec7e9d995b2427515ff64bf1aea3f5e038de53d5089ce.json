@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"6\", \"11\"], \"violated\": [\"3\", \"6\", \"11\"], \"rationale\": {\"3\": \"Being locked in a lecture hall overnight without access to water or toilet facilities amounted to inhuman and degrading treatment.\", \"6\": \"The applicants faced administrative proceedings with insufficient preparation time and restrictions on their ability to examine witnesses.\", \"11\": \"The forcible dispersal of the meetings and subsequent administrative sanctions violated the applicants' freedom of peaceful assembly.\"}}",
+ "prompt_tokens": 3940,
+ "completion_tokens": 104,
+ "latency_s": 1.109
+}

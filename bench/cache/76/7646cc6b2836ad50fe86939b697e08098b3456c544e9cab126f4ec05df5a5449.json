@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The domestic courts repeatedly and arbitrarily refused to hear the applicant's alibi witnesses, thus violating the principle of equality of arms and his right to examine witnesses under Article 6.\"}}",
+ "prompt_tokens": 1951,
+ "completion_tokens": 59,
+ "latency_s": 1.64
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"10\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant had access to courts and adversarial proceedings, and the Supreme Court reviewed the lawfulness of the disciplinary decision within its powers.\",\n    \"10\": \"The disciplinary sanction imposed on the judge for her remarks to a judicial inspector was a proportionate interference with her freedom of expression in the context of professional duties.\"\n  }\n}",
+ "prompt_tokens": 4067,
+ "completion_tokens": 110,
+ "latency_s": 1.297
+}

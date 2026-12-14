@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"10\": \"The case concerns the applicant's freedom of expression regarding statements made to journalists about a bank's financial management.\"\n  }\n}",
+ "prompt_tokens": 4407,
+ "completion_tokens": 66,
+ "latency_s": 2.984
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"8\", \"10\", \"11\"], \"violated\": [\"5\", \"8\", \"10\", \"11\"], \"rationale\": {\"5\": \"The imposition and strict conditions of house arrest, combined with arbitrary travel restrictions and lack of effective judicial review, violated the applicant's right to liberty.\", \"8\": \"The severe restrictions on communication, correspondence, and internet access during house arrest constituted an unjustified interference with private life.\", \"10\": \"The prohibitions on making public statements, giving comments to the media, and using communication means violated freedom of expression.\", \"11\": \"The arrest and detention of the applicant in connection with his participation in political rallies and protests infringed his freedom of peaceful assembly.\"}}",
+ "prompt_tokens": 3254,
+ "completion_tokens": 157,
+ "latency_s": 1.359
+}

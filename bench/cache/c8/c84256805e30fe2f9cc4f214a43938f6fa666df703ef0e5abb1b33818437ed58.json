@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"11\"],\n  \"violated\": [\"5\", \"11\"],\n  \"rationale\": {\n    \"5\": \"The applicant was subjected to de facto house arrest and restrictions on his liberty without a lawful basis or formal procedure.\",\n    \"11\": \"The violent dispersal of the peaceful protest at Freedom Square and the subsequent restrictions violated the freedom of assembly.\"\n  }\n}",
+ "prompt_tokens": 3303,
+ "completion_tokens": 94,
+ "latency_s": 1.594
+}

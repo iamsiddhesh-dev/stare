@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant's confinement in a metal cage during the trial amounted to degrading treatment.\",\n    \"5\": \"The applicant complained about the length and lawfulness of his pre-trial detention.\",\n    \"6\": \"The physical arrangements in the courtroom and the use of a metal cage restricted the applicant's effective participation and ability to consult with his lawyer.\"\n  }\n}",
+ "prompt_tokens": 897,
+ "completion_tokens": 137,
+ "latency_s": 1.343
+}

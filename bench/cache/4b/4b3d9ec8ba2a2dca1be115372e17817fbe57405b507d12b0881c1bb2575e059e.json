@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to poor conditions of detention, including lack of proper sanitation, ventilation, and inadequate hygiene, which amounted to inhuman and degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 1567,
+ "completion_tokens": 79,
+ "latency_s": 0.906
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant was kept in detention beyond the statutory 72-hour limit before being brought before a judge and suffered periods of unlawful detention.\",\n    \"6\": \"The applicant was not given access to the case-file materials used by the prosecutor when requesting his remand in custody, affecting the fairness of the proceedings.\"\n  }\n}",
+ "prompt_tokens": 1194,
+ "completion_tokens": 123,
+ "latency_s": 2.25
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [\n    \"2\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's son, a soldier, was shot and killed by a military officer while on duty, and the State failed in its substantive and procedural obligations to protect his right to life.\"\n  }\n}",
+ "prompt_tokens": 4355,
+ "completion_tokens": 87,
+ "latency_s": 1.281
+}

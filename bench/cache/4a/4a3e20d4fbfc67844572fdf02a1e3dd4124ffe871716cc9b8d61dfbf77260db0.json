@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The applicant's conviction and sentence for insult due to his press release concerning stem-cell research constituted an interference with his freedom of expression.\"}}",
+ "prompt_tokens": 2185,
+ "completion_tokens": 54,
+ "latency_s": 1.313
+}

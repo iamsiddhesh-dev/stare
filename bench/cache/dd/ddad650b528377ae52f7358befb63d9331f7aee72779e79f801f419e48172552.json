@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [], \"rationale\": {\"3\": \"The applicant complained about extradition to Iran, but the Court found no risk of ill-treatment under Article 3.\", \"5\": \"The applicant's detention pending extradition was lawful and in accordance with domestic procedures.\"}}",
+ "prompt_tokens": 2108,
+ "completion_tokens": 67,
+ "latency_s": 2.218
+}

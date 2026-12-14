@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [\n    \"8\",\n    \"14\"\n  ],\n  \"rationale\": {\n    \"8\": \"The exclusion and expulsion of the applicant from Russia based solely on his HIV status interfered with his right to respect for his family and private life.\",\n    \"14\": \"The applicant suffered discrimination based on his health status (HIV-positive) in the enjoyment of his right to respect for private and family life.\"\n  }\n}",
+ "prompt_tokens": 886,
+ "completion_tokens": 124,
+ "latency_s": 1.578
+}

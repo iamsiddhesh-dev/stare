@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"10\": \"The interference with the applicant's freedom of expression through injunctions was considered by the domestic courts to strike a fair balance with the doctor's personality rights, and the Court found no violation.\"\n  }\n}",
+ "prompt_tokens": 2612,
+ "completion_tokens": 82,
+ "latency_s": 1.454
+}

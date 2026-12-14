@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant's detention and involuntary placement in a psychiatric hospital raised issues under the right to liberty and security.\", \"6\": \"The involvement of the same judge in successive stages of the proceedings breached the requirement of judicial impartiality, and there were issues concerning the fairness of the committal proceedings.\"}}",
+ "prompt_tokens": 2601,
+ "completion_tokens": 87,
+ "latency_s": 1.031
+}

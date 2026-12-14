@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"14\"], \"violated\": [\"8\", \"14\"], \"rationale\": {\"8\": \"The blanket denial of long-term family visits for male life prisoners for a prolonged period disproportionately interfered with their right to respect for family life.\", \"14\": \"The differential treatment between male and female life prisoners regarding long-term visits lacked an objective and reasonable justification.\"}}",
+ "prompt_tokens": 1750,
+ "completion_tokens": 86,
+ "latency_s": 1.281
+}
