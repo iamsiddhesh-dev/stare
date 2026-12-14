@@ -118,7 +118,6 @@ export function Detail({ ref, provision, date, decision, onDecide, onOpenCase }:
                 {rule}
               </div>
             ))}
-            <p className="engine-note">{graph.path}</p>
           </div>
         ) : (
           <p className="small">The graph did not rank this article, so there is no path to show.</p>

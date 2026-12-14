@@ -8,6 +8,7 @@ import { Badge, Drawer } from '../../components/ui'
 import { articleName, cx, day } from '../../lib/format'
 import { prefersReducedMotion } from '../../lib/hooks'
 import { CaseDrawer } from './CaseDrawer'
+import { Cited } from './Citations'
 import { Detail, type Decision, type DetailHandle } from './Detail'
 import { Evidence } from './Evidence'
 import { PackNotice } from './PackNotice'
@@ -26,7 +27,8 @@ function citedText(result: AnalyzeResponse, provisions: Provision[]): string {
   const byNumber = new Map(provisions.flatMap((p) => p.sources).map((s) => [s.n, s]))
   const sources = [...byNumber.values()].sort((a, b) => a.n - b.n).map((s) => `[${s.n}] ${s.label}: ${s.text}`)
   const summary = result.summary?.text ? ['Summary', result.summary.text] : []
-  return [`Stare analysis of the matter, key date ${day(result.date)} (${packName(result.pack)})`, ...parts, ...summary, 'Sources', ...sources, `LexGLUE numbers: ${CASE_NOTE}`].join('\n\n')
+  const others = result.out_of_scope.map((p) => `Not ranked, check by hand: ${articleName(p.id)}, ${p.title}. ${p.note}`)
+  return [`Stare analysis of the matter, key date ${day(result.date)} (${packName(result.pack)})`, ...parts, ...summary, ...others, 'Sources', ...sources, `LexGLUE numbers: ${CASE_NOTE}`].join('\n\n')
 }
 
 export function Result({ result, reviewFirst, onRerun, onNew }: {
@@ -37,7 +39,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
 }) {
   const { provisions, out_of_scope } = result
   const first = (reviewFirst && provisions.find((p) => p.status === 'needs_review')) || provisions[0]
-  const [selected, setSelected] = useState(first?.id ?? out_of_scope[0]?.id)
+  const [selected, setSelected] = useState(first?.id)
   const [decisions, setDecisions] = useState<Record<string, Decision>>({})
   const [drawer, setDrawer] = useState(false)
   const [edit, setEdit] = useState<AnalyzeRequest>({ facts: result.facts, date: result.date, pack: result.pack })
@@ -51,7 +53,6 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
   const showCase = (number: number, quote: string) => setOpenCase({ number, quote })
 
   const provision = provisions.find((p) => p.id === selected)
-  const outside = out_of_scope.find((p) => p.id === selected)
   const kept = provisions.filter((p) => decisions[p.id]?.decision !== 'removed')
 
   const select = (id: string) => {
@@ -152,14 +153,26 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
                 </small>
               </button>
             ))}
-            {out_of_scope.map((p) => (
-              <button key={p.id} type="button" className="pitem pitem--out" role="tab" aria-selected={selected === p.id} onClick={() => select(p.id)}>
-                <b>{articleName(p.id)}</b>
-                <span className="badge badge--muted">Out of scope</span>
-                <small>Not ranked by this pack</small>
-              </button>
-            ))}
           </div>
+          {out_of_scope.length > 0 && (
+            <details className="also">
+              <summary>Also check by hand: {out_of_scope.map((p) => articleName(p.id)).join(', ')}</summary>
+              <p>Stare ranks ten rights. The facts may raise others too; for those it has no path or past cases.</p>
+              {out_of_scope.map((p) => (
+                <p key={p.id}>
+                  <b>{p.title}.</b>{' '}
+                  <Cited
+                    text={p.note}
+                    cite={(n) => (
+                      <button type="button" className="cite" aria-label={`Source ${n}`} onClick={() => jump(n)}>
+                        {n}
+                      </button>
+                    )}
+                  />
+                </p>
+              ))}
+            </details>
+          )}
           <div className="side-actions">
             <span className="lift">
               <button className="btn btn--primary btn--sm" type="button" onClick={() => void copy()}>
@@ -197,20 +210,6 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
         <article className="detail" ref={detail} role="tabpanel">
           {provision ? (
             <Detail key={provision.id} ref={handle} provision={provision} date={result.date} decision={decisions[provision.id]} onDecide={(decision, reason) => void decide(provision.id, decision, reason)} onOpenCase={showCase} />
-          ) : outside ? (
-            <>
-              <div className="d-head">
-                <div className="d-head__t">
-                  <h2>
-                    {articleName(outside.id)}: {outside.title}
-                  </h2>
-                  <span className="badge badge--muted">Out of scope</span>
-                </div>
-              </div>
-              <section className="d-sec">
-                <div className="out">{outside.note}</div>
-              </section>
-            </>
           ) : (
             <div className="out">No provision in this pack is supported by the facts. Add dates, detention periods and decisions, then analyze again.</div>
           )}
