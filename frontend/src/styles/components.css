@@ -69,6 +69,9 @@
   .cite { display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; margin-left: 2px; vertical-align: 2px;
     border-radius: 3px; background: var(--color-hl); color: var(--color-ink); font: 700 12px/1 var(--font-mono); text-decoration: none; box-shadow: inset 0 0 0 1px rgba(23,24,26,.18); transition: background-color .15s, color .15s; }
   .cite:hover, .cite.is-active { background: var(--color-green); color: var(--color-hl); }
+  /* the chip stays small in the text; the area that takes a tap is larger */
+  .cite { position: relative; }
+  .cite::after { content: ''; position: absolute; inset: -8px -2px; }
   .chip { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 999px; background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-rule); font: 500 13.5px/1 var(--font-sans); color: var(--color-ink-2); white-space: nowrap; }
   .chip svg { width: 14px; height: 14px; }
   .card { background: var(--color-surface); border-radius: var(--radius-lg); box-shadow: inset 0 0 0 1px var(--color-rule); }
@@ -94,6 +97,8 @@
   .input, .select { height: 46px; padding: 0 14px; }
   .textarea { padding: 14px 16px; min-height: 160px; resize: vertical; }
   .input::placeholder, .textarea::placeholder { color: #8C8D91; }
+  /* under 16px an iPhone zooms the page when a field is tapped */
+  @media (max-width: 640px) { .input, .textarea, .select { font-size: 16px; } }
   .input:hover, .textarea:hover, .select:hover { box-shadow: inset 0 0 0 1px var(--color-ink-3); }
   .input:focus, .textarea:focus, .select:focus { outline: 0; box-shadow: inset 0 0 0 1.5px var(--color-green), 0 0 0 4px rgba(46,115,87,.14); }
   .select { appearance: none; padding-right: 40px; cursor: pointer;
