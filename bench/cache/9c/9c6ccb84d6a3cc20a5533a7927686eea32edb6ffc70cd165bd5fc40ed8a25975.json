@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant's detention exceeded the statutory time limit before being brought before a judge and he suffered periods of unlawful detention without a proper legal basis.\"}}",
+ "prompt_tokens": 2403,
+ "completion_tokens": 52,
+ "latency_s": 0.859
+}

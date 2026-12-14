@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"10\"], \"violated\": [\"8\", \"10\"], \"rationale\": {\"8\": \"The severe environmental nuisance from the neighbouring printing company affected the applicant's home and private life.\", \"10\": \"The criminal conviction and fine for defamation imposed on the applicant for publicly complaining about the printing company interfered with his freedom of expression.\"}}",
+ "prompt_tokens": 5093,
+ "completion_tokens": 80,
+ "latency_s": 0.921
+}

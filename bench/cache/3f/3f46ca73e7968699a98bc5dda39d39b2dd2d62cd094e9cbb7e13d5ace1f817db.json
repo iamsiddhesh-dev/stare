@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\"], \"violated\": [\"2\", \"3\", \"5\"], \"rationale\": {\"2\": \"The applicant died in detention due to severe illnesses and inadequate handling of his medical situation.\", \"3\": \"The applicant suffered from end-stage kidney failure and severe illnesses while detained, and the authorities failed to provide adequate medical care and compatible conditions.\", \"5\": \"The courts failed to give relevant and sufficient reasons for keeping the seriously ill applicant in pre-trial detention.\"}}",
+ "prompt_tokens": 4307,
+ "completion_tokens": 109,
+ "latency_s": 1.172
+}

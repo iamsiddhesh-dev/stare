@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\", \"11\"], \"violated\": [\"10\", \"11\"], \"rationale\": {\"10\": \"Convicting the applicant for disseminating terrorist propaganda based on peaceful participation in a funeral and a student gathering violated his freedom of expression.\", \"11\": \"Punishing the applicant for membership of an illegal organization based on his attendance at public gatherings amounted to an unjustified interference with his freedom of assembly and association.\"}}",
+ "prompt_tokens": 4836,
+ "completion_tokens": 95,
+ "latency_s": 1.344
+}

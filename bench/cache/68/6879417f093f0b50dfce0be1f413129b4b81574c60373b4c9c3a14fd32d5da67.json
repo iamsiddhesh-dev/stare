@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The appellate court examined the applicant's criminal case and rejected his appeal in the absence of both the applicant and his lawyer, in breach of the adversarial principle and defence rights.\"}}",
+ "prompt_tokens": 1417,
+ "completion_tokens": 58,
+ "latency_s": 0.781
+}

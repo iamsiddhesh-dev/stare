@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"P1-1\": \"The temporary restriction on mussel seed fishing interfered with the applicant company's possessions and economic activity, but the Court found it justified in the general interest of complying with EU environmental law.\"\n  }\n}",
+ "prompt_tokens": 5433,
+ "completion_tokens": 84,
+ "latency_s": 1.016
+}

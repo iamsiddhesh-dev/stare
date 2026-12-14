@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The length of the applicant's pre-trial detention, justified largely by stereotyped grounds and the severity of the potential penalty, violated the requirement of trial within a reasonable time or release pending trial.\"\n  }\n}",
+ "prompt_tokens": 2773,
+ "completion_tokens": 89,
+ "latency_s": 1.109
+}

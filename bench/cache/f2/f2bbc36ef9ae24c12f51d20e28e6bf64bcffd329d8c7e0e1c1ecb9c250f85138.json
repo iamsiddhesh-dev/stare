@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\", \"10\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The case concerns the applicant's complaint that her personality rights and reputation were violated by a newspaper article and headline.\",\n    \"10\": \"The domestic courts balanced the applicant's right to respect for her private life and reputation against the newspaper's right to freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 2184,
+ "completion_tokens": 97,
+ "latency_s": 1.437
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was not informed of the opposing party's appeal and additional observations submitted to the Court of Cassation, violating the principle of adversarial proceedings and equality of arms.\"}}",
+ "prompt_tokens": 1334,
+ "completion_tokens": 57,
+ "latency_s": 1.344
+}

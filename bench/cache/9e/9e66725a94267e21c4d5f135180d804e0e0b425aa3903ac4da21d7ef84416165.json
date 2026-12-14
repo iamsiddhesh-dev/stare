@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [\n    \"2\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's son was shot and killed by an officer while performing military service under the control of the authorities, engaging the State's responsibility under the right to life.\"\n  }\n}",
+ "prompt_tokens": 5411,
+ "completion_tokens": 84,
+ "latency_s": 1.031
+}

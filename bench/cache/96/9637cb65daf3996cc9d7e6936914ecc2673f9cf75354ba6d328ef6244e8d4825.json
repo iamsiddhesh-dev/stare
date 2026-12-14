@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant complained about the length and lawfulness of his pre-trial detention, but the domestic courts provided relevant and sufficient grounds.\",\n    \"6\": \"The applicant's right to a fair trial was breached because the trial court read out crucial pre-trial statements of absent witnesses without the defence having had an adequate and proper opportunity to examine them.\"\n  }\n}",
+ "prompt_tokens": 2840,
+ "completion_tokens": 125,
+ "latency_s": 1.031
+}

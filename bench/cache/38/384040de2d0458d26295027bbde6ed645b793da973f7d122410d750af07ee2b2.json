@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant's psychiatric detention lacked proper procedural guarantees and timely periodic reviews of lawfulness.\", \"6\": \"The initial medical detention order was issued without the applicant attending the hearing or being represented by a lawyer.\"}}",
+ "prompt_tokens": 3984,
+ "completion_tokens": 71,
+ "latency_s": 1.031
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\"], \"violated\": [\"2\", \"3\", \"5\"], \"rationale\": {\"2\": \"The applicant's husband died following a suicide attempt or ill-treatment while in police custody, and the authorities failed to conduct an effective investigation into the circumstances of his death.\", \"3\": \"The applicant alleged that her husband was subjected to ill-treatment while detained at the police station, leading to his severe condition and subsequent death, without an effective investigation by the authorities.\", \"5\": \"The applicant's husband was detained at the police station without proper legal grounds or recording of his detention.\"}}",
+ "prompt_tokens": 5450,
+ "completion_tokens": 135,
+ "latency_s": 1.016
+}

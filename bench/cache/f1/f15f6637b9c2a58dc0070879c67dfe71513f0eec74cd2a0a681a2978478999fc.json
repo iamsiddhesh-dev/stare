@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant's pre-trial detention was extended repeatedly without sufficient relevant and sufficient grounds.\",\n    \"6\": \"The applicant was tried in conditions of reduced visibility and acoustic isolation in glass cages, undermining the fairness of proceedings.\",\n    \"11\": \"The criminal prosecution and conviction of the applicant for his participation in the demonstration violated his freedom of assembly.\"\n  }\n}",
+ "prompt_tokens": 5586,
+ "completion_tokens": 144,
+ "latency_s": 1.141
+}

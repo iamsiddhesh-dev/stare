@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"10\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"10\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicants complained about detention conditions and treatment, but the Court did not find a violation under this article.\",\n    \"5\": \"The applicants were subjected to prolonged pre-trial detention and restrictions lacking sufficient justification.\",\n    \"6\": \"The criminal proceedings breached the fairness requirements due to inadequate time and facilities for the defence and restrictions on confidential communication with counsel.\",\n    \"10\": \"The conviction and sentence of the applicants for their peaceful political protest and expression violated their freedom of expression.\",\n    \"11\": \"The prosecution and conviction of the applicants penalised their participation in a peaceful demonstration and political gathering.\"\n  }\n}",
+ "prompt_tokens": 3861,
+ "completion_tokens": 208,
+ "latency_s": 1.438
+}

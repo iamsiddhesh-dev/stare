@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained about inhuman and degrading treatment during his detention, but the threshold for Article 3 was not met.\",\n    \"5\": \"The applicant was subjected to unlawful and unrecorded administrative detention without justification under domestic law.\",\n    \"6\": \"The applicant complained about the lack of an effective investigation into his detention under domestic law, but the Court examined the main issues primarily under Article 5.\"\n  }\n}",
+ "prompt_tokens": 1667,
+ "completion_tokens": 141,
+ "latency_s": 1.344
+}

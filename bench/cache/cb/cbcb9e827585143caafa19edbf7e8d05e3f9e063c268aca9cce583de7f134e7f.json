@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicants complained about the prolonged non-enforcement of final domestic judicial decisions, violating their right to a fair trial.\",\n    \"P1-1\": \"The failure to enforce final judicial decisions resulting in pecuniary awards or entitlements interfered with the applicants' peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 5528,
+ "completion_tokens": 121,
+ "latency_s": 1.156
+}

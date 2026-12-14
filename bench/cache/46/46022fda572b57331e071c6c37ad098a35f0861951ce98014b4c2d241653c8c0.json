@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The domestic courts repeatedly extended the applicants' pre-trial detention using stereotyped and boilerplate reasoning without sufficiently establishing specific grounds for keeping them in custody.\",\n    \"6\": \"The applicants complained that the wording used by the judicial panels in extending their detention violated the principle of the presumption of innocence.\"\n  }\n}",
+ "prompt_tokens": 5061,
+ "completion_tokens": 113,
+ "latency_s": 0.922
+}

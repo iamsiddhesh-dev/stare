@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"8\", \"14\"], \"violated\": [\"8\", \"14\"], \"rationale\": {\"3\": \"The complaint concerning conditions and restrictions of life imprisonment did not reach the threshold of severity required for Article 3.\", \"8\": \"The restrictions on long-term prison visits for life-sentenced prisoners and the resulting impact on family life violated Article 8.\", \"14\": \"The difference in treatment between male and female life prisoners regarding visits constituted discrimination under Article 14 read in conjunction with Article 8.\"}}",
+ "prompt_tokens": 3146,
+ "completion_tokens": 118,
+ "latency_s": 1.109
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"8\", \"P1-1\"], \"violated\": [\"8\", \"P1-1\"], \"rationale\": {\"2\": \"The applicant complained about the loss of life resulting from the explosion, though the Court focuses primarily on environmental and property aspects.\", \"8\": \"The severe environmental pollution from the oil leak and the restrictions imposed on the applicant's property directly affected private life and home.\", \"P1-1\": \"The prolonged contamination and ongoing restrictions on the use of the applicant's property constituted an unjustified interference with peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 5129,
+ "completion_tokens": 123,
+ "latency_s": 1.985
+}

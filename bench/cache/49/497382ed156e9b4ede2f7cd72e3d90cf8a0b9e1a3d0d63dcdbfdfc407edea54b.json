@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicant was detained beyond the statutory seventy-two-hour limit without judicial authorization and suffered periods of unlawful detention.\",\n    \"6\": \"The applicant was denied access to the case-file materials used by the prosecutor to justify his remand in custody, affecting the fairness of the proceedings.\"\n  }\n}",
+ "prompt_tokens": 2246,
+ "completion_tokens": 117,
+ "latency_s": 0.985
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company's appeal against the opening of insolvency proceedings was rejected as lodged by an unauthorised person, effectively denying access to court.\"\n  }\n}",
+ "prompt_tokens": 2253,
+ "completion_tokens": 76,
+ "latency_s": 1.203
+}

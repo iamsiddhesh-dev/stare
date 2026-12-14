@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"6\": \"The applicant complained about the fairness of the customs offence proceedings.\", \"P1-1\": \"The confiscation of the applicant's legally acquired silver ingots and the imposition of a fine interfered with his peaceful enjoyment of possessions disproportionately.\"}}",
+ "prompt_tokens": 3012,
+ "completion_tokens": 80,
+ "latency_s": 1.078
+}

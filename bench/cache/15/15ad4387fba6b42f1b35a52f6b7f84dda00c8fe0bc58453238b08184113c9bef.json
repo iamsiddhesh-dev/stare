@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant's arrest and pre-trial detention lacked a reasonable suspicion of having committed an offence.\"}}",
+ "prompt_tokens": 5713,
+ "completion_tokens": 43,
+ "latency_s": 1.188
+}

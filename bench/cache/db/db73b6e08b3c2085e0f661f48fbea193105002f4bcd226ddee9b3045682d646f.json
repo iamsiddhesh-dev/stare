@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"8\", \"14\"], \"violated\": [\"8\"], \"rationale\": {\"3\": \"The applicants raised complaints regarding the conditions of their detention and lack of long visits, but the core issue concerned family life.\", \"8\": \"The restrictions on long-term family visits for life prisoners until 2014 interfered disproportionately with their right to respect for family life.\", \"14\": \"The complaint regarding discrimination based on gender in the application of prison visit regimes was examined under Article 8.\"}}",
+ "prompt_tokens": 2892,
+ "completion_tokens": 113,
+ "latency_s": 1.453
+}

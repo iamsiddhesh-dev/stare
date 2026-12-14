@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to degrading conditions of detention and confinement in metal cages and glass cabins during court hearings.\",\n    \"5\": \"The applicant's pre-trial detention was extended without sufficient and relevant reasons, and the length of detention was unjustified.\",\n    \"6\": \"The applicant's criminal trial lacked certain elements of fairness, including the dual classification of the same acts under different offenses and procedural issues.\"\n  }\n}",
+ "prompt_tokens": 5330,
+ "completion_tokens": 153,
+ "latency_s": 1.11
+}

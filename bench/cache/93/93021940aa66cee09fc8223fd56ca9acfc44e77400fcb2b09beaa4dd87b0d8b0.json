@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [], \"rationale\": {\"3\": \"The authorities reopened the investigation into the applicant's allegations of ill-treatment, gathered comprehensive evidence including expert reports and witness testimonies, and ultimately terminated the investigation based on a lack of evidence of excessive force, fulfilling the procedural requirements under this article.\"}}",
+ "prompt_tokens": 4484,
+ "completion_tokens": 70,
+ "latency_s": 1.125
+}

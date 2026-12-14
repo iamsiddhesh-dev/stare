@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The authorities failed to protect the vulnerable applicant from self-harm by placing him in solitary confinement despite medical contraindications, and failed to conduct an effective investigation.\"}}",
+ "prompt_tokens": 2761,
+ "completion_tokens": 54,
+ "latency_s": 1.25
+}

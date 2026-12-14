@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The domestic courts failed to hold a public hearing, address crucial allegations, or give sufficient reasons for their decisions regarding the tender allocation.\",\n    \"P1-1\": \"The applicant complained about the refusal of research funding, but this did not amount to a deprivation of an existing possession protected under Article 1 of Protocol No. 1.\"\n  }\n}",
+ "prompt_tokens": 3117,
+ "completion_tokens": 126,
+ "latency_s": 0.954
+}

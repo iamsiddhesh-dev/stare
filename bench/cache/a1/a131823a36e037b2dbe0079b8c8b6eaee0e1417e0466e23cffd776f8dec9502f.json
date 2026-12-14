@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"3\": \"The conditions of the applicant's detention at the police station violated Article 3.\",\n    \"5\": \"The applicant's arrest and subsequent detention at the police station breached her right to liberty and security.\",\n    \"6\": \"The administrative proceedings lacked sufficient fairness and judicial guarantees.\",\n    \"11\": \"The dispersal of the demonstration and the applicant's arrest violated her freedom of peaceful assembly.\"\n  }\n}",
+ "prompt_tokens": 3833,
+ "completion_tokens": 165,
+ "latency_s": 1.36
+}

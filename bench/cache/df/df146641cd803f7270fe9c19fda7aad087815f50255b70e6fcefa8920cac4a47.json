@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company complained about access to court regarding the challenge of the Government resolution affecting its property.\",\n    \"P1-1\": \"The restrictions on the applicant company's property rights, refusal to allow renovation, and the lack of a clear compensation mechanism for the planned demolition of its lawfully acquired buildings violated its right to peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 5065,
+ "completion_tokens": 130,
+ "latency_s": 1.078
+}

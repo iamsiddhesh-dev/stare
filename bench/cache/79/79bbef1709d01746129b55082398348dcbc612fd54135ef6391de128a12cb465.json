@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"6\"],\n  \"violated\": [\"5\"],\n  \"rationale\": {\n    \"5\": \"The applicant was subjected to a disciplinary custodial penalty and detained for 14 days without being promptly heard or given an effective expedited review of the lawfulness of his detention.\",\n    \"6\": \"The applicant complained about the fairness and procedural aspects of the contempt of court proceedings leading to his custodial penalty.\"\n  }\n}",
+ "prompt_tokens": 3094,
+ "completion_tokens": 102,
+ "latency_s": 4.093
+}

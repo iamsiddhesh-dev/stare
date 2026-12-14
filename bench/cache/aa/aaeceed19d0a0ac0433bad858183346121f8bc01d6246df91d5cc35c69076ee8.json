@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"6\": \"The applicant complained about the length and fairness of proceedings concerning his pension rights.\", \"P1-1\": \"The refusal to convert the applicant's military pension advance into a regular old-age pension due to nationality requirements interfered with his possessions.\"}}",
+ "prompt_tokens": 4277,
+ "completion_tokens": 81,
+ "latency_s": 0.907
+}

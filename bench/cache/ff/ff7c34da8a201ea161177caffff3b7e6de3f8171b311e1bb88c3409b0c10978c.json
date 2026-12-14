@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"8\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant complained about the poor material conditions and overcrowding in the disciplinary cell, but the Court found no violation concerning detention conditions.\", \"5\": \"The applicant's re-detention after his release on parole had become final violated his right to liberty and security.\", \"8\": \"The applicant complained about being sent to a correctional facility far away from his family home.\"}}",
+ "prompt_tokens": 3314,
+ "completion_tokens": 106,
+ "latency_s": 1.063
+}

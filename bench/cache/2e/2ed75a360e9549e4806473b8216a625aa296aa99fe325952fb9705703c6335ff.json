@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicants were forcibly removed to Turkey, exposing them to a risk of ill-treatment and political reprisals in violation of the principle of non-refoulement.\",\n    \"5\": \"The applicants were subjected to arbitrary arrest, abduction and extrajudicial transfer without access to lawful procedures or judicial review of their detention.\"\n  }\n}",
+ "prompt_tokens": 3656,
+ "completion_tokens": 123,
+ "latency_s": 1.063
+}

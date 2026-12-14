@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The applicant was convicted and sentenced to imprisonment for disseminating terrorist propaganda through his participation in a Newroz celebration and chanting slogans, which constituted an interference with his freedom of expression.\"}}",
+ "prompt_tokens": 2484,
+ "completion_tokens": 60,
+ "latency_s": 0.812
+}

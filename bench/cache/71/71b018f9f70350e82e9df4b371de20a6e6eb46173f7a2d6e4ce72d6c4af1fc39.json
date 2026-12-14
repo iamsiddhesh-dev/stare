@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\"], \"violated\": [\"2\", \"3\", \"5\"], \"rationale\": {\"2\": \"The applicant's son died as a result of torture and ill-treatment inflicted while in police custody, and the State failed to effectively investigate and punish those responsible for his death.\", \"3\": \"The applicant's son was subjected to severe physical violence and torture by police officers while detained at the police station.\", \"5\": \"The applicant's son was apprehended and held in unacknowledged police detention without any record of arrest being drawn up.\"}}",
+ "prompt_tokens": 2159,
+ "completion_tokens": 126,
+ "latency_s": 1.047
+}

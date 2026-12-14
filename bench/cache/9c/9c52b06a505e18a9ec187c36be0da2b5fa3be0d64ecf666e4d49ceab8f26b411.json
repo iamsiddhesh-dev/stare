@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the length and fairness of civil proceedings regarding his claim for damages against a newspaper publisher.\"\n  }\n}",
+ "prompt_tokens": 2170,
+ "completion_tokens": 70,
+ "latency_s": 1.156
+}

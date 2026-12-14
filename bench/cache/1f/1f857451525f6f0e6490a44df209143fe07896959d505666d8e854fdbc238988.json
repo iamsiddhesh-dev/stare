@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was not summoned to the appellate hearing and it was held in his and his lawyer's absence, violating his right to a fair trial and defence rights.\"}}",
+ "prompt_tokens": 2698,
+ "completion_tokens": 56,
+ "latency_s": 0.844
+}

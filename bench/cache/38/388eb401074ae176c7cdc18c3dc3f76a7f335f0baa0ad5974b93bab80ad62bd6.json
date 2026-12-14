@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"10\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"3\": \"Being locked in a lecture hall overnight without access to water or toilet facilities raised an issue of degrading treatment.\",\n    \"5\": \"The applicants were subjected to administrative detention and police measures implicating their right to liberty and security.\",\n    \"6\": \"The administrative proceedings against the applicants fell short of fair trial guarantees, notably regarding witness equality and adequate time for defence.\",\n    \"10\": \"The applicants' protests and expressions regarding University reforms touched upon freedom of expression.\",\n    \"11\": \"The police dispersals and interventions interfered with the applicants' freedom of peaceful assembly.\"\n  }\n}",
+ "prompt_tokens": 5620,
+ "completion_tokens": 207,
+ "latency_s": 2.0
+}

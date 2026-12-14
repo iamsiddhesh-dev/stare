@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [], \"rationale\": {\"6\": \"The applicant complained about the lack of independence and impartiality of the judges due to irregularities in their appointment, but the Court found no violation of the right to a fair trial by a tribunal established by law.\"}}",
+ "prompt_tokens": 2676,
+ "completion_tokens": 61,
+ "latency_s": 1.015
+}

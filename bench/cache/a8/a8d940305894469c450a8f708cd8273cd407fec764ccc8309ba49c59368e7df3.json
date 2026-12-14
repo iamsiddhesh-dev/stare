@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\", \"10\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was not given the opportunity to participate in the proceedings concerning the termination of his mandate as a supervisory board member, and his appeal was dismissed without a proper examination of his civil rights.\",\n    \"10\": \"The applicant complained about reputational damage and media reports regarding his dismissal, but the core of the case falls under the fairness of civil proceedings.\"\n  }\n}",
+ "prompt_tokens": 3449,
+ "completion_tokens": 114,
+ "latency_s": 1.687
+}

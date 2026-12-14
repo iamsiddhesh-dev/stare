@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The Court examined whether the ordered exhumation and autopsies of the victims' bodies amounted to inhuman or degrading treatment of the applicants, but found no violation.\",\n    \"8\": \"The Court found that the lack of effective judicial review of the prosecutor's decision to exhume the bodies of the applicants' relatives constituted a violation of their right to respect for private life.\"\n  }\n}",
+ "prompt_tokens": 5458,
+ "completion_tokens": 131,
+ "latency_s": 1.203
+}

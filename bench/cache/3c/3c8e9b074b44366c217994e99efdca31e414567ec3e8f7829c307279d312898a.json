@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was denied an oral hearing and the opportunity to effectively participate in the expert assessment during child return proceedings.\",\n    \"8\": \"The case concerns child custody and return proceedings impacting family life, though the procedural fairness aspect fell primarily under Article 6.\"\n  }\n}",
+ "prompt_tokens": 3087,
+ "completion_tokens": 106,
+ "latency_s": 1.094
+}

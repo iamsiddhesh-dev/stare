@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant, who is deaf and mute, was detained in prison conditions that failed to accommodate his special needs and resulted in inadequate treatment and social isolation, amounting to degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 5143,
+ "completion_tokens": 84,
+ "latency_s": 1.203
+}

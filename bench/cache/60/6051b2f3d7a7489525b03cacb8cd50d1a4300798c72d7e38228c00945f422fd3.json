@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The interception or restriction of a prisoner's correspondence constitutes an interference with his right to respect for correspondence and private life under Article 8.\"\n  }\n}",
+ "prompt_tokens": 1861,
+ "completion_tokens": 77,
+ "latency_s": 0.859
+}

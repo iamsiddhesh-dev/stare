@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicants complained about the use of anonymous witnesses and pre-trial statements of absent witnesses without adequate opportunities for effective cross-examination, infringing their defence rights.\"\n  }\n}",
+ "prompt_tokens": 4512,
+ "completion_tokens": 80,
+ "latency_s": 1.422
+}

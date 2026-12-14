@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [], \"rationale\": {\"6\": \"The applicant complained about the length of civil proceedings concerning medical negligence and consent, but the Court found no unreasonable delay or violation of the right to a fair trial within a reasonable time.\"}}",
+ "prompt_tokens": 2220,
+ "completion_tokens": 57,
+ "latency_s": 1.172
+}

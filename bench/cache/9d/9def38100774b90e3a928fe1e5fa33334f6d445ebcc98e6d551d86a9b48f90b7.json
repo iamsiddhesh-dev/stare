@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant complained about poor detention conditions in the correctional colony.\", \"5\": \"The applicant raised multiple issues concerning the lawfulness and justification of his pre-trial detention.\", \"6\": \"The applicant complained about the fairness and lack of independence and impartiality of the criminal proceedings against him.\"}}",
+ "prompt_tokens": 3776,
+ "completion_tokens": 89,
+ "latency_s": 0.953
+}

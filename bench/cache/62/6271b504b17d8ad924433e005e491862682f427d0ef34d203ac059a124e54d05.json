@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"14\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company complained about the lack of fairness and impartiality of the commercial courts and the length of the bankruptcy proceedings.\",\n    \"14\": \"The applicant company complained of discrimination in the judicial proceedings, but this was unsubstantiated.\",\n    \"P1-1\": \"The domestic courts' repeated refusal to recognize and enforce the applicant company's claims against the state-owned debtor interfered with its property rights.\"\n  }\n}",
+ "prompt_tokens": 5433,
+ "completion_tokens": 156,
+ "latency_s": 1.234
+}

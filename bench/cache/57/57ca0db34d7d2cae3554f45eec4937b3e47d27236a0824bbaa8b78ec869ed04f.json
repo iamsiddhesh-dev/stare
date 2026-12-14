@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was not given the opportunity to participate in the proceedings before the first-instance court which terminated his term of office, and his appeal was subsequently dismissed without a proper examination on the merits.\"}}",
+ "prompt_tokens": 3250,
+ "completion_tokens": 62,
+ "latency_s": 1.36
+}

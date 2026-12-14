@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The length of the criminal proceedings, particularly regarding the appeal concerning legal costs, was excessively long and violated the reasonable time requirement.\"}}",
+ "prompt_tokens": 2335,
+ "completion_tokens": 48,
+ "latency_s": 1.093
+}

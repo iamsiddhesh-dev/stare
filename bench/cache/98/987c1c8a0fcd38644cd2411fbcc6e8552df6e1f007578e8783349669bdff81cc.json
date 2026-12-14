@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\", \"11\"], \"violated\": [\"10\", \"11\"], \"rationale\": {\"10\": \"The applicant's criminal conviction for disseminating propaganda amounted to an interference with his freedom of expression.\", \"11\": \"The applicant's conviction and prison sentence for participating in peaceful gatherings and a funeral violated his freedom of peaceful assembly and association.\"}}",
+ "prompt_tokens": 3758,
+ "completion_tokens": 83,
+ "latency_s": 5.937
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"3\": \"The applicant complained about inadequate medical care in detention and detention conditions, but the Court found no violation of Article 3.\", \"5\": \"The Court found violations concerning the lack of relevant and sufficient grounds for the applicant's prolonged pre-trial detention.\", \"6\": \"The Court found a violation of Article 6 regarding the use of glass cabins during court hearings.\"}}",
+ "prompt_tokens": 3784,
+ "completion_tokens": 106,
+ "latency_s": 1.562
+}

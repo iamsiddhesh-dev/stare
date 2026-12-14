@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The enforcement of a final judicial decision in the applicant's favour was terminated, rendering the court proceedings illusory.\",\n    \"P1-1\": \"The termination of the enforcement of the final judgment deprived the applicant of his established property right to collect the awarded debt.\"\n  }\n}",
+ "prompt_tokens": 1362,
+ "completion_tokens": 119,
+ "latency_s": 0.954
+}

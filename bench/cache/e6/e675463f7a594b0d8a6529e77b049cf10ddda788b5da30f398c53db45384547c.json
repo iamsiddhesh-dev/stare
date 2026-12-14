@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"9\",\n    \"10\"\n  ],\n  \"violated\": [\n    \"9\",\n    \"10\"\n  ],\n  \"rationale\": {\n    \"9\": \"The banning of the applicants' religious texts interfered with their freedom of religion.\",\n    \"10\": \"Declaring the religious publications extremist and banning them constituted a violation of freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 5642,
+ "completion_tokens": 100,
+ "latency_s": 1.657
+}

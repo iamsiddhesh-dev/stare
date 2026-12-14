@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The forced urinary catheterisation carried out by medical staff with the involvement and assistance of police officers amounted to degrading treatment.\",\n    \"8\": \"The non-consensual medical intervention (catheterisation) constituted a serious interference with the applicant's physical integrity and right to respect for private life.\"\n  }\n}",
+ "prompt_tokens": 4045,
+ "completion_tokens": 120,
+ "latency_s": 1.187
+}

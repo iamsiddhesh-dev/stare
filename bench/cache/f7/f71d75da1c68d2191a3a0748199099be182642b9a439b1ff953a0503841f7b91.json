@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant was subjected to a disciplinary custodial penalty and detained for contempt of court, raising issues regarding the lawfulness and procedural safeguards of his detention.\", \"6\": \"The applicant complained about the fairness and impartiality of the summary contempt proceedings in which he was sentenced by the same court whose proceedings he allegedly disrupted.\"}}",
+ "prompt_tokens": 2846,
+ "completion_tokens": 87,
+ "latency_s": 1.313
+}

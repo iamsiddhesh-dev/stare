@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The domestic courts failed to address the applicant company's arguments regarding conflicting Supreme Court case-law.\", \"P1-1\": \"The applicant company complained about property rights infringement regarding the loan enforcement and interest calculation.\"}}",
+ "prompt_tokens": 2340,
+ "completion_tokens": 72,
+ "latency_s": 0.875
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\"], \"violated\": [\"2\"], \"rationale\": {\"2\": \"The state failed to conduct an effective investigation into the killing and disappearance of the applicant's son.\"}}",
+ "prompt_tokens": 5887,
+ "completion_tokens": 43,
+ "latency_s": 0.969
+}

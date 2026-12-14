@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant company complained about the fairness of the competition law proceedings resulting in a penalty payment, which falls under the criminal head of Article 6.\"}}",
+ "prompt_tokens": 4970,
+ "completion_tokens": 52,
+ "latency_s": 1.109
+}

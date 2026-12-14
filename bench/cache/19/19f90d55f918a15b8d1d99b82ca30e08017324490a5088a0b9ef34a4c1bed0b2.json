@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant faced potential extradition to Ukraine where he alleged a risk of ill-treatment.\", \"5\": \"The applicant's detention pending extradition was ordered by a prosecutor rather than a court, violating the guarantees of Article 5.\"}}",
+ "prompt_tokens": 2520,
+ "completion_tokens": 75,
+ "latency_s": 1.172
+}

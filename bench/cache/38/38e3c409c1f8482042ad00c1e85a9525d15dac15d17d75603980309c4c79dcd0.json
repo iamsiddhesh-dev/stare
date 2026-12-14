@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"8\"], \"violated\": [\"2\", \"8\"], \"rationale\": {\"2\": \"The authorities failed to conduct an effective investigation into the deaths caused during the 1989 events.\", \"3\": \"The applicants raised complaints regarding the ill-treatment suffered during the crackdown.\", \"8\": \"The ineffective investigation infringed the applicants' right to respect for their private and family life in relation to the loss of their relatives.\"}}",
+ "prompt_tokens": 2133,
+ "completion_tokens": 100,
+ "latency_s": 1.11
+}

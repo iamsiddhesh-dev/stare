@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\", \"8\"], \"violated\": [\"3\", \"5\", \"6\", \"8\"], \"rationale\": {\"3\": \"The applicant was subjected to overcrowding and poor conditions in several remand prisons.\", \"5\": \"The applicant's detention extensions were ordered without him being present at the hearings.\", \"6\": \"The criminal proceedings against the applicant involved the use of covert audio and video recordings whose authorization could not be effectively challenged, undermining fairness.\", \"8\": \"The interception of the applicant's telephone and communication surveillance interfered with his private life without adequate procedural safeguards and access to judicial authorizations.\"}}",
+ "prompt_tokens": 4247,
+ "completion_tokens": 135,
+ "latency_s": 1.328
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"5\"], \"rationale\": {\"3\": \"The applicant complained about detention conditions in the disciplinary cell, but the evidence did not substantiate a violation of Article 3.\", \"5\": \"The retroactive reinstatement of the time-limit for the prosecutor's appeal, which led to the quashing of the final parole decision and the applicant's re-detention, violated the principle of legal certainty and Article 5.\"}}",
+ "prompt_tokens": 3156,
+ "completion_tokens": 101,
+ "latency_s": 0.953
+}

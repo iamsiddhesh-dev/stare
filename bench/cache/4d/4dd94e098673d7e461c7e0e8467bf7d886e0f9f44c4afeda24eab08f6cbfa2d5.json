@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\"], \"violated\": [], \"rationale\": {\"2\": \"The authorities conducted adequate autopsies and investigations into the deaths of the applicant's sons, which were concluded to be suicides by drowning.\"}}",
+ "prompt_tokens": 4140,
+ "completion_tokens": 49,
+ "latency_s": 1.188
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"10\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The State failed to protect the applicants' physical and moral integrity against serious public insults, threats, and targeted hostility stemming from their academic report, and the domestic courts failed to provide a remedy.\",\n    \"10\": \"The applicants complained about the chilling effect and lack of judicial protection regarding their freedom of expression and academic work.\"\n  }\n}",
+ "prompt_tokens": 5540,
+ "completion_tokens": 121,
+ "latency_s": 1.5
+}

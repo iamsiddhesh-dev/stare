@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness of the civil proceedings and the domestic courts' refusal to refer questions for a preliminary ruling to the CJEU, but the Court found no violation of Article 6.\"\n  }\n}",
+ "prompt_tokens": 5265,
+ "completion_tokens": 80,
+ "latency_s": 2.688
+}

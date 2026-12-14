@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicants' arrest and administrative detention constituted a deprivation of liberty that lacked a lawful basis.\",\n    \"6\": \"The administrative proceedings against the applicants fell short of the guarantees of a fair trial, notably regarding the examination of witnesses.\",\n    \"11\": \"The dispersal of the demonstration and the subsequent arrest and conviction of the applicants amounted to an unjustified interference with their freedom of peaceful assembly.\"\n  }\n}",
+ "prompt_tokens": 4461,
+ "completion_tokens": 151,
+ "latency_s": 1.343
+}

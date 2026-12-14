@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was denied a fair trial due to police entrapment and the failure of the domestic courts to properly address the entrapment plea and hear the key police informer.\"\n  }\n}",
+ "prompt_tokens": 3290,
+ "completion_tokens": 82,
+ "latency_s": 1.422
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The prolonged non-enforcement of final court judgments in the applicants' favour violated their right to a fair trial under Article 6.\",\n    \"P1-1\": \"The failure to enforce final judgments ordering the payment of money debts infringed the applicants' right to the peaceful enjoyment of their possessions.\"\n  }\n}",
+ "prompt_tokens": 3616,
+ "completion_tokens": 126,
+ "latency_s": 1.297
+}

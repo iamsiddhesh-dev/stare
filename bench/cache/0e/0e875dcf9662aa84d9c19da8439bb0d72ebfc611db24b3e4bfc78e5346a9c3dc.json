@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The case involved a defamation claim and court orders concerning statements made to the press by the applicant, raising an issue under freedom of expression.\"}}",
+ "prompt_tokens": 5575,
+ "completion_tokens": 53,
+ "latency_s": 0.875
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"10\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"10\": \"The Court found no violation of Article 10 regarding the order for a journalist to testify about a source whose identity was already known and admitted.\"\n  }\n}",
+ "prompt_tokens": 5640,
+ "completion_tokens": 66,
+ "latency_s": 2.469
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The restrictions placed on the applicant's capacity to marry and manage his property under the protective supervision system interfered with his right to respect for private life.\"\n  }\n}",
+ "prompt_tokens": 4126,
+ "completion_tokens": 71,
+ "latency_s": 1.265
+}

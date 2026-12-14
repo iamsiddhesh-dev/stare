@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was unable to cross-examine key witnesses whose statements were used to convict him, and the domestic courts failed to properly address these fairness issues.\"}}",
+ "prompt_tokens": 3274,
+ "completion_tokens": 53,
+ "latency_s": 0.922
+}

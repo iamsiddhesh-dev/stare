@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"8\"], \"violated\": [\"5\", \"8\"], \"rationale\": {\"5\": \"The applicant complained about his pre-trial detention.\", \"6\": \"The criminal proceedings and fairness of the trial were challenged, notably regarding the use of intercepted communications.\", \"8\": \"The interception of the applicant's telephone conversations under the national security law violated his right to respect for private life and correspondence.\"}}",
+ "prompt_tokens": 2167,
+ "completion_tokens": 94,
+ "latency_s": 0.969
+}

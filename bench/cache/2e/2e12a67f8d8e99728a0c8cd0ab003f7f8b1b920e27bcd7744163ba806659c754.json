@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the unfairness and outcome of the civil proceedings concerning her inheritance claim.\"\n  }\n}",
+ "prompt_tokens": 2176,
+ "completion_tokens": 67,
+ "latency_s": 1.234
+}

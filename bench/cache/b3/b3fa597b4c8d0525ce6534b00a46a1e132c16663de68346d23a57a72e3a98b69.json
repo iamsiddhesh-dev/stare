@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The enforcement of the binding judicial decision in the applicant's favour was excessively delayed by state authorities.\", \"P1-1\": \"The failure of the state authorities to enforce the judicial award in a timely manner interfered with the applicant's peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 2253,
+ "completion_tokens": 88,
+ "latency_s": 1.313
+}

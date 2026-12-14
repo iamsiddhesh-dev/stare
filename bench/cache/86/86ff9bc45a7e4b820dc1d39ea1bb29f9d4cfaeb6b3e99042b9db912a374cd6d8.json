@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"6\"], \"rationale\": {\"5\": \"The applicant was placed in detention on remand and challenged aspects of his arrest and detention.\", \"6\": \"The applicant was tried and convicted by a military court that included a military officer without a legal background, raising issues of independence and impartiality.\"}}",
+ "prompt_tokens": 2470,
+ "completion_tokens": 74,
+ "latency_s": 0.953
+}

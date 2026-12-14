@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicants were subjected to inadequate conditions of detention, specifically severe overcrowding, during their imprisonment in the correctional facility.\"\n  }\n}",
+ "prompt_tokens": 3274,
+ "completion_tokens": 71,
+ "latency_s": 0.797
+}

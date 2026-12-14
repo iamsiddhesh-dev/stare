@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The second applicant complained about lack of access to outdoor exercise in winter, and all applicants complained about conditions of detention.\",\n    \"8\": \"The applicants complained that constant video surveillance in their cells by guards of the opposite sex violated their right to respect for private life.\"\n  }\n}",
+ "prompt_tokens": 3676,
+ "completion_tokens": 113,
+ "latency_s": 1.172
+}

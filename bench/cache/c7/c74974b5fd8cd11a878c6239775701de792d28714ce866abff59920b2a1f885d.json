@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant complained about the lack of appropriate medical care in detention concerning the refusal to allow him to use a CPAP device for his sleep apnoea.\"}}",
+ "prompt_tokens": 2914,
+ "completion_tokens": 54,
+ "latency_s": 1.172
+}

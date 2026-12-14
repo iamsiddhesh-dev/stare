@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The domestic courts repeatedly and arbitrarily refused the applicant's requests to examine defense witnesses and expert reports, rendering the criminal proceedings one-sided and unfair.\"}}",
+ "prompt_tokens": 3486,
+ "completion_tokens": 53,
+ "latency_s": 0.797
+}

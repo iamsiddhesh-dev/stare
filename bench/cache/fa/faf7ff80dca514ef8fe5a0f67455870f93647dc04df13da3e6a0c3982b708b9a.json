@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant complained about the length of police custody and pre-trial detention without being brought promptly before a judge.\", \"6\": \"The applicant complained that his conviction was based on statements obtained in police custody without legal assistance and under alleged duress.\"}}",
+ "prompt_tokens": 2337,
+ "completion_tokens": 78,
+ "latency_s": 0.969
+}

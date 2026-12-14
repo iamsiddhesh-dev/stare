@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The length of the applicants' pre-trial detention and the lack of a procedure to contest it effectively violated Article 5.\", \"6\": \"The excessive length of the criminal proceedings and the lack of equality of arms regarding the prosecutor's written opinions violated Article 6.\"}}",
+ "prompt_tokens": 2569,
+ "completion_tokens": 84,
+ "latency_s": 1.172
+}

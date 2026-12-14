@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\"], \"violated\": [], \"rationale\": {\"2\": \"The applicant complained under Article 2 that he would face a risk to his life from a private clan if extradited to Kosovo.\", \"3\": \"The applicant complained under Article 3 that he would face torture, inhuman or degrading treatment or deplorable prison conditions if extradited to Kosovo.\"}}",
+ "prompt_tokens": 4312,
+ "completion_tokens": 81,
+ "latency_s": 1.0
+}

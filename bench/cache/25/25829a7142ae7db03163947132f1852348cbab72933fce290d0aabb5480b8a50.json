@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"14\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company complained about the lack of fairness and excessive length of the bankruptcy proceedings, as well as issues regarding judicial impartiality.\",\n    \"14\": \"The applicant company alleged discrimination in the enjoyment of its property and fair trial rights as a foreign company against a State debtor.\",\n    \"P1-1\": \"The applicant company's inability to have its established claims effectively recognized and satisfied in the bankruptcy proceedings constituted an interference with its peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 5218,
+ "completion_tokens": 165,
+ "latency_s": 2.703
+}

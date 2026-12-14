@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"10\": \"The applicant complained that his conviction for slander following his public statements accusing police officers of torture violated his right to freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 5646,
+ "completion_tokens": 68,
+ "latency_s": 1.25
+}

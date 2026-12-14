@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to appalling material conditions of detention in overcrowded and poorly equipped temporary detention cells.\",\n    \"6\": \"The appeal hearing was conducted in the applicant's absence without proper notification, and civil proceedings concerning property rights were allegedly unfair.\",\n    \"P1-1\": \"The applicant complained about the deprivation of his property rights over the privatized flat following court judgments in favor of his son.\"\n  }\n}",
+ "prompt_tokens": 2846,
+ "completion_tokens": 150,
+ "latency_s": 1.609
+}

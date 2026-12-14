@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The Court found that the conditions of detention in the Lugansk SIZO amounted to degrading treatment.\",\n    \"5\": \"The applicant's pre-trial detention was excessively long and lacked sufficient grounds in certain periods.\",\n    \"6\": \"The fairness of the criminal proceedings was compromised by police statements violating the presumption of innocence.\"\n  }\n}",
+ "prompt_tokens": 5346,
+ "completion_tokens": 117,
+ "latency_s": 1.515
+}

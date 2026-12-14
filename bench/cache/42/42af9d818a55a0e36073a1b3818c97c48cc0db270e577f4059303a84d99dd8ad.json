@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"5\": \"The length of the applicant's pre-trial detention was excessive.\",\n    \"6\": \"The criminal proceedings against the applicant were still pending.\"\n  }\n}",
+ "prompt_tokens": 1125,
+ "completion_tokens": 84,
+ "latency_s": 1.204
+}

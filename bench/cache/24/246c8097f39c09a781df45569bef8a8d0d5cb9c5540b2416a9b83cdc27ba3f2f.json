@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The imposition of travel bans on witnesses by investigative authorities without a judicial decision and without effective judicial review violated the right to liberty and security.\"}}",
+ "prompt_tokens": 2499,
+ "completion_tokens": 50,
+ "latency_s": 0.906
+}

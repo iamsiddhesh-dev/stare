@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company complained about the lack of access to court to challenge the Government Resolution and the Management Plan.\",\n    \"P1-1\": \"The restrictions imposed on the applicant company's property in the National Park, including the denial of planning permission and the plan to demolish the buildings without a clear and functioning compensation mechanism, amounted to a disproportionate interference with its peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 3906,
+ "completion_tokens": 139,
+ "latency_s": 1.375
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to severe overcrowding and inadequate material conditions of detention in the remand prison.\",\n    \"8\": \"The applicant complained about restrictions on long-stay visits from his partner and family members during his detention.\"\n  }\n}",
+ "prompt_tokens": 3422,
+ "completion_tokens": 98,
+ "latency_s": 1.531
+}

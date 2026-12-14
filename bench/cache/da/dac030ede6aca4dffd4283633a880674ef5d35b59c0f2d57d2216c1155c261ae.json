@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The length of the civil proceedings concerning structural defects in the applicant's house exceeded a reasonable time, in breach of Article 6 \\u00a7 1.\"}}",
+ "prompt_tokens": 4331,
+ "completion_tokens": 58,
+ "latency_s": 0.828
+}

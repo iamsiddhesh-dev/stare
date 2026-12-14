@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the fairness of the criminal proceedings and alleged a police provocation regarding the charges of trading in influence and bribery.\"\n  }\n}",
+ "prompt_tokens": 5724,
+ "completion_tokens": 66,
+ "latency_s": 0.875
+}

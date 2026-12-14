@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The applicant company was denied effective access to a court to challenge the Government Resolution and the Management Plan.\", \"P1-1\": \"The restrictions on the applicant's property rights, the obligation to pay land tax without being able to use or lease the land, and the lack of a proper compensation mechanism for the planned demolition of its buildings constituted a disproportionate interference with its peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 5233,
+ "completion_tokens": 115,
+ "latency_s": 1.328
+}

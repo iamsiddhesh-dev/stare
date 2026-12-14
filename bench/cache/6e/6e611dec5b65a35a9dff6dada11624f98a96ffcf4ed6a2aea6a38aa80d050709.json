@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"8\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The length and fairness of the civil proceedings concerning the applicant's compensation claim raised an issue under Article 6.\",\n    \"8\": \"The severe environmental nuisance from the nearby mine and destruction of the applicant's home violated his right to respect for his home and private life.\",\n    \"P1-1\": \"The destruction and loss of use of the applicant's property due to mining activities without appropriate compensation or effective protection amounted to an interference with the peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 3894,
+ "completion_tokens": 174,
+ "latency_s": 1.407
+}

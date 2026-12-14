@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The domestic courts failed to properly examine the applicant's arguable claim of entrapment by an undercover agent and did not adequately address the defence's attempts to secure the testimony of a key witness.\"\n  }\n}",
+ "prompt_tokens": 5394,
+ "completion_tokens": 89,
+ "latency_s": 1.079
+}

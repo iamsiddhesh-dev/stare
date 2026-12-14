@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicants complained about inhuman conditions and treatment during their detention by the unconstitutional regime.\", \"5\": \"The applicants were arrested and detained by the 'MRT' authorities, raising issues of lawfulness and arbitrary detention.\"}}",
+ "prompt_tokens": 2316,
+ "completion_tokens": 72,
+ "latency_s": 1.265
+}

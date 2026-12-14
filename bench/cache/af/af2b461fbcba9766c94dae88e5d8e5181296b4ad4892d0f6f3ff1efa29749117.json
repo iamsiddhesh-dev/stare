@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"5\": \"The imposition of travel bans on witnesses by investigating authorities without a proper legal basis and without adequate judicial safeguards constitutes an unlawful restriction on liberty of movement.\",\n    \"6\": \"The failure of the domestic courts to examine the applicants' complaints concerning the lawfulness of the travel bans violated their right of access to a court.\"\n  }\n}",
+ "prompt_tokens": 2344,
+ "completion_tokens": 123,
+ "latency_s": 1.172
+}

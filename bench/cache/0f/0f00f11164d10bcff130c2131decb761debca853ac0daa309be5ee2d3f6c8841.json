@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\"\n  ],\n  \"rationale\": {\n    \"2\": \"The victim died during a violent police intervention involving physical restraint, engaging the State's responsibility for the use of lethal force and failure to protect life.\",\n    \"3\": \"The applicants raised arguable claims of excessive use of force and ill-treatment by the police during the arrest and detention.\"\n  }\n}",
+ "prompt_tokens": 5585,
+ "completion_tokens": 114,
+ "latency_s": 1.079
+}

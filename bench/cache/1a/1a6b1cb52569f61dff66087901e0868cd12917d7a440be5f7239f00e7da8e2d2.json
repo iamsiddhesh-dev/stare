@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant complained about the excessive length of criminal proceedings.\"}}",
+ "prompt_tokens": 2252,
+ "completion_tokens": 34,
+ "latency_s": 0.875
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\", \"11\"], \"violated\": [\"3\", \"5\", \"6\", \"11\"], \"rationale\": {\"3\": \"The applicant was subjected to poor conditions of detention at the police station.\", \"5\": \"The applicant's arrest and detention at the police station lacked proper safeguards and lawfulness.\", \"6\": \"The administrative proceedings lacked fairness and proper examination of evidence.\", \"11\": \"The applicant's arrest and dispersal interfered with her freedom of peaceful assembly.\"}}",
+ "prompt_tokens": 3544,
+ "completion_tokens": 114,
+ "latency_s": 6.859
+}

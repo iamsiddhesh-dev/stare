@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"6\": \"The applicants complained about the length and fairness of the civil proceedings concerning their employment claims, in particular the assessment of evidence by the domestic courts.\", \"P1-1\": \"The domestic courts' retrospective application of a judicial presumption limiting working hours significantly reduced the applicants' previously awarded compensation for overtime, thus infringing their right to property.\"}}",
+ "prompt_tokens": 3866,
+ "completion_tokens": 98,
+ "latency_s": 1.015
+}

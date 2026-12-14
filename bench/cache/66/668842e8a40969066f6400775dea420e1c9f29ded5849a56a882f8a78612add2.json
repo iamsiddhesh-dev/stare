@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicants' right to a fair trial by an independent and impartial tribunal was breached due to the irregularities in the assignment of the trial judge and statements casting doubt on his impartiality.\"}}",
+ "prompt_tokens": 6069,
+ "completion_tokens": 58,
+ "latency_s": 0.922
+}

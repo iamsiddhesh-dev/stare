@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The termination of enforcement proceedings based on a settlement the applicant did not agree to violated his right to a court.\", \"P1-1\": \"The frustration of the final domestic judgment in favor of the applicant interfered with his peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 2452,
+ "completion_tokens": 84,
+ "latency_s": 1.031
+}

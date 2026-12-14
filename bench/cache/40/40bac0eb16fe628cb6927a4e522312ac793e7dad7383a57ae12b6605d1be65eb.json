@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained about inadequate medical care in detention and poor detention conditions, raising issues under Article 3.\",\n    \"8\": \"The applicant complained about the systematic monitoring and opening of his correspondence by the prison authorities, engaging Article 8.\"\n  }\n}",
+ "prompt_tokens": 3613,
+ "completion_tokens": 108,
+ "latency_s": 6.157
+}

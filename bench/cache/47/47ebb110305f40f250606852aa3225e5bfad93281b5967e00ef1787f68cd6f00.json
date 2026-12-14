@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicants were subjected to severe physical violence, sleep, food and water deprivation, and poor detention conditions in solitary confinement, which amounted to torture and inhuman and degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 4136,
+ "completion_tokens": 83,
+ "latency_s": 0.875
+}

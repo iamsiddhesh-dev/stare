@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"10\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"10\": \"The applicants' criminal conviction and imprisonment for chanting slogans and participating in peaceful demonstrations violated their freedom of expression.\",\n    \"11\": \"The domestic court's penalisation of the applicants for participating in public gatherings and press statements violated their freedom of peaceful assembly.\"\n  }\n}",
+ "prompt_tokens": 2972,
+ "completion_tokens": 117,
+ "latency_s": 0.937
+}

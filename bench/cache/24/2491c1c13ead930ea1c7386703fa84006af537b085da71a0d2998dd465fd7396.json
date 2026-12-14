@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"P1-1\": \"The applicants complained about the denial of restitution of their expropriated land and the award of compensation instead, which fell within the scope of protection of property.\"\n  }\n}",
+ "prompt_tokens": 1490,
+ "completion_tokens": 77,
+ "latency_s": 1.0
+}

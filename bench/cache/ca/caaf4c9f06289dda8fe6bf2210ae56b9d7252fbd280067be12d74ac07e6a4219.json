@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\", \"6\"],\n  \"violated\": [\"3\", \"5\", \"6\"],\n  \"rationale\": {\n    \"3\": \"The Court found a violation of Article 3 due to inadequate medical care and conditions of detention concerning the applicant's severe illness.\",\n    \"5\": \"The Court found violations under Article 5 concerning the length of pre-trial detention and lack of proper reasoning in certain detention extension decisions.\",\n    \"6\": \"The Court found a violation of Article 6 regarding the length of the criminal proceedings.\"\n  }\n}",
+ "prompt_tokens": 5384,
+ "completion_tokens": 131,
+ "latency_s": 1.266
+}

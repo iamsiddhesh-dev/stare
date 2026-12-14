@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\"], \"violated\": [\"2\"], \"rationale\": {\"2\": \"The applicant was wounded by gunfire during a prison van transfer due to state agents' actions and the authorities failed to conduct an effective investigation into the use of force and life-threatening circumstances.\", \"3\": \"The applicant complained of inhuman or degrading treatment regarding the circumstances of his injury and subsequent lack of effective investigation, though the core issue of life-threatening force falls under Article 2.\"}}",
+ "prompt_tokens": 2689,
+ "completion_tokens": 103,
+ "latency_s": 1.125
+}

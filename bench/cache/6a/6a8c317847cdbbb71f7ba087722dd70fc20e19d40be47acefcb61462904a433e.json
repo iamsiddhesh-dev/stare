@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant was placed in solitary confinement despite medical contraindications regarding his mental health, leading to a panic attack and self-harm, and the authorities failed to protect him.\"}}",
+ "prompt_tokens": 2967,
+ "completion_tokens": 57,
+ "latency_s": 0.844
+}

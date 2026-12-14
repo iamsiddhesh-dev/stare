@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The Court examined the applicant's complaints concerning ill-treatment in police custody and the adequacy of the investigation into those allegations.\",\n    \"5\": \"The applicant raised issues concerning the lawfulness and length of his pre-trial detention and related procedural safeguards.\",\n    \"6\": \"The applicant complained about the fairness of the criminal proceedings, notably the restriction of access to a lawyer during police custody and the use of statements obtained under duress.\"\n  }\n}",
+ "prompt_tokens": 5615,
+ "completion_tokens": 160,
+ "latency_s": 1.391
+}
