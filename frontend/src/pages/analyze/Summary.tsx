@@ -27,7 +27,7 @@ export function Summary({ summary, cite, sources, onCopyAll, copyAllLabel }: {
   }
 
   return (
-    <div className="wrap summ" style={{ maxWidth: 1320 }}>
+    <div className="wrap summ">
       <section className="summ__card" aria-labelledby="summ-h">
         <div className="summ__h">
           <h2 id="summ-h">Summary</h2>

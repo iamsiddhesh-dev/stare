@@ -1,5 +1,6 @@
-import { lazy, Suspense, useEffect } from 'react'
+import { lazy, Suspense, useEffect, useRef } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { prefersReducedMotion } from './lib/hooks'
 import { Landing } from './pages/Landing'
 
 const Analyze = lazy(() => import('./pages/Analyze'))
@@ -11,10 +12,13 @@ const Packs = lazy(() => import('./pages/Packs'))
 /** Top of the page on a new route; the named section when the address has a hash. */
 function ScrollToTarget() {
   const { pathname, hash, key } = useLocation()
+  const last = useRef(pathname)
   useEffect(() => {
+    const samePage = last.current === pathname
+    last.current = pathname
     if (!hash) {
-      // a new page starts at the top at once; the smooth scroll is for jumps within a page
-      window.scrollTo({ top: 0, behavior: 'instant' })
+      // a new page starts at the top at once; a move within a page is scrolled
+      window.scrollTo({ top: 0, behavior: samePage && !prefersReducedMotion() ? 'smooth' : 'instant' })
       return
     }
     // The page may still be loading its code or data, so look for the target for a moment.

@@ -127,9 +127,6 @@
   .nav a { font-size: 14.5px; font-weight: 500; color: var(--color-ink-2); text-decoration: none; padding: 8px 12px; border-radius: var(--radius-md); }
   .nav a:hover { color: var(--color-ink); background: var(--color-paper-2); }
   .nav a[aria-current] { color: var(--color-ink); }
-  /* The underline marks the open screen of the app; it takes no space, so no text moves. */
-  .nav--app a[aria-current]::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 0; height: 2px; background: var(--color-green); }
-  .nav--app a { position: relative; }
   .head__end { margin-left: auto; display: flex; align-items: center; gap: 8px; }
   .head__end .lift { display: none; }
   @media (min-width: 860px) { .nav { display: flex; position: absolute; left: 50%; transform: translateX(-50%); } .head__end .lift { display: inline-flex; } .menu { display: none; } }
