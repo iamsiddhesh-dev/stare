@@ -1,0 +1,14 @@
+# what the api imports at run time; versions come from uv.lock (see infra/Dockerfile).
+# datasets, pandas, pyarrow, spacy and litellm are left out on purpose: they are build-time only,
+# and neo4j would import pandas if it were installed (about 70 MB of memory).
+fastapi
+fastembed
+neo4j
+numpy
+openai
+pydantic
+python-dotenv
+pyyaml
+scikit-learn
+selfgraph
+uvicorn
