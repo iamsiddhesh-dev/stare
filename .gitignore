@@ -25,3 +25,6 @@ npm-debug.log*
 
 # bench/cache/ is deliberately not ignored: cached llm responses are committed
 bench/cache_debug/
+
+# api state (sqlite, answers cached at run time)
+/var/
