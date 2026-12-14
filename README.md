@@ -4,6 +4,8 @@ From the facts of a matter, Stare finds the legal provisions that apply, reads t
 
 **Live demo:** https://stare-law.onrender.com · **API health:** https://stare-law-api.onrender.com/health · **Benchmark page:** https://stare-law.onrender.com/benchmark
 
+**Videos:** [technical walkthrough (4 min)](https://youtu.be/QQi6wRUt14Y) · [launch video (1 min)](https://youtu.be/LfVGdMiwkt8)
+
 The demo runs on a free server. If it has been asleep, the first request takes about 35 seconds, sometimes longer. Press "Try a sample" on the analyze screen. Please do not paste confidential facts: they go to Gemini's free tier.
 
 ![an analysis of the sample matter: article 5 likely applies, with its path and numbered sources](docs/img/analyze-result.jpg)
