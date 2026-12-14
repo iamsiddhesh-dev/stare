@@ -24,7 +24,7 @@ function citedText(result: AnalyzeResponse, provisions: Provision[]): string {
   const byNumber = new Map(provisions.flatMap((p) => p.sources).map((s) => [s.n, s]))
   const sources = [...byNumber.values()].sort((a, b) => a.n - b.n).map((s) => `[${s.n}] ${s.label}: ${s.text}`)
   const summary = result.summary?.text ? ['Summary', result.summary.text] : []
-  return [`Stare analysis of the matter, facts read on ${day(result.date)} (${packName(result.pack)})`, ...parts, ...summary, 'Sources', ...sources, `LexGLUE numbers: ${CASE_NOTE}`].join('\n\n')
+  return [`Stare analysis of the matter, key date ${day(result.date)} (${packName(result.pack)})`, ...parts, ...summary, 'Sources', ...sources, `LexGLUE numbers: ${CASE_NOTE}`].join('\n\n')
 }
 
 export function Result({ result, reviewFirst, onRerun, onNew }: {
