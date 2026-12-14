@@ -128,7 +128,7 @@ function Hero() {
         <div className="hero__copy">
           <Reveal as="span" className="kicker">
             <span>
-              Courts have flagged AI-invented citations in 2,419 cases.{' '}
+              Courts have flagged AI-invented citations in 2,420 cases.{' '}
               <a href="https://www.damiencharlotin.com/hallucinations/" style={{ color: 'inherit', whiteSpace: 'nowrap' }}>
                 Source, 12 Dec 2026
               </a>

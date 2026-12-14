@@ -45,7 +45,7 @@ Courts and lawyers are being caught with citations nobody checked. In some of th
 - **India, March 2026.** In *Gummadi Usha Rani v. Sure Mallikarjuna Rao* the Supreme Court flagged a trial court that had relied on non-existent judgments. [LiveLaw](https://www.livelaw.in/top-stories/supreme-court-flags-trial-court-citing-ai-generated-fake-judgments-terms-it-misconduct-525097)
 - **United Kingdom, June 2025.** *Ayinde v Haringey* [2025] EWHC 1383 (Admin): fake citations in two matters, with referrals to the regulators. [National Archives](https://caselaw.nationalarchives.gov.uk/ewhc/admin/2025/1383)
 - **United States, June 2023.** *Mata v. Avianca*: six invented cases and a $5,000 sanction. [Justia](https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54)
-- **Scale.** Damien Charlotin's [database](https://www.damiencharlotin.com/hallucinations/) listed 2,419 cases on 12 December 2026.
+- **Scale.** Damien Charlotin's [database](https://www.damiencharlotin.com/hallucinations/) listed 2,420 cases on 12 December 2026.
 
 ## who would pay (a hypothesis to test)
 
