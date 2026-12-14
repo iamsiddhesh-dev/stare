@@ -1,12 +1,15 @@
 import { useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 import { Link } from 'react-router-dom'
 import { api } from '../../api'
 import type { AnalyzeRequest, AnalyzeResponse, Provision, VerifyDecision } from '../../api/types'
 import { Badge, Drawer } from '../../components/ui'
 import { articleName, cx, day } from '../../lib/format'
 import { prefersReducedMotion } from '../../lib/hooks'
-import { Detail, type Decision } from './Detail'
+import { CaseDrawer } from './CaseDrawer'
+import { Detail, type Decision, type DetailHandle } from './Detail'
 import { Evidence } from './Evidence'
+import { Summary } from './Summary'
 import { FACTS_LIMIT, PACKS, headline, packName, shortTitle } from './shared'
 
 const USER = 'A. Novak'
@@ -17,8 +20,11 @@ function citedText(result: AnalyzeResponse, provisions: Provision[]): string {
     const state = p.status === 'likely' ? 'likely applies' : 'needs review'
     return [`${articleName(p.id)}: ${p.title} (${state}, ${p.confidence} support)`, p.answer ?? p.graph?.path ?? ''].join('\n')
   })
-  const sources = provisions.flatMap((p) => p.sources).map((s) => `[${s.n}] ${s.label}: ${s.text}`)
-  return [`Stare analysis of the matter, facts read on ${day(result.date)} (${packName(result.pack)})`, ...parts, 'Sources', ...sources].join('\n\n')
+  // one source can back several provisions: list it once, in citation order
+  const byNumber = new Map(provisions.flatMap((p) => p.sources).map((s) => [s.n, s]))
+  const sources = [...byNumber.values()].sort((a, b) => a.n - b.n).map((s) => `[${s.n}] ${s.label}: ${s.text}`)
+  const summary = result.summary?.text ? ['Summary', result.summary.text] : []
+  return [`Stare analysis of the matter, facts read on ${day(result.date)} (${packName(result.pack)})`, ...parts, ...summary, 'Sources', ...sources].join('\n\n')
 }
 
 export function Result({ result, reviewFirst, onRerun, onNew }: {
@@ -38,6 +44,8 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
   const [saving, setSaving] = useState(false)
   const [problem, setProblem] = useState<string | null>(null)
   const detail = useRef<HTMLElement>(null)
+  const handle = useRef<DetailHandle>(null)
+  const [openCase, setOpenCase] = useState<number | null>(null)
 
   const provision = provisions.find((p) => p.id === selected)
   const outside = out_of_scope.find((p) => p.id === selected)
@@ -48,6 +56,15 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
     if (window.innerWidth < 1000) {
       detail.current?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' })
     }
+  }
+
+  // A number in the summary may belong to another provision: switch to it, then open the source.
+  const jump = (n: number) => {
+    const holds = (p: Provision) => p.sources.some((s) => s.n === n)
+    const target = provision && holds(provision) ? provision : provisions.find(holds)
+    if (!target) return
+    flushSync(() => setSelected(target.id))
+    handle.current?.open(n)
   }
 
   const decide = async (id: string, decision: VerifyDecision, reason: string) => {
@@ -165,7 +182,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
         </aside>
         <article className="detail" ref={detail} role="tabpanel">
           {provision ? (
-            <Detail key={provision.id} provision={provision} date={result.date} decision={decisions[provision.id]} onDecide={(decision, reason) => void decide(provision.id, decision, reason)} />
+            <Detail key={provision.id} ref={handle} provision={provision} date={result.date} decision={decisions[provision.id]} onDecide={(decision, reason) => void decide(provision.id, decision, reason)} onOpenCase={setOpenCase} />
           ) : outside ? (
             <>
               <div className="d-head">
@@ -186,7 +203,25 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
         </article>
       </div>
 
+      {result.summary && (
+        <Summary
+          summary={result.summary}
+          sources={new Set(result.summary.text?.match(/\[\d+\]/g)).size}
+          cite={(n) => (
+            <button type="button" className="cite" aria-label={`Source ${n}`} onClick={() => jump(n)}>
+              {n}
+            </button>
+          )}
+        />
+      )}
+
       <Evidence rows={result.evidence_table} selected={selected} />
+
+      <p className="wrap fine" style={{ maxWidth: 1320 }}>
+        Stare is a research tool, not legal advice. Past cases are from the LexGLUE ECtHR dataset (CC BY 4.0).
+      </p>
+
+      <CaseDrawer number={openCase} onClose={() => setOpenCase(null)} />
 
       <Drawer open={drawer} title="Edit the matter" onClose={() => setDrawer(false)}>
         <form
