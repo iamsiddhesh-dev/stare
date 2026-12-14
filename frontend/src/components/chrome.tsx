@@ -25,7 +25,7 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
   const full = app ? { maxWidth: 'none' } : undefined
 
   return (
-    <header className={cx('head', scrolled && 'is-scrolled')}>
+    <header className={cx('head', scrolled && 'is-scrolled', open && 'is-open')}>
       <button
         className="skip"
         type="button"
@@ -50,7 +50,6 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
               Matters
             </Link>
             <NavLink to="/app/packs">Law packs</NavLink>
-            <NavLink to="/benchmark">Benchmark</NavLink>
           </nav>
         ) : (
           <nav className="nav" aria-label="Main">
@@ -82,7 +81,6 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
             <Link to="/app/analyze">Analyze</Link>
             <Link to="/app">Matters</Link>
             <Link to="/app/packs">Law packs</Link>
-            <Link to="/benchmark">Benchmark</Link>
             <Link to="/">About Stare</Link>
           </>
         ) : (
