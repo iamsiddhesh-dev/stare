@@ -12,7 +12,7 @@
 
 ## check the claims (10 minutes)
 
-- [ ] Open [the hallucination cases database](https://www.damiencharlotin.com/hallucinations/). If the count has moved on from 2,419, keep the figure with its "12 Dec 2026" date, or update both.
+- [ ] Open [the hallucination cases database](https://www.damiencharlotin.com/hallucinations/). If the count has moved on from 2,420, keep the figure with its "12 Dec 2026" date, or update both.
 - [ ] Open each link under "why now" in `docs/launch/gtm.md`.
 - [ ] Check the quote used in the launch video against the Supreme Court order.
 
