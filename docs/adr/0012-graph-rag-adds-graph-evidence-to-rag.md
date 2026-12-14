@@ -23,7 +23,7 @@ does adding the graph to rag help? so the context is rag's context, unchanged, p
   b 83.9 / 70.5, a 63.2 / 51.8; `check` (the block plus one sentence: an article that appears
   in the past cases but is not more common than usual is weak evidence) b 85.3 / 71.4,
   a 72.6 / 60.9; rag on the same ids b 85.2 / 71.2, a 75.9 / 60.4. `check` chosen on b micro
-  and committed (52b1f76) before the 150 held-out ids ran.
+  and committed (1df2aa6) before the 150 held-out ids ran.
 - held-out 150 ids (150 calls): graph_rag b 84.3 / 78.4, a 75.3 / 68.1; rag b 86.4 / 80.7,
   a 75.6 / 69.1. paired: b micro -2.1 [-4.1, -0.2], b macro -2.3, a micro -0.3 (ns).
 - frozen for the test runs: `graph_rag`, variant `check` (bench/config.yaml), as the time box
