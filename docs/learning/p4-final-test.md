@@ -4,10 +4,12 @@
 alternating chunks of 25, logs every attempt, stops by itself when the free quota runs out, and
 resumes from the answer cache. A report script rebuilds `bench/results/test.md` offline.
 
-**The result, plainly.** On the headline (ECtHR-B micro-F1) graph_rag scored 81.0 and rag 80.7.
-The difference is +0.3 with a 95% interval of -1.5 to +2.1: the test cannot tell the two apart.
-On dev graph_rag had trailed by 2.1. Neither number says the graph helps the model's labels; what
-the graph adds is checkable evidence, dated rules and a path for every candidate.
+**The result, plainly.** On the headline (ECtHR-B micro-F1) the model alone scored 82.1,
+graph_rag 81.0 and rag 80.7. No difference is significant: graph_rag minus rag is +0.3 (95%
+interval -1.5 to +2.1) and graph_rag minus the model alone is -1.1 (-3.1 to +1.0). On dev rag had
+led the model alone by 2.4; on test that gain did not appear. So the test gives no evidence that
+either kind of retrieval improves this model's labels. What the graph adds is checkable evidence,
+dated rules and a path for every candidate.
 
 **The concept.** A held-out test set answers one question once. Because the config, the prompts,
 the case ids and the reporting rules were all fixed first, a result you like and a result you
