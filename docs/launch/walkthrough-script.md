@@ -104,5 +104,5 @@ Face and screen, your own voice. These are points to say in your own words, not 
 ## if something goes wrong on camera
 
 - The page says it is waking up: say "free server, it was asleep", pause the recording and resume.
-- "The language model did not answer": the free daily quota may be used up. The sample is answered from cache, so go back to it. Avoid typing new facts in the main take.
+- "The language model did not answer": the free model may be busy or out of requests. The six examples on the Analyze screen are answered from saved answers, so use one of them. Avoid typing new facts in the main take.
 - To shorten to 4 minutes: drop the law pack step and the close of the demo at Article 6.
