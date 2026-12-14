@@ -1,0 +1,44 @@
+# render blueprint: the api with hydradb in one free container, the web app as a free static site.
+# if render gives a service a different address, change STARE_CORS_ORIGINS and VITE_API_URL to match.
+services:
+  - type: web
+    name: stare-law-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./infra/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    buildFilter:
+      paths:
+        - backend/**
+        - core/**
+        - bench/metrics.py
+        - bench/config.yaml
+        - infra/**
+        - pyproject.toml
+        - uv.lock
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false # typed once in the dashboard, never stored in the repository
+      - key: STARE_CORS_ORIGINS
+        value: https://stare-law.onrender.com
+
+  - type: web
+    name: stare-law
+    runtime: static
+    buildCommand: cd frontend && npm ci && npm run build
+    staticPublishPath: frontend/dist
+    buildFilter:
+      paths:
+        - frontend/**
+        - backend/app/data/benchmark.json
+    envVars:
+      - key: VITE_API_URL
+        value: https://stare-law-api.onrender.com
+      - key: NODE_VERSION
+        value: "22.21.1"
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
