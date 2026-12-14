@@ -410,23 +410,26 @@ export interface Score {
   detail: string
   micro: number
   macro: number
+  /** 95% bootstrap intervals. */
+  ci_micro: [number, number]
+  ci_macro: [number, number]
 }
 
+/** `system` minus `against`, paired on the same cases; p is one-sided. */
 export interface Comparison {
-  against: 'rag' | 'llm_only'
+  system: SystemId
+  against: SystemId
   delta_micro: number
-  /** Null when no paired bootstrap was run for this pair: the deltas are score differences. */
-  ci_micro: [number, number] | null
-  p_micro: number | null
+  ci_micro: [number, number]
+  p_micro: number
   delta_macro: number
-  ci_macro: [number, number] | null
-  p_macro: number | null
+  ci_macro: [number, number]
+  p_macro: number
 }
 
 export interface TaskBoard {
   task: Task
   scores: Score[]
-  /** Graph minus the other system, paired on the same cases. */
   comparisons: Comparison[]
 }
 
@@ -477,9 +480,13 @@ export interface AblationStep {
 }
 
 export interface Efficiency {
-  tokens: { graph: number; rag: number }
+  tokens: Record<SystemId, number>
+  /** Measured on development cases. */
   retrieval_p50_s: { graph: number; rag: number }
-  cost_per_1k_usd: { graph: number; rag: number }
+  cost_per_1k_usd: Record<SystemId, number>
+  /** Wall time of the model call alone, on the test cases. */
+  model_p50_s: Record<SystemId, number>
+  model_p95_s: Record<SystemId, number>
   graph_build_usd: number
   graph_rebuild_minutes: number
 }
@@ -498,6 +505,8 @@ export interface BenchmarkResponse {
   test_status: 'pending' | 'done'
   test_cases_planned: number
   boards: TaskBoard[]
+  /** The same three systems on development cases, kept visible next to the test result. */
+  dev: { cases: number; boards: TaskBoard[] }
   explorer: ExplorerCase[]
   asof: AsofTrack
   ablation: {
