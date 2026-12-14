@@ -170,7 +170,7 @@ A free instance sleeps after 15 idle minutes and saved matters then reset to the
 | `frontend/` | the web app (React) |
 | `infra/`, `render.yaml` | containers and deploy |
 | `scripts/`, `tests/` | tooling and tests |
-| `docs/` | decisions (`adr/`), API, packs, learning notes, launch material |
+| `docs/` | decisions (`adr/`), API, graph output, packs |
 
 ## data and licenses
 
