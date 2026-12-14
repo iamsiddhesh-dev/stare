@@ -1,12 +1,12 @@
 /* The brand mark, pixel icons and line icons of the approved design. */
 
-/** An S-shaped path from a facts node to a source node. */
+/** Three steps, climbing to the highlighted one: the facts, the path, the source. */
 export function Brand({ size = 26 }: { size?: number }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 16 16" aria-hidden="true" shapeRendering="crispEdges">
-      <rect width="16" height="16" rx="2.5" fill="#14382B" shapeRendering="geometricPrecision" />
-      <path fill="#F4F1E8" d="M4 3h6v2H4zM4 3h2v6H4zM4 7h8v2H4zM10 7h2v5h-2zM6 10h6v2H6z" />
-      <path fill="#E8F05A" d="M10 2h4v4h-4zM2 9h4v4H2z" />
+    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
+      <rect width="32" height="32" rx="5" fill="#14382B" />
+      <path fill="#F4F1E8" d="M9 14h14v4H9zM6 22h14v4H6z" />
+      <path fill="#E8F05A" d="M12 6h14v4H12z" />
     </svg>
   )
 }
