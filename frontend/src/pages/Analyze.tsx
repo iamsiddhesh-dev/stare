@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useLocation, useSearchParams } from 'react-router-dom'
 import { api, ApiError, isMock } from '../api'
-import { SAMPLE_DATE, SAMPLE_FACTS } from '../api/sample'
+import { EXAMPLES, SAMPLE_DATE, SAMPLE_FACTS } from '../api/sample'
 import type { AnalyzeRequest, AnalyzeResponse, PackId } from '../api/types'
 import { PixelIcon } from '../components/art'
 import { Header } from '../components/chrome'
 import { clock, cx, day } from '../lib/format'
-import { useTitle } from '../lib/hooks'
+import { prefersReducedMotion, useTitle } from '../lib/hooks'
 import { PackNotice } from './analyze/PackNotice'
 import { Result } from './analyze/Result'
 import { EMPTY_REQUEST, FACTS_LIMIT, KEY_DATE_HINT, MIN_KEY_DATE, PACKS, packName } from './analyze/shared'
@@ -250,16 +250,21 @@ function Compose({ draft, onChange, onSubmit }: {
           </p>
         </form>
         <div className="samples">
-          <span>No matter to hand?</span>
-          <button
-            type="button"
-            onClick={() => {
-              onChange({ facts: SAMPLE_FACTS, date: SAMPLE_DATE, pack: 'echr' })
-              facts.current?.focus()
-            }}
-          >
-            Try a sample: journalist detained without review
-          </button>
+          <span>Try an example:</span>
+          {EXAMPLES.map((example) => (
+            <button
+              key={example.label}
+              type="button"
+              aria-pressed={draft.facts === example.facts}
+              onClick={() => {
+                onChange({ facts: example.facts, date: example.date, pack: 'echr' })
+                // show the filled form, without opening a phone's keyboard over it
+                facts.current?.form?.scrollIntoView({ behavior: prefersReducedMotion() ? 'instant' : 'smooth', block: 'nearest' })
+              }}
+            >
+              {example.label}
+            </button>
+          ))}
         </div>
         <div className="helps">
           <div className="help">
