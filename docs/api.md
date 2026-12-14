@@ -217,7 +217,8 @@ or test results, and `test_status` stays `pending` until the frozen test cases h
 `ablation.held_out_delta_micro` is the graph's lead over nearest-case voting on the development
 cases that were **not** used to choose its settings; the page shows it next to the all-cases figure.
 
-The backend serves `backend/app/data/benchmark.json`, which the mock imports too. It holds the
+`backend/app/data/benchmark.json` is what this endpoint serves. The web app imports the same file
+at build time, so its public pages never wait for a sleeping server. It holds the
 development results as of 13 December 2026, where the `graph` system id means the frozen
 `graph_rag`. When the test results land, edit that file: the pages follow without code changes,
 except the three example cases and their written verdicts, which are part of the file too.
