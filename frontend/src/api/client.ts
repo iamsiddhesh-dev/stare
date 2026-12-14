@@ -1,3 +1,4 @@
+import benchmark from '../../../backend/app/data/benchmark.json'
 import type {
   AnalyzeRequest,
   AnalyzeResponse,
@@ -89,7 +90,8 @@ export function httpApi(base: string): Api {
     updateMatter: (id, patch) => send('PATCH', `/matters/${enc(id)}`, patch),
     addNote: (id, note) => send('POST', `/matters/${enc(id)}/notes`, note),
     lawWatch: (id) => call(`/matters/${enc(id)}/law-watch`),
-    benchmark: () => call('/benchmark'),
+    // Read from the build, so the public pages never wait for a sleeping server.
+    benchmark: () => Promise.resolve(benchmark as BenchmarkResponse),
     getCase: (number) => call(`/cases/${number}`),
     indiaPack: () => call('/packs/in-bns'),
   }
