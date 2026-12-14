@@ -115,7 +115,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
   return (
     <section className="v" aria-label="Result">
       <div className="mbar">
-        <div className="wrap mbar__in" style={{ maxWidth: 'none' }}>
+        <div className="wrap mbar__in">
           <div className="mbar__facts">
             <b>Facts</b>
             <span>{result.facts}</span>
@@ -133,7 +133,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
         </div>
       </div>
 
-      <div className="wrap res" style={{ maxWidth: 1320 }}>
+      <div className="wrap res">
         <aside className="res__side" aria-label="Provisions">
           <h1>{unlike ? 'These facts resemble no past case.' : nothing ? 'No complaint found in these facts.' : headline(kept)}</h1>
           {(unlike || nothing) && (
@@ -239,7 +239,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
 
       <Evidence rows={result.evidence_table} selected={selected} />
 
-      <p className="wrap fine" style={{ maxWidth: 1320 }}>
+      <p className="wrap fine">
         Stare is a research tool, not legal advice. Past cases are from the LexGLUE ECtHR dataset (CC BY 4.0).
       </p>
 

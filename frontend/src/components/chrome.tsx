@@ -6,7 +6,7 @@ import { Brand, CloseIcon, MenuIcon } from './art'
 
 export const REPO_URL = 'https://github.com/iamsiddhesh-dev/stare'
 
-/** `site` heads the public pages, `app` the signed-in screens (which run full width). */
+/** `site` heads the public pages, `app` the signed-in screens. Both look and behave alike. */
 export function Header({ variant }: { variant: 'site' | 'app' }) {
   const location = useLocation()
   const here = location.pathname + location.hash
@@ -22,7 +22,6 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
   }, [])
 
   const app = variant === 'app'
-  const full = app ? { maxWidth: 'none' } : undefined
 
   return (
     <header className={cx('head', scrolled && 'is-scrolled', open && 'is-open')}>
@@ -38,13 +37,13 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
       >
         Skip to content
       </button>
-      <div className="wrap head__in" style={full}>
+      <div className="wrap head__in">
         <Link className="brand" to="/" aria-label="Stare, home">
           <Brand />
           <b>Stare</b>
         </Link>
         {app ? (
-          <nav className="nav nav--app" aria-label="App">
+          <nav className="nav" aria-label="App">
             <NavLink to="/app/analyze">Analyze</NavLink>
             <Link to="/app" aria-current={/^\/app(\/matters|\/?$)/.test(location.pathname) ? 'page' : undefined}>
               Matters
@@ -75,7 +74,8 @@ export function Header({ variant }: { variant: 'site' | 'app' }) {
           </button>
         </div>
       </div>
-      <nav className={cx('wrap sheet', open && 'is-open')} style={full} aria-label="Menu">
+      {/* any choice closes the menu, also the page that is already open */}
+      <nav className={cx('wrap sheet', open && 'is-open')} aria-label="Menu" onClick={(e) => (e.target as Element).closest('a') && setOpenAt(null)}>
         {app ? (
           <>
             <Link to="/app/analyze">Analyze</Link>

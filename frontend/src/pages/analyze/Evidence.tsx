@@ -11,7 +11,7 @@ export function Evidence({ rows, selected }: { rows: EvidenceRow[]; selected: st
   const seeds = rows[0].seeds
 
   return (
-    <div className="wrap ev" style={{ maxWidth: 1320 }}>
+    <div className="wrap ev">
       <div className="ev__h">
         <div>
           <h2 id="ev-h">Evidence across all {rows.length} articles</h2>
