@@ -3,12 +3,16 @@ import type { HiddenCitation } from '../../api/types'
 import { PixelIcon } from '../../components/art'
 import { cx } from '../../lib/format'
 
+// `[3]`, and `[6, 9]` when the model puts two sources in one pair of brackets
+const MARKER = /(\[\s*\d+(?:\s*,\s*\d+)*\s*\])/
+
 /** Text with its `[n]` markers turned into citation buttons. */
 export function Cited({ text, cite }: { text: string; cite: (n: number) => ReactNode }) {
-  return text.split(/(\[\d+\])/).map((part, i) => {
-    const marker = /^\[(\d+)\]$/.exec(part)
-    return <Fragment key={i}>{marker ? cite(Number(marker[1])) : part}</Fragment>
-  })
+  return text.split(MARKER).map((part, i) => (
+    <Fragment key={i}>
+      {MARKER.test(part) ? part.match(/\d+/g)!.map((n) => <Fragment key={n}>{cite(Number(n))}</Fragment>) : part}
+    </Fragment>
+  ))
 }
 
 /** The citation guarantee: what was verified, and what was taken out because it did not resolve. */
