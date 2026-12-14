@@ -291,6 +291,7 @@ function InForceSection({ inForce, date }: { inForce: InForce; date: string }) {
           </div>
         )
       })}
+      {inForce.rules.length > 0 && <p className="small">{inForce.notes}</p>}
     </section>
   )
 }

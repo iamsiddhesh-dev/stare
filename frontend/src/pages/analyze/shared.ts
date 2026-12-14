@@ -2,6 +2,12 @@ import type { AnalyzeRequest, PackId, Provision } from '../../api/types'
 
 export const FACTS_LIMIT = 16_000
 
+export const KEY_DATE_HINT =
+  'The date that decides which version of the law applies, e.g. the offence date (India) or the date of the final domestic decision (ECHR filing limit). Not the hearing date.'
+
+/** Past cases are numbers in a public benchmark, so they have no name to show. */
+export const CASE_NOTE = 'Anonymised benchmark case; production links to HUDOC.'
+
 export const EMPTY_REQUEST: AnalyzeRequest = { facts: '', date: '', pack: 'echr' }
 
 export const PACKS: { value: PackId; label: string; short: string }[] = [

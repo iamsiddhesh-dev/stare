@@ -10,7 +10,7 @@ import { CaseDrawer } from './CaseDrawer'
 import { Detail, type Decision, type DetailHandle } from './Detail'
 import { Evidence } from './Evidence'
 import { Summary } from './Summary'
-import { FACTS_LIMIT, PACKS, headline, packName, shortTitle } from './shared'
+import { CASE_NOTE, FACTS_LIMIT, KEY_DATE_HINT, PACKS, headline, packName, shortTitle } from './shared'
 
 const USER = 'A. Novak'
 
@@ -24,7 +24,7 @@ function citedText(result: AnalyzeResponse, provisions: Provision[]): string {
   const byNumber = new Map(provisions.flatMap((p) => p.sources).map((s) => [s.n, s]))
   const sources = [...byNumber.values()].sort((a, b) => a.n - b.n).map((s) => `[${s.n}] ${s.label}: ${s.text}`)
   const summary = result.summary?.text ? ['Summary', result.summary.text] : []
-  return [`Stare analysis of the matter, facts read on ${day(result.date)} (${packName(result.pack)})`, ...parts, ...summary, 'Sources', ...sources].join('\n\n')
+  return [`Stare analysis of the matter, facts read on ${day(result.date)} (${packName(result.pack)})`, ...parts, ...summary, 'Sources', ...sources, `LexGLUE numbers: ${CASE_NOTE}`].join('\n\n')
 }
 
 export function Result({ result, reviewFirst, onRerun, onNew }: {
@@ -237,9 +237,9 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
             <textarea className="textarea" id="d-facts" required maxLength={FACTS_LIMIT} value={edit.facts} onChange={(e) => setEdit({ ...edit, facts: e.target.value })} />
           </div>
           <div className="field">
-            <label htmlFor="d-date">Relevant date</label>
+            <label htmlFor="d-date">Key date</label>
             <input className="input" id="d-date" type="date" required value={edit.date} onChange={(e) => setEdit({ ...edit, date: e.target.value })} />
-            <span className="hint">The law is read as it stood on this day.</span>
+            <span className="hint">{KEY_DATE_HINT}</span>
           </div>
           <div className="field">
             <label htmlFor="d-pack">Law pack</label>

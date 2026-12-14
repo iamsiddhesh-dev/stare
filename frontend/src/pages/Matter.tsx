@@ -72,7 +72,7 @@ function Page({ matter, watch, watchFailed, onChange }: {
 
       <dl className="meta">
         <div><dt>Forum</dt><dd>{matter.forum}</dd></div>
-        <div><dt>Relevant date</dt><dd>{paddedDay(matter.relevant_date)}</dd></div>
+        <div><dt>Key date</dt><dd>{paddedDay(matter.relevant_date)}</dd></div>
         <div><dt>Opened</dt><dd>{paddedDay(matter.opened)}</dd></div>
         <div><dt>Assignee</dt><dd>{matter.assignee}</dd></div>
         <div><dt>Status</dt><dd>{matter.status}</dd></div>

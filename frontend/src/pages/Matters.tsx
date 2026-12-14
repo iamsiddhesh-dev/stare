@@ -117,7 +117,7 @@ function List({ matters, stats }: { matters: MatterSummary[]; stats: MatterStats
             <tr>
               <th scope="col" style={{ width: '26%' }}>Matter</th>
               <th scope="col" style={{ width: '8%' }}>Forum</th>
-              <th scope="col" style={{ width: '11%' }}>Relevant date</th>
+              <th scope="col" style={{ width: '11%' }}>Key date</th>
               <th scope="col" style={{ width: '11%' }}>Opened</th>
               <th scope="col" style={{ width: '9%' }}>Assignee</th>
               <th scope="col" style={{ width: '14%' }}>Status</th>
@@ -136,7 +136,7 @@ function List({ matters, stats }: { matters: MatterSummary[]; stats: MatterStats
                   {m.pack !== 'echr' && <span className="badge badge--muted" style={{ marginLeft: 6 }}>Preview pack</span>}
                 </th>
                 <td data-l="Forum">{m.forum}</td>
-                <td data-l="Relevant date" className="d">{paddedDay(m.relevant_date)}</td>
+                <td data-l="Key date" className="d">{paddedDay(m.relevant_date)}</td>
                 <td data-l="Opened" className="d">{paddedDay(m.opened)}</td>
                 <td data-l="Assignee">{m.assignee}</td>
                 <td data-l="Status">

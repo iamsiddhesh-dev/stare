@@ -2,6 +2,7 @@ import { api } from '../../api'
 import { Drawer, LoadError, Loading } from '../../components/ui'
 import { articleName } from '../../lib/format'
 import { useAsync } from '../../lib/hooks'
+import { CASE_NOTE } from './shared'
 
 /** The full facts of one past case, so a citation can be read in place. */
 export function CaseDrawer({ number, onClose }: { number: number | null; onClose: () => void }) {
@@ -21,6 +22,7 @@ function CaseBody({ number }: { number: number }) {
       {!data && !error && <Loading what="the case" />}
       {data && (
         <>
+          <p className="small">{CASE_NOTE}</p>
           <p className="small">
             Alleged: {list(data.alleged)}. Violation found: {list(data.violated)}.
           </p>
@@ -29,7 +31,7 @@ function CaseBody({ number }: { number: number }) {
               {paragraph}
             </p>
           ))}
-          <p className="small">{data.source}. The dataset carries no case names.</p>
+          <p className="small">{data.source}.</p>
         </>
       )}
     </div>
