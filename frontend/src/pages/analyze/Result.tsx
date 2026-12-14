@@ -228,7 +228,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
           summary={result.summary}
           onCopyAll={() => void copy()}
           copyAllLabel={copied ?? 'Copy with citations'}
-          sources={new Set(result.summary.text?.match(/\[\d+\]/g)).size}
+          sources={new Set(result.summary.text?.match(/\[[\d,\s]+\]/g)?.join().match(/\d+/g)).size}
           cite={(n) => (
             <button type="button" className="cite" aria-label={`Source ${n}`} onClick={() => jump(n)}>
               {n}
