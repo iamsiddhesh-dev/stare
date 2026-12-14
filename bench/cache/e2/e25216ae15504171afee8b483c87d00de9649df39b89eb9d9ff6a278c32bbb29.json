@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\"],\n  \"violated\": [],\n  \"rationale\": {\n    \"3\": \"The applicant alleged that his expulsion to Morocco would expose him to a risk of torture and ill-treatment due to being branded a terrorist by the Swedish Security Service.\"\n  }\n}",
+ "prompt_tokens": 3450,
+ "completion_tokens": 67,
+ "latency_s": 0.938
+}

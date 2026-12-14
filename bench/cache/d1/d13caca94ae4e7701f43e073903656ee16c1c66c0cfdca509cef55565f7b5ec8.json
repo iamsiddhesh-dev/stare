@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"5\": \"The applicants were subjected to involuntary confinement and placement in psychiatric facilities without adequate procedural guarantees or prompt judicial review.\",\n    \"6\": \"The incapacitation proceedings were conducted in the applicants' absence, severely impairing their right to a fair hearing and access to court.\",\n    \"8\": \"The automatic deprivation of full legal capacity and confinement interfered disproportionately with the applicants' private life.\"\n  }\n}",
+ "prompt_tokens": 4289,
+ "completion_tokens": 147,
+ "latency_s": 1.375
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"5\", \"10\", \"11\"],\n  \"violated\": [\"5\", \"10\"],\n  \"rationale\": {\n    \"5\": \"The applicant was subjected to arbitrary house arrest and severe restrictions on liberty without sufficient justification, violating his right to liberty.\",\n    \"10\": \"The house arrest conditions included a sweeping prohibition on communication, internet use, and making public statements, violating his freedom of expression.\",\n    \"11\": \"The applicant complained that various restrictions and his arrests interfered with his freedom of peaceful assembly.\"\n  }\n}",
+ "prompt_tokens": 4376,
+ "completion_tokens": 128,
+ "latency_s": 1.594
+}

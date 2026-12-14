@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"14\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"14\"\n  ],\n  \"rationale\": {\n    \"2\": \"The state failed to adequately protect the lives of the applicants' family members and investigate potential racial motives behind a lethal shooting by a police officer.\",\n    \"14\": \"The authorities failed to investigate whether the racially motivated attack against the Roma applicants constituted discrimination and a hate crime.\"\n  }\n}",
+ "prompt_tokens": 5125,
+ "completion_tokens": 117,
+ "latency_s": 1.64
+}

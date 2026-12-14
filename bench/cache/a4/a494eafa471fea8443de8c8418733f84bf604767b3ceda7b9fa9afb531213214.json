@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The non-enforcement of the final judicial writ of execution issued in the applicant's favour against a state authority violated his right to a fair trial.\", \"P1-1\": \"The failure of the state authorities to pay the debt owed to the applicant under a final judicial decision amounted to an interference with his peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 3366,
+ "completion_tokens": 103,
+ "latency_s": 0.922
+}

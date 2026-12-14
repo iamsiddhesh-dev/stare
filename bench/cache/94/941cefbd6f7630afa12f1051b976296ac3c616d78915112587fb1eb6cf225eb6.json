@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant was subjected to an unrecorded and unjustified administrative detention and transfer between police stations without lawful basis.\"}}",
+ "prompt_tokens": 3229,
+ "completion_tokens": 44,
+ "latency_s": 0.891
+}

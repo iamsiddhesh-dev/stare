@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"10\"], \"violated\": [\"8\", \"10\"], \"rationale\": {\"8\": \"The severe and unmitigated noise and chemical nuisance from the printing company operating in close proximity to the applicant's home violated his right to respect for his home and private life.\", \"10\": \"The applicant's criminal conviction and fine for defamation, resulting from his public protests and complaints about the printing company's unlawful operation, constituted an unjustified interference with his freedom of expression.\"}}",
+ "prompt_tokens": 4883,
+ "completion_tokens": 109,
+ "latency_s": 1.125
+}

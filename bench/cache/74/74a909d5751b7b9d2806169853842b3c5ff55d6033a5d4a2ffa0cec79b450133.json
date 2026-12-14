@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant's right to the presumption of innocence under Article 6 § 2 was violated because the disciplinary authorities and administrative courts made statements implying his criminal guilt despite his subsequent acquittal of the same criminal charges.\"\n  }\n}",
+ "prompt_tokens": 3783,
+ "completion_tokens": 91,
+ "latency_s": 2.39
+}

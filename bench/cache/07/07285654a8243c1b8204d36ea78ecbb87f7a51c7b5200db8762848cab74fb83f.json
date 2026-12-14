@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"6\"], \"violated\": [\"2\"], \"rationale\": {\"2\": \"The applicant's relative was killed during military operations and the State failed to conduct an effective investigation into the death.\", \"6\": \"The civil proceedings concerning compensation for the death were unduly delayed or raised fairness issues, though the core complaint centers on Article 2.\"}}",
+ "prompt_tokens": 3495,
+ "completion_tokens": 79,
+ "latency_s": 0.859
+}

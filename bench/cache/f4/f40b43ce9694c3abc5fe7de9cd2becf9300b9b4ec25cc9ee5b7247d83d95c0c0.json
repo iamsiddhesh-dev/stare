@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"8\",\n    \"14\"\n  ],\n  \"rationale\": {\n    \"6\": \"The length and fairness of the administrative proceedings concerning her employment dispute raised issues under Article 6.\",\n    \"8\": \"The refusal to appoint the applicant to a public post based on gender requirements affected her private life and professional sphere.\",\n    \"14\": \"The requirement of military service, which excluded women from the post, amounted to discrimination based on sex in the enjoyment of her Convention rights.\"\n  }\n}",
+ "prompt_tokens": 2264,
+ "completion_tokens": 152,
+ "latency_s": 1.219
+}

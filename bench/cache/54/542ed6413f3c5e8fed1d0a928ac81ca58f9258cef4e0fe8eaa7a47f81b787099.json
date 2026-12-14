@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"14\"], \"violated\": [\"8\", \"14\"], \"rationale\": {\"8\": \"The exclusion order and refusal of a residence permit on account of the applicant's HIV status amounted to an interference with his private and family life.\", \"14\": \"The applicant suffered unjustified discrimination on the ground of his health status (HIV-positive) in the enjoyment of his right to private and family life.\"}}",
+ "prompt_tokens": 1688,
+ "completion_tokens": 94,
+ "latency_s": 1.032
+}

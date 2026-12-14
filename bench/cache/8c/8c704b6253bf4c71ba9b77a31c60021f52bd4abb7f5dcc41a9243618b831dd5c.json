@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained that his deportation to Syria would expose him to a risk of ill-treatment.\",\n    \"5\": \"The applicant challenged the lawfulness and procedural safeguards of his prolonged immigration detention pending deportation.\",\n    \"8\": \"The applicant complained about the interference with his private and family life resulting from deportation proceedings and detention.\"\n  }\n}",
+ "prompt_tokens": 5634,
+ "completion_tokens": 126,
+ "latency_s": 1.047
+}

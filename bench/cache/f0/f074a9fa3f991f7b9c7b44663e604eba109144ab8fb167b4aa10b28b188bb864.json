@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [], \"rationale\": {\"3\": \"The applicant complained about the risk of torture or inhuman treatment upon extradition to Iran, but the Court found no substantial grounds for believing he faced a real risk.\", \"5\": \"The applicant's detention in the context of extradition proceedings was lawful and complied with domestic procedure.\"}}",
+ "prompt_tokens": 3570,
+ "completion_tokens": 78,
+ "latency_s": 0.985
+}

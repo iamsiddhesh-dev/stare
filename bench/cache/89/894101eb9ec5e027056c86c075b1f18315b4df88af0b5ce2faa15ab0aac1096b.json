@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\"], \"violated\": [\"2\", \"3\", \"5\"], \"rationale\": {\"2\": \"The case involves the unlawful killing of the applicants' relatives by state agents and the failure of the authorities to conduct an effective investigation into the deaths.\", \"3\": \"The suffering caused to the families by the loss of their relatives and the authorities' response amounts to inhuman and degrading treatment.\", \"5\": \"The arbitrary detention of the applicant's son prior to his killing violated his right to liberty and security.\"}}",
+ "prompt_tokens": 5429,
+ "completion_tokens": 117,
+ "latency_s": 1.609
+}

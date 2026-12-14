@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicants complained about the conditions of their detention in the guarded centre, but the Court found them to be adequate and respectful of human dignity.\",\n    \"5\": \"The Court examined the lawfulness and justification of the applicants' administrative detention pending expulsion and found certain periods lacking sufficient justification, particularly regarding the minor children.\",\n    \"8\": \"The applicants alleged that their detention violated their right to respect for family life, but the Court addressed the core of the issue under Article 5.\"\n  }\n}",
+ "prompt_tokens": 4149,
+ "completion_tokens": 158,
+ "latency_s": 1.218
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The forcible transfer of the applicants to Turkey exposed them to a risk of ill-treatment in violation of Article 3.\",\n    \"5\": \"The applicants' arrest, detention, and extrajudicial removal amounted to an arbitrary deprivation of liberty without judicial review.\",\n    \"8\": \"The expulsion and separation of the applicants from their families in Moldova infringed their right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 3940,
+ "completion_tokens": 148,
+ "latency_s": 1.187
+}

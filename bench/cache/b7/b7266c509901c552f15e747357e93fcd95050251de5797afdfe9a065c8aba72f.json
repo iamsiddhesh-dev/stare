@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicants complained about the lack of an independent and impartial tribunal and procedural unfairness regarding the assignment of the trial judge and his public statements.\"\n  }\n}",
+ "prompt_tokens": 5784,
+ "completion_tokens": 77,
+ "latency_s": 1.0
+}

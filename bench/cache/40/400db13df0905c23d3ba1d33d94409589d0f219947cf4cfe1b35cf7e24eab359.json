@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant was subjected to severe overcrowding, poor hygiene, and inadequate material conditions of detention at Kremikovtsi Prison Hostel amounting to degrading treatment.\"}}",
+ "prompt_tokens": 2757,
+ "completion_tokens": 51,
+ "latency_s": 0.89
+}

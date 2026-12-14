@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"10\"\n  ],\n  \"violated\": [\n    \"10\"\n  ],\n  \"rationale\": {\n    \"8\": \"The applicant complained about the search of his home in connection with criminal proceedings.\",\n    \"10\": \"The applicant complained that his criminal conviction and sentence for posting comments on the internet violated his freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 5013,
+ "completion_tokens": 99,
+ "latency_s": 1.063
+}

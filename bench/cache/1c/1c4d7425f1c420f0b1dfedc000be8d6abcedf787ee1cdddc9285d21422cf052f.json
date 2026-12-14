@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's husband suffered fatal injuries while in police custody, and the State failed to provide a convincing explanation for his death or conduct an effective investigation.\",\n    \"3\": \"The applicant's husband was subjected to ill-treatment or police pressure leading to life-threatening asphyxia while in police custody, and the authorities failed to properly investigate.\",\n    \"5\": \"The applicant's husband was taken to the police station and detained without proper legal grounds or recording of his deprivation of liberty.\"\n  }\n}",
+ "prompt_tokens": 4133,
+ "completion_tokens": 171,
+ "latency_s": 1.813
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The criminal proceedings against the applicant, particularly regarding the use of evidence obtained from a disputed search and issues with witness testimony, lacked overall fairness.\",\n    \"8\": \"The unauthorized personal search and subsequent legalisation procedure interfered with the applicant's right to respect for his private life not in accordance with the law.\"\n  }\n}",
+ "prompt_tokens": 5349,
+ "completion_tokens": 122,
+ "latency_s": 1.375
+}

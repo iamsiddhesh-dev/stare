@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [], \"rationale\": {\"6\": \"The length of the civil proceedings and the overall fairness were examined, but no violation of Article 6 was found.\"}}",
+ "prompt_tokens": 3225,
+ "completion_tokens": 44,
+ "latency_s": 0.906
+}

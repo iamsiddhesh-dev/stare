@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\"], \"violated\": [\"8\"], \"rationale\": {\"6\": \"The applicant complained about the fairness of the criminal proceedings and the use of unlawfully obtained evidence.\", \"8\": \"The covert interception of the applicant's telephone and postal communications and audio surveillance of his office interfered with his right to respect for his private life and correspondence without sufficient legal safeguards.\"}}",
+ "prompt_tokens": 2685,
+ "completion_tokens": 83,
+ "latency_s": 0.875
+}

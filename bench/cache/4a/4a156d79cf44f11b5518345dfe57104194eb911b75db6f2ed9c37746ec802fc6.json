@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"6\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to severe overcrowding and poor conditions during his detention in several remand prisons and during prison transport.\",\n    \"6\": \"The applicant's criminal trials involved the use of covert recordings where he was unable to effectively challenge their lawfulness or access the judicial authorizations.\",\n    \"8\": \"The interception of the applicant's telephone communications and the lack of effective safeguards or access to judicial authorizations interfered with his right to respect for private life and correspondence.\"\n  }\n}",
+ "prompt_tokens": 3218,
+ "completion_tokens": 163,
+ "latency_s": 1.422
+}

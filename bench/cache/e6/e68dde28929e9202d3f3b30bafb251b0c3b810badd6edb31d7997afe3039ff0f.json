@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"6\"], \"violated\": [\"2\", \"3\", \"6\"], \"rationale\": {\"2\": \"The applicants or their close relatives were killed or injured by gunfire during the 1989 anti-communist demonstrations, and the state failed to conduct an effective investigation.\", \"3\": \"The use of lethal force and excessive violence by state agents during the crackdown raised issues under Article 3 as well as the lack of an effective investigation into ill-treatment.\", \"6\": \"The criminal proceedings concerning the events of December 1989 suffered from excessive length and lack of effectiveness, breaching the reasonable time requirement and fairness of proceedings.\"}}",
+ "prompt_tokens": 2223,
+ "completion_tokens": 144,
+ "latency_s": 1.375
+}

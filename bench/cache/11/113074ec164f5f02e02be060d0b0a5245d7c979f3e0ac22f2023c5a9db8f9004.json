@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"3\": \"The Court examined the conditions of detention at Nicosia Central Prisons but found no violation of Article 3 given the available personal space and access to facilities.\"\n  }\n}",
+ "prompt_tokens": 3520,
+ "completion_tokens": 71,
+ "latency_s": 0.875
+}

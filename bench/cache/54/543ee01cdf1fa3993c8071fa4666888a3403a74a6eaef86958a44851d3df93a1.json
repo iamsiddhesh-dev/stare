@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"5\": \"The applicant complained about his detention pending extradition and related deprivations of liberty, but the Court found no violation.\",\n    \"6\": \"The applicant complained about the fairness of the criminal proceedings against him in France, but the Court found no violation of the right to a fair trial.\"\n  }\n}",
+ "prompt_tokens": 5905,
+ "completion_tokens": 104,
+ "latency_s": 0.985
+}

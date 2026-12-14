@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the lack of judicial review regarding the lawfulness of searches and seizures and the reasonable suspicion against him.\",\n    \"8\": \"The search and seizure of the applicant's lawyer's office and data carriers interfered with his right to respect for his home and correspondence, and certain procedures lacked adequate safeguards.\"\n  }\n}",
+ "prompt_tokens": 5349,
+ "completion_tokens": 119,
+ "latency_s": 1.781
+}

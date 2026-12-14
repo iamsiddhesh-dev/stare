@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"11\"\n  ],\n  \"violated\": [\n    \"11\"\n  ],\n  \"rationale\": {\n    \"11\": \"The banning of the applicant's peaceful rallies interfered with his freedom of assembly without sufficient justification.\"\n  }\n}",
+ "prompt_tokens": 2668,
+ "completion_tokens": 71,
+ "latency_s": 1.172
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"10\": \"The domestic courts' civil injunction against the applicant's anti-abortion campaign targeting a specific doctor interfered with his freedom of expression, but this interference was considered necessary and proportionate.\"\n  }\n}",
+ "prompt_tokens": 2455,
+ "completion_tokens": 78,
+ "latency_s": 1.094
+}

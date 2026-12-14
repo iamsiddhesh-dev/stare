@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"10\": \"The interference with the applicant's freedom of expression by domestic courts issuing injunctions against him was considered necessary in a democratic society to protect the rights and reputation of the doctor.\"\n  }\n}",
+ "prompt_tokens": 3904,
+ "completion_tokens": 78,
+ "latency_s": 1.032
+}

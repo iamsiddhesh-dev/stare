@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The domestic courts failed to address the applicant's arguable entrapment plea and did not provide sufficient guarantees against police incitement.\"}}",
+ "prompt_tokens": 5186,
+ "completion_tokens": 49,
+ "latency_s": 1.375
+}

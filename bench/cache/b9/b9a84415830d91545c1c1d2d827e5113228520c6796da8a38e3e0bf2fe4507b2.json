@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant complained about the length and justification of his pre-trial detention.\", \"6\": \"The applicant complained about the unfairness of the criminal proceedings due to the reading out of pre-trial statements of absent witnesses without the opportunity to examine them.\"}}",
+ "prompt_tokens": 3048,
+ "completion_tokens": 79,
+ "latency_s": 0.907
+}

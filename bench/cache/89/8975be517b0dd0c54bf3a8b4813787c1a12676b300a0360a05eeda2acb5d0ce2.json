@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The case concerns the inadequacy of medical care in detention, specifically the prison administration's refusal to allow the applicant to use a CPAP device for his sleep apnoea as prescribed by doctors.\"}}",
+ "prompt_tokens": 2798,
+ "completion_tokens": 62,
+ "latency_s": 1.016
+}

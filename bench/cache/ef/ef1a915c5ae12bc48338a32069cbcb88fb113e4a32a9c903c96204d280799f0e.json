@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The domestic court failed to hold a public hearing, address crucial arguments, or provide adequate reasoning for its decision.\",\n    \"P1-1\": \"The applicant institute complained about the refusal of state funding for its research project, but this did not amount to an interference with an existing possession protected by Article 1 of Protocol No. 1.\"\n  }\n}",
+ "prompt_tokens": 2018,
+ "completion_tokens": 127,
+ "latency_s": 1.391
+}

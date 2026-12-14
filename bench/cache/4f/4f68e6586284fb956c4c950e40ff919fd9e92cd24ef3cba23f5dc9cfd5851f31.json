@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The applicant was kept in detention on remand without a speedy review of its lawfulness.\", \"6\": \"The criminal proceedings against the applicant lasted longer than a reasonable time.\"}}",
+ "prompt_tokens": 2057,
+ "completion_tokens": 63,
+ "latency_s": 1.469
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The strict statutory limitation period preventing the applicant from contesting his paternity despite DNA evidence violated his right to respect for private life.\"}}",
+ "prompt_tokens": 2045,
+ "completion_tokens": 47,
+ "latency_s": 0.813
+}

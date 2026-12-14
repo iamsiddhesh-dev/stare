@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The complaint concerning inhuman and degrading treatment as a result of the planned exhumation of relatives' remains did not reach the threshold of severity required under Article 3.\",\n    \"8\": \"The ordering of compulsory exhumations of the applicants' relatives without providing effective judicial review constituted an interference with their right to respect for private life and family life.\"\n  }\n}",
+ "prompt_tokens": 5191,
+ "completion_tokens": 125,
+ "latency_s": 1.094
+}

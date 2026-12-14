@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"8\"], \"violated\": [\"3\", \"8\"], \"rationale\": {\"3\": \"Leaving a fourteen-year-old child alone and unattended without means or care following her parents' sudden arrest amounted to degrading treatment.\", \"8\": \"The authorities failed to take adequate care measures for the minor child upon her parents' arrest, interfering with her private and family life.\"}}",
+ "prompt_tokens": 4014,
+ "completion_tokens": 85,
+ "latency_s": 1.313
+}

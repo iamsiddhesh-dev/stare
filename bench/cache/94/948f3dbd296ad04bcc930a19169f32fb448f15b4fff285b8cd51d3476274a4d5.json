@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"2\": \"The applicant complained under Article 2 about the death of his brother in police detention and the adequacy of the subsequent investigation, but the Court found no responsibility of the State for the death and that the investigation was effective.\"\n  }\n}",
+ "prompt_tokens": 5676,
+ "completion_tokens": 84,
+ "latency_s": 1.062
+}

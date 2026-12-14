@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The compulsory psychiatric examination initiated by the police and carried out without the applicant's consent constituted an unjustified interference with her private life.\"}}",
+ "prompt_tokens": 2483,
+ "completion_tokens": 49,
+ "latency_s": 1.125
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"2\": \"The applicant complained that his extradition to Kosovo would expose him to a risk to his life from a powerful clan.\",\n    \"3\": \"The applicant complained that his extradition to Kosovo would expose him to torture or inhuman and degrading treatment by private parties and in detention.\"\n  }\n}",
+ "prompt_tokens": 3163,
+ "completion_tokens": 99,
+ "latency_s": 1.219
+}

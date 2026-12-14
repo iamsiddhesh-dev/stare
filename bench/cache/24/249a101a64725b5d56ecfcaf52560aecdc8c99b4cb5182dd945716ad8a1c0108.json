@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The applicants complained about the refusal to allow different-sex couples to enter into a registered partnership, falling within the scope of private and family life.\",\n    \"14\": \"The applicants alleged discrimination based on their sex and sexual orientation regarding access to the registered partnership.\"\n  }\n}",
+ "prompt_tokens": 1906,
+ "completion_tokens": 101,
+ "latency_s": 1.047
+}

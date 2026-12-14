@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\", \"6\"], \"violated\": [\"3\", \"5\", \"6\"], \"rationale\": {\"3\": \"The applicant was subjected to torture and ill-treatment while in police custody, and the authorities failed to conduct an effective investigation into these allegations.\", \"5\": \"The applicant was held in police custody for an excessive period without being brought promptly before a judge.\", \"6\": \"The criminal proceedings lacked fairness due to the presence of a military judge on the State Security Court during part of the proceedings, the lack of legal assistance during police custody, and the length of the proceedings.\"}}",
+ "prompt_tokens": 3653,
+ "completion_tokens": 130,
+ "latency_s": 1.375
+}

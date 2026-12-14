@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The domestic courts justified the applicant's pre-trial detention using stereotyped formulas and the gravity of the charges without sufficient relevant and sufficient reasons.\"}}",
+ "prompt_tokens": 2562,
+ "completion_tokens": 52,
+ "latency_s": 0.922
+}

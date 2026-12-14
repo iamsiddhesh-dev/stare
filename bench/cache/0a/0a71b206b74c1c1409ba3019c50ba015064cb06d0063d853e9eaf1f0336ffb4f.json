@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"P1-1\"], \"violated\": [], \"rationale\": {\"P1-1\": \"The applicant complained about the reduction of his disability allowance following a reassessment of his condition, which he argued interfered with his property rights and social security.\"}}",
+ "prompt_tokens": 3660,
+ "completion_tokens": 57,
+ "latency_s": 0.86
+}

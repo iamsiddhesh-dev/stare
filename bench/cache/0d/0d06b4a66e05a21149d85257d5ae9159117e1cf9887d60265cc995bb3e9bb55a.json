@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\"], \"violated\": [\"2\", \"3\", \"5\"], \"rationale\": {\"2\": \"The applicants' relatives disappeared after being detained by state servicemen, and the state failed to protect their right to life and carry out an effective investigation.\", \"3\": \"The disappearance of close relatives and the authorities' response caused their families severe mental suffering amounting to inhuman and degrading treatment.\", \"5\": \"The victims were subjected to unacknowledged detention by state agents without any of the legal safeguards guaranteed by the Convention.\"}}",
+ "prompt_tokens": 5957,
+ "completion_tokens": 118,
+ "latency_s": 1.5
+}

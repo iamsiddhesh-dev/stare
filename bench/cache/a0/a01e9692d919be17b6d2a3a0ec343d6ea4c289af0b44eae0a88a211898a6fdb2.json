@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The applicant complained that the search of his work computer and the seizure of files infringed his right to private life, but the domestic courts found that the files had not been properly identified as personal in accordance with internal company rules and that the employer's access was lawful and proportionate.\"\n  }\n}",
+ "prompt_tokens": 2493,
+ "completion_tokens": 97,
+ "latency_s": 0.985
+}

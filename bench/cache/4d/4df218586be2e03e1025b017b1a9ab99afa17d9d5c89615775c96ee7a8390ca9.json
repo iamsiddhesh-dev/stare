@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"2\": \"The state agents used lethal force resulting in the deaths of the applicants' relatives, and the authorities failed to conduct an effective investigation into the killings.\",\n    \"3\": \"The circumstances of the killings and the subsequent ineffective investigations caused severe mental suffering to the relatives, amounting to degrading treatment.\",\n    \"5\": \"The victims were subjected to arbitrary detention and deprivation of liberty by state agents without proper legal safeguards.\"\n  }\n}",
+ "prompt_tokens": 5669,
+ "completion_tokens": 152,
+ "latency_s": 1.219
+}

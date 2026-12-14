@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\"], \"violated\": [\"8\"], \"rationale\": {\"6\": \"The applicants complained about the fairness of the court proceedings resulting in their eviction.\", \"8\": \"The applicants complained that their court-ordered eviction from their home of over ten years violated their right to respect for their home.\"}}",
+ "prompt_tokens": 2815,
+ "completion_tokens": 70,
+ "latency_s": 2.032
+}

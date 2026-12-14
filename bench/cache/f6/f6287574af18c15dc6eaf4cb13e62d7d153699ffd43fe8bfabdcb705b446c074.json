@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The conditions of detention in the aliens' facility, particularly in the closed cell with limited movement, raised issues under Article 3.\", \"5\": \"The applicant's prolonged detention pending expulsion without realistic prospects of removal breached the requirements of Article 5.\"}}",
+ "prompt_tokens": 2209,
+ "completion_tokens": 80,
+ "latency_s": 0.875
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant company was left in a judicial vacuum, unable to access either the domestic courts or the arbitration tribunal to have its claims determined.\"\n  }\n}",
+ "prompt_tokens": 5230,
+ "completion_tokens": 76,
+ "latency_s": 1.5
+}

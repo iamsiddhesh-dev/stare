@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"2\": \"The authorities failed to protect the applicant's right to life by detaining a gravely ill person and failing to properly investigate his death in custody.\",\n    \"3\": \"The applicant was subjected to inhuman and degrading treatment due to his detention despite terminal illnesses and lack of appropriate medical care.\",\n    \"5\": \"The applicant's pre-trial detention was unjustified and continued despite his incompatible state of health.\"\n  }\n}",
+ "prompt_tokens": 4515,
+ "completion_tokens": 152,
+ "latency_s": 1.25
+}

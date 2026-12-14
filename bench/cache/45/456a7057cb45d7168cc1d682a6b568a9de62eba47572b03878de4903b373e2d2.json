@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant faced extradition to Uzbekistan, where he claimed he was at risk of ill-treatment.\", \"5\": \"The applicant's detention pending extradition lacked adequate judicial review and a fixed time-limit.\"}}",
+ "prompt_tokens": 2078,
+ "completion_tokens": 70,
+ "latency_s": 0.875
+}

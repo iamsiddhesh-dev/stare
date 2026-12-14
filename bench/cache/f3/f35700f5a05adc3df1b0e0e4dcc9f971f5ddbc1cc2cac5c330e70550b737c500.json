@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"10\"],\n  \"violated\": [\"10\"],\n  \"rationale\": {\n    \"10\": \"The applicant's conviction for slander following his public criticism of police and fire-fighter methods during an eviction amounted to an unjustified interference with his freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 5220,
+ "completion_tokens": 72,
+ "latency_s": 1.016
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant's criminal proceedings were marred by lack of proper notification and absence at crucial appellate hearings, raising issues regarding the fairness of the trial and defence rights.\"}}",
+ "prompt_tokens": 3193,
+ "completion_tokens": 55,
+ "latency_s": 0.968
+}

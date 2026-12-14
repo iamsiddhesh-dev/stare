@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\"], \"violated\": [\"2\"], \"rationale\": {\"2\": \"The State failed to protect the right to life in the context of alleged medical negligence and subsequent lack of an effective investigation.\"}}",
+ "prompt_tokens": 4916,
+ "completion_tokens": 48,
+ "latency_s": 0.985
+}

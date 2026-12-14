@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant's criminal conviction was based extensively on statements by a deceased victim who could not be cross-examined, raising issues regarding the fairness of the proceedings and the rights of the defence.\"\n  }\n}",
+ "prompt_tokens": 5019,
+ "completion_tokens": 87,
+ "latency_s": 1.266
+}

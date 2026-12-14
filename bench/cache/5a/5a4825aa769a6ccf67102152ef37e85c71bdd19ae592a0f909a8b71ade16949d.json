@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicants were detained in severely overcrowded conditions at the Korydallos Prison Hospital which, combined with inadequate medical care and poor hygiene standards for individuals with serious health issues such as HIV, amounted to inhuman and degrading treatment.\"}}",
+ "prompt_tokens": 4482,
+ "completion_tokens": 68,
+ "latency_s": 0.875
+}

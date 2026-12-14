@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"3\": \"The applicant complained that his expulsion to Iran would expose him to a risk of torture and ill-treatment on account of his conversion to Christianity, but the Court found no violation as the authorities had properly assessed that he faced no real risk.\"\n  }\n}",
+ "prompt_tokens": 4550,
+ "completion_tokens": 88,
+ "latency_s": 1.141
+}

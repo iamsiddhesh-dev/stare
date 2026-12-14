@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The termination of enforcement proceedings based on a retroactive group settlement interfered with the applicant's right to a fair trial and the enforcement of a final judicial decision.\",\n    \"P1-1\": \"The retrospective nullification and non-enforcement of the applicant's judicial debt deprived him of his possessions in violation of Article 1 of Protocol No. 1.\"\n  }\n}",
+ "prompt_tokens": 2611,
+ "completion_tokens": 139,
+ "latency_s": 0.985
+}

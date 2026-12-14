@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the length and fairness of the custody proceedings, but the core issues concerned family life.\",\n    \"8\": \"The Russian courts failed to adequately address the applicant's right to respect for his family life and contact with his daughter, and legitimised her retention by the grandparents.\"\n  }\n}",
+ "prompt_tokens": 4849,
+ "completion_tokens": 114,
+ "latency_s": 4.656
+}

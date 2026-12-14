@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The quashing of a final and binding judgment in favour of the applicant company through an extraordinary review procedure infringed the principle of legal certainty and Article 6.\",\n    \"P1-1\": \"The quashing of the final judgment deprived the applicant company of its established property rights, violating Article 1 of Protocol No. 1.\"\n  }\n}",
+ "prompt_tokens": 2367,
+ "completion_tokens": 133,
+ "latency_s": 0.984
+}

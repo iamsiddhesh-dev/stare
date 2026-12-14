@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The criminal proceedings against the applicant, in particular the dismissal of his appeal without an assessment of the merits and issues concerning his representation and summons, violated his right to a fair trial and defence rights.\"\n  }\n}",
+ "prompt_tokens": 3560,
+ "completion_tokens": 88,
+ "latency_s": 1.172
+}

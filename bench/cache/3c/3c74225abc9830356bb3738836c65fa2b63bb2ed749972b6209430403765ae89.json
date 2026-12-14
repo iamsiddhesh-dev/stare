@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"8\"], \"violated\": [\"8\"], \"rationale\": {\"3\": \"The state's failure to protect a vulnerable minor from severe harm and abuse did not reach the high threshold of inhuman or degrading treatment under Article 3.\", \"8\": \"The authorities failed to implement court-ordered protective measures promptly, leaving a vulnerable minor exposed to serious risks to her physical and moral integrity.\"}}",
+ "prompt_tokens": 4465,
+ "completion_tokens": 88,
+ "latency_s": 1.328
+}

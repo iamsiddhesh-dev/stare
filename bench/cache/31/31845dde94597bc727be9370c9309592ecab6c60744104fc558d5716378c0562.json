@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"Leaving a fourteen-year-old child unattended and without means of support following the sudden arrest of her parents, causing her severe distress, amounted to degrading treatment.\",\n    \"8\": \"The authorities failed to take adequate care arrangements for the child upon arresting her parents, thereby interfering with her right to respect for her private and family life.\"\n  }\n}",
+ "prompt_tokens": 5406,
+ "completion_tokens": 127,
+ "latency_s": 1.391
+}

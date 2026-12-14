@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant was subjected to poor conditions of detention in Prison no. 13.\", \"5\": \"The applicant's detention was prolonged without relevant and sufficient reasons or proper consideration of his arguments.\"}}",
+ "prompt_tokens": 2603,
+ "completion_tokens": 69,
+ "latency_s": 1.265
+}

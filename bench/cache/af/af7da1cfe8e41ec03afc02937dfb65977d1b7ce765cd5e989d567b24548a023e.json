@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's brother died in detention due to severe dehydration and a medical condition aggravated by a lack of proper care and monitoring during a hunger strike, engaging the State's substantive and procedural obligations under Article 2.\",\n    \"3\": \"The conditions surrounding the detention, lack of appropriate medical treatment and monitoring during the hunger strike, and the resulting fatal deterioration of health amounted to degrading treatment under Article 3.\"\n  }\n}",
+ "prompt_tokens": 5982,
+ "completion_tokens": 143,
+ "latency_s": 1.157
+}

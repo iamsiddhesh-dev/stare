@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"P1-1\": \"The impugned legislative measures integrating cooperative credit institutions interfered with the shareholders' property rights by restricting dividend payments and control over the banks.\"}}",
+ "prompt_tokens": 5370,
+ "completion_tokens": 58,
+ "latency_s": 0.969
+}

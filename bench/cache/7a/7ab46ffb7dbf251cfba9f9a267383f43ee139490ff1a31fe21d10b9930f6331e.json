@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The State's failure to regulate the applicant's residence status and regularise his position despite his decades-long life in Croatia violated his right to private life.\"}}",
+ "prompt_tokens": 5583,
+ "completion_tokens": 56,
+ "latency_s": 0.953
+}

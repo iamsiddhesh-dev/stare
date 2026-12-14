@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"8\"], \"violated\": [\"3\", \"8\"], \"rationale\": {\"3\": \"The confiscation and burial of the applicants' children's bodies against their wishes and without a religious ceremony constituted inhuman and degrading treatment.\", \"8\": \"The restriction on the applicants' choice of burial place for their children interfered with their right to respect for private and family life without sufficient justification.\"}}",
+ "prompt_tokens": 3069,
+ "completion_tokens": 88,
+ "latency_s": 1.266
+}

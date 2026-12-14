@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\"], \"violated\": [\"2\", \"3\", \"5\"], \"rationale\": {\"2\": \"The applicant was deported to Kazakhstan where he faced a risk to his life and was subsequently taken into custody.\", \"3\": \"The applicant was subjected to poor detention conditions in the removal centre and was deported to a country where he faced risks of ill-treatment, and also complained of past ill-treatment.\", \"5\": \"The applicant was detained unlawfully with a view to deportation without adequate judicial review and procedural safeguards.\"}}",
+ "prompt_tokens": 4055,
+ "completion_tokens": 118,
+ "latency_s": 1.141
+}

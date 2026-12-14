@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The conditions of detention in the police station and prisons, combined with the applicant's severe disability and lack of appropriate medical care, amounted to degrading treatment.\"}}",
+ "prompt_tokens": 4349,
+ "completion_tokens": 54,
+ "latency_s": 0.813
+}

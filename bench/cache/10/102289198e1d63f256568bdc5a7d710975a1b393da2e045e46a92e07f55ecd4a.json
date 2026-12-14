@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The use of anonymous witnesses and untested pre-trial statements without adequate opportunity for the defence to challenge them rendered the criminal proceedings unfair.\"}}",
+ "prompt_tokens": 4313,
+ "completion_tokens": 49,
+ "latency_s": 1.234
+}

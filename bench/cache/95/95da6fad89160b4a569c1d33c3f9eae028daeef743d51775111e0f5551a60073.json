@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"6\": \"The length and fairness of the administrative dispute proceedings concerning property restitution.\", \"P1-1\": \"The refusal to restore expropriated land to the applicants' possession interfered with their property rights.\"}}",
+ "prompt_tokens": 2705,
+ "completion_tokens": 70,
+ "latency_s": 0.907
+}

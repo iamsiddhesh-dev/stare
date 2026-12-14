@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"5\": \"The applicant complained about the length and lawfulness of his detention on remand and the related review proceedings, but the Court found no violation.\",\n    \"6\": \"The applicant raised complaints regarding the fairness and length of the criminal and review proceedings, but the facts reveal no breach of Article 6.\"\n  }\n}",
+ "prompt_tokens": 3797,
+ "completion_tokens": 106,
+ "latency_s": 1.313
+}

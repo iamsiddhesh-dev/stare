@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"3\", \"5\"],\n  \"violated\": [\"3\", \"5\"],\n  \"rationale\": {\n    \"3\": \"The conditions of the applicant's detention at various police stations amounted to inhuman and degrading treatment.\",\n    \"5\": \"The applicant's detention with a view to deportation was unlawful and prolonged in violation of Article 5 § 1.\"\n  }\n}",
+ "prompt_tokens": 5878,
+ "completion_tokens": 92,
+ "latency_s": 1.203
+}

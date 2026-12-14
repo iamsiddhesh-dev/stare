@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant complained about poor and overcrowded conditions of detention in Prison no. 13.\", \"5\": \"The applicant challenged the lawfulness and grounds of his pre-trial detention and the failure of courts to address his arguments.\"}}",
+ "prompt_tokens": 2308,
+ "completion_tokens": 75,
+ "latency_s": 1.031
+}

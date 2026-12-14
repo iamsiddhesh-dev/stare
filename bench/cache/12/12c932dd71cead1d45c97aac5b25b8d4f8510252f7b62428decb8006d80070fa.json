@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"8\"],\n  \"violated\": [\"8\"],\n  \"rationale\": {\n    \"8\": \"The interception of correspondence between the applicants and their lawyer concerning the submission of applications to the Court constituted an unjustified interference with their right to respect for correspondence.\"\n  }\n}",
+ "prompt_tokens": 4385,
+ "completion_tokens": 67,
+ "latency_s": 1.125
+}

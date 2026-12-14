@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"10\": \"The Court found no violation of Article 10 because ordering a journalist to testify regarding a known source who had already come forward, with safeguards preventing the disclosure of other sources, did not overstep the margin of appreciation in the circumstances of the case.\"\n  }\n}",
+ "prompt_tokens": 5442,
+ "completion_tokens": 93,
+ "latency_s": 1.625
+}

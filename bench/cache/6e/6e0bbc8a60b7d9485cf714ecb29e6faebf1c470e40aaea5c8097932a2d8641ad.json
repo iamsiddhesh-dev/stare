@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"P1-1\"], \"rationale\": {\"6\": \"The applicants complained about the fairness and consistency of the civil proceedings concerning their property rights.\", \"P1-1\": \"The domestic courts' conflicting and unclear application of legislation regarding property in the coastal zone infringed upon the applicants' peaceful enjoyment of their possessions.\"}}",
+ "prompt_tokens": 3737,
+ "completion_tokens": 83,
+ "latency_s": 0.938
+}

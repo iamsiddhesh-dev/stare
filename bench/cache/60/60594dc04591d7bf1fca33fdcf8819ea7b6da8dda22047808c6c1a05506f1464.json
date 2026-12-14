@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"8\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the unfairness and outcome of the civil proceedings concerning her eviction and loss of title.\",\n    \"8\": \"The eviction from her home interfered with her right to respect for her home.\",\n    \"P1-1\": \"The deprivation of her property without adequate compensation violated her right to peaceful enjoyment of her possessions.\"\n  }\n}",
+ "prompt_tokens": 2560,
+ "completion_tokens": 139,
+ "latency_s": 1.578
+}

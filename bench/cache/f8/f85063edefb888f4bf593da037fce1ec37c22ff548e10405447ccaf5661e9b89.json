@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The length of the civil proceedings and the quashing of a binding judgment by way of supervisory review breached the right to a fair trial.\", \"P1-1\": \"The applicant's property rights were adequately addressed by the domestic courts and the monetary award was eventually paid.\"}}",
+ "prompt_tokens": 3048,
+ "completion_tokens": 84,
+ "latency_s": 0.86
+}

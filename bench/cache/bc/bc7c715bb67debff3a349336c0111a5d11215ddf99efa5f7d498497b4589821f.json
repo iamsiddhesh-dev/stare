@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\"\n  ],\n  \"violated\": [\n    \"10\"\n  ],\n  \"rationale\": {\n    \"10\": \"The conviction and sentencing of the applicants for addressing the leader of an illegal organisation with an honorific title violated their freedom of expression.\"\n  }\n}",
+ "prompt_tokens": 1992,
+ "completion_tokens": 78,
+ "latency_s": 0.844
+}

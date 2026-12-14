@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's husband died following events at a police station, and the authorities failed to conduct an effective investigation into the circumstances of his death.\",\n    \"3\": \"There were credible allegations of ill-treatment and lack of adequate safeguards while the applicant's husband was detained at the police station.\",\n    \"5\": \"The applicant's husband was subjected to unrecorded and unlawful detention at the police station.\"\n  }\n}",
+ "prompt_tokens": 5736,
+ "completion_tokens": 154,
+ "latency_s": 1.078
+}

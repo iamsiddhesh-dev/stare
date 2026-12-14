@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The applicant's psychiatric detention involved periods lacking proper periodic judicial review and delays in examining requests for release.\"}}",
+ "prompt_tokens": 5371,
+ "completion_tokens": 44,
+ "latency_s": 0.969
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant's appeal was examined in his and his lawyer's absence without proper notification, thereby breaching the fairness of the proceedings and defence rights.\"\n  }\n}",
+ "prompt_tokens": 2490,
+ "completion_tokens": 79,
+ "latency_s": 1.0
+}

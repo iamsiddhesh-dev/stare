@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"5\"], \"violated\": [\"2\", \"3\", \"5\"], \"rationale\": {\"2\": \"The case concerns the disappearance of the applicants' relatives following their detention by state servicemen, engaging the right to life and the failure to investigate.\", \"3\": \"The disappearance and lack of information regarding the missing relatives caused the close relatives severe mental suffering amounting to inhuman and degrading treatment.\", \"5\": \"The victims were unlawfully detained by state agents without any procedural safeguards or subsequent legal basis.\"}}",
+ "prompt_tokens": 5717,
+ "completion_tokens": 112,
+ "latency_s": 1.406
+}

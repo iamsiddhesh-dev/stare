@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's relative died in detention due to inadequate medical care and the authorities failed to conduct an effective investigation into his death.\",\n    \"3\": \"The inadequate medical treatment provided to the detained applicant suffering from advanced tuberculosis amounted to inhuman and degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 2452,
+ "completion_tokens": 111,
+ "latency_s": 1.046
+}

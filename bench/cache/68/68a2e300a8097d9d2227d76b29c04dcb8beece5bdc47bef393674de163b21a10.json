@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to degrading conditions of detention and humiliating body searches.\",\n    \"5\": \"The applicant's pre-trial detention was excessively long and prolonged without sufficient justification.\",\n    \"6\": \"The applicant's trial lacked sufficient guarantees of fairness and he was tried in metal cages.\",\n    \"11\": \"The criminal prosecution and conviction of the applicant constituted an unjustified interference with his freedom of peaceful assembly.\"\n  }\n}",
+ "prompt_tokens": 4165,
+ "completion_tokens": 168,
+ "latency_s": 1.344
+}

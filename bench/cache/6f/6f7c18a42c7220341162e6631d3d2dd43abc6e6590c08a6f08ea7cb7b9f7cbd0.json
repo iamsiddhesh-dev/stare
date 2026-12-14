@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant complained about inadequate conditions of detention, overcrowding, and lack of privacy for the toilet in Lukiškės Remand Prison, amounting to degrading treatment.\"}}",
+ "prompt_tokens": 2619,
+ "completion_tokens": 55,
+ "latency_s": 1.125
+}

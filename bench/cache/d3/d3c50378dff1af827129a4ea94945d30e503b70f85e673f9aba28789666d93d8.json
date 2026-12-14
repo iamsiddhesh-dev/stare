@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to physical and psychological violence by police officers while in police custody, as established by domestic courts.\",\n    \"5\": \"The applicant complained about his arrest and subsequent detention in police custody.\"\n  }\n}",
+ "prompt_tokens": 2986,
+ "completion_tokens": 97,
+ "latency_s": 0.813
+}

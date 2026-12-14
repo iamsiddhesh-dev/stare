@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicants' conditions of detention, including poor ventilation, extreme temperatures, lack of heating, inadequate toilet flushing mechanisms, and issues with drinking water and dust, amounted to degrading treatment.\"}}",
+ "prompt_tokens": 2992,
+ "completion_tokens": 59,
+ "latency_s": 0.89
+}

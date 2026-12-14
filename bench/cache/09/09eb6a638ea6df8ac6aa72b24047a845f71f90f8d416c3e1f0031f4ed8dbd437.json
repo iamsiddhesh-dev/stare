@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"P1-1\": \"The failure of the authorities to process the applicants' requests for housing compensation for destroyed property interfered with their property rights.\"\n  }\n}",
+ "prompt_tokens": 3458,
+ "completion_tokens": 81,
+ "latency_s": 1.015
+}

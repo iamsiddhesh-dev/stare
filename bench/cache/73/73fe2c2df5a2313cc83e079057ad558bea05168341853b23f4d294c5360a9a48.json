@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\"\n  ],\n  \"rationale\": {\n    \"2\": \"The Court examined the circumstances surrounding the applicant's father's arrest and restraint by police officers, which led to his death from hypoxic cardiac arrest, and found the State responsible for a violation of the right to life.\",\n    \"3\": \"The applicant complained of inhuman and degrading treatment during the arrest and detention, but the Court focused its primary findings under Article 2 regarding the fatal outcome of the police intervention.\"\n  }\n}",
+ "prompt_tokens": 5301,
+ "completion_tokens": 138,
+ "latency_s": 1.437
+}

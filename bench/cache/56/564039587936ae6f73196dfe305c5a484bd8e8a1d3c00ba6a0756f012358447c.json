@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\"], \"violated\": [\"5\", \"6\"], \"rationale\": {\"5\": \"The length of the applicant's pre-trial detention was excessive and violated Article 5.\", \"6\": \"The overall length of the criminal proceedings exceeded a reasonable time in breach of Article 6.\"}}",
+ "prompt_tokens": 2741,
+ "completion_tokens": 70,
+ "latency_s": 1.125
+}

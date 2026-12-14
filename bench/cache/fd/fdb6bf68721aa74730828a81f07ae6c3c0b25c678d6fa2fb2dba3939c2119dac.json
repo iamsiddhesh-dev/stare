@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The case concerns the authorities' failure to enforce court judgments granting the applicant contact rights with his child.\"\n  }\n}",
+ "prompt_tokens": 4378,
+ "completion_tokens": 69,
+ "latency_s": 1.172
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"2\", \"3\", \"6\"], \"violated\": [\"2\", \"3\"], \"rationale\": {\"2\": \"The applicant's father died following police intervention and restraint methods, raising issues under the right to life and the State's obligation to investigate the death.\", \"3\": \"The violent manner of the arrest and extraction from the police vehicle, combined with the restraint techniques used on an elderly man, raised serious issues of inhuman and degrading treatment.\", \"6\": \"The applicant complained about the fairness and effectiveness of the judicial proceedings related to the investigation into his father's death.\"}}",
+ "prompt_tokens": 5565,
+ "completion_tokens": 127,
+ "latency_s": 1.344
+}

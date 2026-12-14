@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was detained in overcrowded and poor material conditions amounting to degrading treatment.\",\n    \"5\": \"The applicant suffered from lack of relevant and sufficient reasons for detention, unappealable detention decisions, and lack of review.\",\n    \"6\": \"The applicant's right to a fair trial was breached due to the use of pre-judgmental language by the court regarding his guilt and lack of impartiality.\"\n  }\n}",
+ "prompt_tokens": 2620,
+ "completion_tokens": 152,
+ "latency_s": 2.562
+}

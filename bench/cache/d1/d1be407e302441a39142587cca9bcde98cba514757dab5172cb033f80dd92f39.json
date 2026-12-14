@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"14\"], \"violated\": [\"8\"], \"rationale\": {\"8\": \"The refusal of the authorities to recognize and register same-sex marriages contracted abroad interfered with the applicants' right to respect for their private and family life.\", \"14\": \"No separate violation was found under Article 14 taken together with Article 8.\"}}",
+ "prompt_tokens": 5569,
+ "completion_tokens": 79,
+ "latency_s": 0.891
+}

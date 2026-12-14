@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to inadequate conditions of detention during her pre-trial detention, violating Article 3.\",\n    \"5\": \"The applicant's deprivation of liberty based on the order to appear and subsequent pre-trial detention raised issues regarding lawfulness and procedural safeguards under Article 5.\"\n  }\n}",
+ "prompt_tokens": 3658,
+ "completion_tokens": 118,
+ "latency_s": 1.297
+}

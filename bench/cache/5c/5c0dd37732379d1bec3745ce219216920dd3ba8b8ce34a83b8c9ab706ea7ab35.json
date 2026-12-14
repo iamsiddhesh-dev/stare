@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"P1-1\"], \"violated\": [\"6\", \"P1-1\"], \"rationale\": {\"6\": \"The applicant complained about the length of proceedings and the failure to enforce a judicial decision.\", \"P1-1\": \"The non-enforcement of a final judicial decision in the applicant's favour regarding contractual remuneration infringed his property rights.\"}}",
+ "prompt_tokens": 3565,
+ "completion_tokens": 83,
+ "latency_s": 1.531
+}

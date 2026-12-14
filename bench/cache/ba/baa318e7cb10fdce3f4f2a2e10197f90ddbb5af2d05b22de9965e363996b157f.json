@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"2\": \"The applicant complained that the authorities failed to conduct an effective investigation into the suspicious deaths of his two sons.\"\n  }\n}",
+ "prompt_tokens": 3885,
+ "completion_tokens": 62,
+ "latency_s": 0.938
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the refusal of the domestic courts to hear witnesses on his behalf and to commission additional expert reports, rendering the criminal proceedings unfair.\"\n  }\n}",
+ "prompt_tokens": 3684,
+ "completion_tokens": 78,
+ "latency_s": 1.454
+}

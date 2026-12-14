@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"14\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"8\": \"The refusal to recognize and register same-sex marriages contracted abroad interfered with the applicants' right to respect for their private and family life.\",\n    \"14\": \"The applicants complained of discriminatory treatment on the grounds of sexual orientation regarding the legal recognition of their relationships.\"\n  }\n}",
+ "prompt_tokens": 5764,
+ "completion_tokens": 102,
+ "latency_s": 1.0
+}

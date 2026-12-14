@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"8\", \"9\"], \"violated\": [\"5\", \"8\", \"9\"], \"rationale\": {\"5\": \"The applicant's pre-trial detention was prolonged without sufficient reasons and the review of detention orders was excessively delayed.\", \"8\": \"The unjustified restrictions on family visits and the denial of access to the applicant's legal representative before the Court violated his right to private and family life.\", \"9\": \"The blanket refusal to allow pastoral visits by Orthodox priests infringed upon the applicant's freedom of religion.\"}}",
+ "prompt_tokens": 1797,
+ "completion_tokens": 116,
+ "latency_s": 1.235
+}

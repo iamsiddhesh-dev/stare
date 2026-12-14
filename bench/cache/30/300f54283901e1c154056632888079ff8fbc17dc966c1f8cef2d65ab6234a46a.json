@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant sustained severe injuries during his arrest by the police, and the domestic authorities failed to conduct an effective investigation capable of establishing the facts and holding those responsible accountable.\"}}",
+ "prompt_tokens": 2767,
+ "completion_tokens": 56,
+ "latency_s": 1.046
+}
