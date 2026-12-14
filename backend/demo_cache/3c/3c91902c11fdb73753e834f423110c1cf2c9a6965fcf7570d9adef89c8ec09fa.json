@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"provisions\": {\"Article 10\": {\"answer\": \"The journalist published articles regarding the mayor awarding road contracts to his brother's company, which forms a basis for freedom of expression under Article 10 [1][2]. The domestic courts convicted him, imposed a suspended prison sentence, ordered heavy damages, and banned him from practising journalism, all of which constitute an interference with that right [3].\", \"review_question\": null}}, \"summary\": \"The applicant, a journalist, published articles questioning the mayor's awarding of road contracts to his brother's company [2]. Following a private defamation prosecution, the courts convicted the journalist, sentenced him to six months' imprisonment conditionally, ordered substantial damages, and banned him from working as a journalist for one year [3]. The appeal court subsequently upheld this conviction. These measures directly restrict the journalist's right to impart information on a matter of public interest.\", \"outside\": [{\"article\": \"13\", \"note\": \"Counsel should verify if an effective domestic remedy was available to challenge the defamation conviction and the associated professional ban.\"}]}",
+ "prompt_tokens": 808,
+ "completion_tokens": 224,
+ "latency_s": 1.5
+}
