@@ -5,7 +5,6 @@ import { CASE_NOTE } from './shared'
 /** Similar past cases that alleged the article: those it helped, and those it did not. */
 export function Precedents({ data, onOpen }: { data: Data; onOpen: (number: number) => void }) {
   const shown = data.supports.length + data.against.length
-  const alleging = data.supports_total + data.against_total
 
   const column = (title: string, note: string, colour: string, rows: Precedent[], total: number) => (
     <div className="prec__col">
@@ -45,13 +44,6 @@ export function Precedents({ data, onOpen }: { data: Data; onOpen: (number: numb
         {column('Supports you', 'alleged, and the Court found a violation', 'var(--color-green-3)', data.supports, data.supports_total)}
         {column('May be used against you', 'alleged, but no violation found', 'var(--color-bad)', data.against, data.against_total)}
       </div>
-      <details className="prec__q">
-        <summary>How these were found</summary>
-        <p className="small">
-          {alleging} of the {data.seeds} most similar past cases alleged this article; a violation was found in {data.supports_total}. Read from the graph’s ALLEGES and VIOLATES edges:
-        </p>
-        <code>{data.query}</code>
-      </details>
     </details>
   )
 }

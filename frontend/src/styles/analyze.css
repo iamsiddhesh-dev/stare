@@ -201,9 +201,6 @@
     .prow__meta { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 13px; color: var(--color-ink-3); }
     .prow__meta .mono { color: var(--color-ink-2); font-size: 12.5px; }
     .prow .link { align-self: center; margin-top: 0; font-size: 13.5px; }
-    .prec__q summary { cursor: pointer; font-size: 13.5px; color: var(--color-ink-3); }
-    .prec__q p { margin-block: 8px; }
-    .prec__q code { display: block; padding: 10px 12px; border-radius: var(--radius-md); background: var(--color-paper-2); font: 400 12.5px/1.6 var(--font-mono); color: var(--color-ink-2); overflow-wrap: anywhere; }
 
     .link { justify-self: start; border: 0; background: none; padding: 0; margin-top: 8px; cursor: pointer; font: 600 14px/1.4 var(--font-sans); color: var(--color-green-2); text-decoration: underline; text-underline-offset: 2px; }
 
