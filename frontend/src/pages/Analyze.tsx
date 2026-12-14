@@ -367,7 +367,26 @@ function Failed({ error, retry, graphOnly, edit }: {
   edit: () => void
 }) {
   const model = error.code === 'llm_unavailable'
-  const canRetry = error.code !== 'pack_unavailable' && error.code !== 'not_found' && retry
+  if (error.code === 'not_found') {
+    // an old link: the demo server keeps saved work only until it restarts
+    return (
+      <div className="panel" role="alert">
+        <div className="err-h">
+          <PixelIcon name="warning" />
+          That analysis is not here
+        </div>
+        <p className="body">The demo keeps saved analyses only until its server restarts. Run the facts again to get it back.</p>
+        <div className="flex flex-wrap gap-2.5">
+          <span className="lift">
+            <button className="btn btn--primary btn--sm" type="button" onClick={edit}>
+              Start a new analysis
+            </button>
+          </span>
+        </div>
+      </div>
+    )
+  }
+  const canRetry = error.code !== 'pack_unavailable' && retry
   return (
     <div className="panel" role="alert">
       <div className="err-h">
@@ -375,7 +394,7 @@ function Failed({ error, retry, graphOnly, edit }: {
         The analysis did not finish
       </div>
       <p className="body">
-        {model ? 'The language model did not answer. Its free tier has a daily limit, and it may have been reached.' : error.message} Nothing was lost: your facts, date and law pack are kept.
+        {model ? 'The language model did not answer. It runs on a free tier: it may be busy just now, or out of requests for the day. Try again in a minute.' : error.message} Nothing was lost: your facts, date and law pack are kept.
       </p>
       <div className="flex flex-wrap gap-2.5">
         {canRetry && (
