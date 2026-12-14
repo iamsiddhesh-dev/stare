@@ -115,6 +115,13 @@ class Paths:
     accessory: set[str] = field(default_factory=set)  # articles that are ACCESSORY_TO others
 
 
+# The precedent traversal, one relation type per query. The API shows this text to the user.
+CASE_EDGES_QUERY = (
+    "MATCH (c:Entity)-[r:RELATES]->(a:Entity) WHERE c.id IN $ids AND r.etype = $t "
+    "AND r.is_current = true RETURN c.sid AS case_id, a.sid AS article"
+)
+
+
 def fetch(facts: Sequence[str], k_seeds: int, retriever: Retriever | None = None) -> Paths:
     """Run the traversal in HydraDB for one question."""
     retriever = retriever or Retriever("tfidf")
@@ -124,12 +131,7 @@ def fetch(facts: Sequence[str], k_seeds: int, retriever: Retriever | None = None
     )
     ids = [_sk(case_eid(c)) for c, _ in seeds]
     for etype, target in (("ALLEGES", paths.alleges), ("VIOLATES", paths.violates)):
-        rows = _run(
-            "MATCH (c:Entity)-[r:RELATES]->(a:Entity) WHERE c.id IN $ids AND r.etype = $t "
-            "AND r.is_current = true RETURN c.sid AS case_id, a.sid AS article",
-            ids=ids,
-            t=etype,
-        )
+        rows = _run(CASE_EDGES_QUERY, ids=ids, t=etype)
         for r in rows:
             target[int(r["case_id"].split(":")[1])].append(label_of(r["article"]))
     found = concepts_in(facts)
@@ -586,6 +588,11 @@ class GraphPlusRAG:
         return "\n".join(lines), keep
 
     def context(self, facts: Sequence[str]) -> tuple[str, dict[str, Any]]:
+        context, info, _ = self.build(facts)
+        return context, info
+
+    def build(self, facts: Sequence[str]) -> tuple[str, dict[str, Any], Paths]:
+        """The context block, its info, and the traversal behind it (for the API)."""
         rag_context, rag_info = self.rag.context(facts)
         paths = fetch(facts, self.params["k_seeds"], self.rag.retriever)
         if [c for c, _ in paths.seeds[: self.k_cases]] != [c for c, _ in rag_info["neighbours"]]:
@@ -596,4 +603,4 @@ class GraphPlusRAG:
             "graph_block_articles": [r["article"] for r in shown],
             "evidence_table": evidence_table(paths, self.params),
         }
-        return rag_context.rstrip() + "\n\n" + block, info
+        return rag_context.rstrip() + "\n\n" + block, info, paths

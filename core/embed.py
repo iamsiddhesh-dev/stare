@@ -17,13 +17,13 @@ import json
 import re
 from collections.abc import Sequence
 from functools import cache
-from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
-INDEX_DIR = ROOT / "data" / "index"
-MODEL_DIR = ROOT / "data" / "models"
+from core.paths import DATA_DIR
+
+INDEX_DIR = DATA_DIR / "index"
+MODEL_DIR = DATA_DIR / "models"
 MODEL = "BAAI/bge-small-en-v1.5"
 MAX_TOKENS = 128
 PARAGRAPHS_PER_CASE = 8

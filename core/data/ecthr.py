@@ -6,12 +6,13 @@ Source: https://huggingface.co/datasets/coastalcph/lex_glue (CC BY 4.0).
 
 from collections.abc import Iterable, Mapping, Sequence
 from functools import cache
-from pathlib import Path
 from typing import Any, TypedDict
+
+from core.paths import DATA_DIR
 
 REPO = "coastalcph/lex_glue"
 REVISION = "c23fdff1a6bf74e0e1a71cb86f1e781d37da888c"  # pinned so every run sees the same rows
-CACHE_DIR = Path(__file__).resolve().parents[2] / "data" / "hf"
+CACHE_DIR = DATA_DIR / "hf"
 
 TASKS = {"a": "ecthr_a", "b": "ecthr_b"}
 SPLITS = {"train": "train", "dev": "validation", "test": "test"}

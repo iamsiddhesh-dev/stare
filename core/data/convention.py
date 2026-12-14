@@ -14,8 +14,10 @@ from datetime import date
 from pathlib import Path
 from typing import TypedDict
 
+from core.paths import DATA_DIR as DATA_ROOT
+
 SOURCE_URL = "https://www.echr.coe.int/documents/d/echr/convention_ENG"
-DATA_DIR = Path(__file__).resolve().parents[2] / "data" / "convention"
+DATA_DIR = DATA_ROOT / "convention"
 PDF_PATH = DATA_DIR / "convention_eng.pdf"
 ARTICLES_PATH = DATA_DIR / "articles.json"
 
