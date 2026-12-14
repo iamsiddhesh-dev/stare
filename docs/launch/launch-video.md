@@ -8,8 +8,8 @@
 |---|---|---|---|---|
 | 1 | 0:00-0:06 | Plain paper background. The quote types itself. | "It would be a misconduct and legal consequence shall follow." Supreme Court of India, 2026 | "Courts are now punishing citations that do not exist." |
 | 2 | 0:06-0:11 | A made-up citation in a paragraph, struck through by the highlighter. Label it "invented example". | A confident answer. A source nobody can find. | "A confident answer you cannot check is more work, not less." |
-| 3 | 0:11-0:15 | Logo draws from facts to source. | Stare. Stand by the source. | "So I built Stare." |
-| 4 | 0:15-0:23 | Screen recording: click the sample, click Analyze. Speed up typing and waiting. | Facts and one date. | "Give it the facts, and the date that decides the law." |
+| 3 | 0:11-0:15 | Logo: three steps appear one by one, climbing to the highlighted one. | Stare. Stand by the source. | "So I built Stare." |
+| 4 | 0:15-0:23 | Screen recording: click the first example, click Analyze. Speed up typing and waiting. | Facts and one date. | "Give it the facts, and the date that decides the law." |
 | 5 | 0:23-0:33 | Result. Zoom on "Likely applies", then open a numbered source. | Every claim has a number. Every number opens. | "Every claim points to a real document. Code checks that before you see it." |
 | 6 | 0:33-0:41 | "Why: the path", then precedents, both columns. | 40 of 50 similar cases. For and against. | "You see why, and you see the cases that went the other way." |
 | 7 | 0:41-0:48 | Law Watch on the Ilyin matter. | 6 months → 4 months. On your date. | "And it knows which rule applied on your date." |
