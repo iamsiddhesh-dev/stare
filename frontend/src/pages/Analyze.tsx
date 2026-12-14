@@ -26,7 +26,7 @@ const wait = (ms: number, signal: AbortSignal) =>
   })
 
 /** Development preview of one screen with sample data: `/app/analyze#result` and so on. */
-const PREVIEWS = ['waking', 'loading', 'error', 'result', 'review'] as const
+const PREVIEWS = ['waking', 'loading', 'error', 'result', 'review', 'flagged'] as const
 
 export default function Analyze() {
   useTitle('Analyze · Stare')
@@ -93,7 +93,7 @@ function Screen({ preview, savedRun }: { preview?: (typeof PREVIEWS)[number]; sa
     }
   }, [fail])
 
-  const open = preview === 'result' || preview === 'review' ? 'run_ilyin_03' : savedRun
+  const open = preview === 'result' || preview === 'review' || preview === 'flagged' ? 'run_ilyin_03' : savedRun
 
   useEffect(() => {
     if (!open) return
@@ -101,6 +101,11 @@ function Screen({ preview, savedRun }: { preview?: (typeof PREVIEWS)[number]; sa
     api.getAnalysis(open).then(
       (response) => {
         if (!live) return
+        if (preview === 'flagged') {
+          // the preview shows what a removed citation looks like
+          const past = { ref: 'LexGLUE #91277', reason: 'a past case that is not among the sources' }
+          response.provisions[0]?.citations.hidden.push(past)
+        }
         const request = { facts: response.facts, date: response.date, pack: response.pack }
         setSubmitted(request)
         setDraft(request)
@@ -112,7 +117,7 @@ function Screen({ preview, savedRun }: { preview?: (typeof PREVIEWS)[number]; sa
     return () => {
       live = false
     }
-  }, [open, fail])
+  }, [open, preview, fail])
 
   useEffect(() => () => running.current?.abort(), [])
 

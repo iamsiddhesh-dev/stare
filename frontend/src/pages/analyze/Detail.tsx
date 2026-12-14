@@ -1,10 +1,13 @@
-import { useRef, useState } from 'react'
+import { useImperativeHandle, useRef, useState, type Ref } from 'react'
+import { flushSync } from 'react-dom'
 import type { DatedRule, InForce, Provision, RuleVersion, VerifyDecision } from '../../api/types'
 import { PixelIcon } from '../../components/art'
 import { PathDiagram } from '../../components/PathDiagram'
 import { Badge, Seg } from '../../components/ui'
 import { articleName, clock, cx, day, liftWords, percent } from '../../lib/format'
 import { prefersReducedMotion } from '../../lib/hooks'
+import { Cited, Guard } from './Citations'
+import { Precedents } from './Precedents'
 
 export interface Decision {
   decision: VerifyDecision
@@ -12,12 +15,19 @@ export interface Decision {
   by: string
 }
 
-/** Answer, Why, Sources, In force, then verification or counsel's decision. */
-export function Detail({ provision, date, decision, onDecide }: {
+/** What the page outside can ask of the open provision: show the source with this number. */
+export interface DetailHandle {
+  open: (n: number) => void
+}
+
+/** Answer, Why, Sources, Precedents, In force, then verification or counsel's decision. */
+export function Detail({ ref, provision, date, decision, onDecide, onOpenCase }: {
+  ref?: Ref<DetailHandle>
   provision: Provision
   date: string
   decision: Decision | undefined
   onDecide: (decision: VerifyDecision, reason: string) => void
+  onOpenCase: (number: number) => void
 }) {
   const { graph, sources, status } = provision
   const review = status === 'needs_review'
@@ -26,13 +36,18 @@ export function Detail({ provision, date, decision, onDecide }: {
   const sourcesRef = useRef<HTMLDetailsElement>(null)
 
   const open = (n: number) => {
-    setActive(n)
-    setFlash((f) => ({ n, count: f.count + 1 }))
+    // The flash remounts the source, so render first: scrolling to the old element is cancelled.
+    flushSync(() => {
+      setActive(n)
+      setFlash((f) => ({ n, count: f.count + 1 }))
+    })
     const list = sourcesRef.current
     if (!list) return
     list.open = true
     list.querySelector(`[data-source="${n}"]`)?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' })
   }
+
+  useImperativeHandle(ref, () => ({ open }))
 
   const cite = (n: number) => (
     <button type="button" className={cx('cite', active === n && 'is-active')} aria-label={`Source ${n}`} onClick={() => open(n)}>
@@ -67,11 +82,9 @@ export function Detail({ provision, date, decision, onDecide }: {
         <section className="d-sec">
           <h3>Answer</h3>
           <p className="answer">
-            {provision.answer.split(/(\[\d+\])/).map((part, i) => {
-              const marker = /^\[(\d+)\]$/.exec(part)
-              return marker ? <span key={i}>{cite(Number(marker[1]))}</span> : part
-            })}
+            <Cited text={provision.answer} cite={cite} />
           </p>
+          <Guard {...provision.citations} />
         </section>
       )}
 
@@ -116,6 +129,7 @@ export function Detail({ provision, date, decision, onDecide }: {
         <summary>
           Sources <span className="count">{sources.length}</span>
         </summary>
+        {!provision.answer && <Guard {...provision.citations} />}
         <div className="srcs">
           {sources.map((s) => (
             <div key={s.n === flash.n ? `${s.n}-${flash.count}` : s.n} className={cx('src', s.n === flash.n && 'flash')} data-source={s.n}>
@@ -123,16 +137,24 @@ export function Detail({ provision, date, decision, onDecide }: {
               <div>
                 <div className="src__k">{s.label}</div>
                 <blockquote>{s.text}</blockquote>
-                {s.url && (
-                  <a href={s.url} target="_blank" rel="noreferrer">
-                    {s.kind === 'convention' ? 'Read the official text' : 'Open the full facts'}
-                  </a>
+                {s.kind === 'case' ? (
+                  <button type="button" className="link" onClick={() => onOpenCase(Number(s.id.slice('case:'.length)))}>
+                    Open the full facts
+                  </button>
+                ) : (
+                  s.url && (
+                    <a href={s.url} target="_blank" rel="noreferrer">
+                      Read the official text
+                    </a>
+                  )
                 )}
               </div>
             </div>
           ))}
         </div>
       </details>
+
+      <Precedents data={provision.precedents} onOpen={onOpenCase} />
 
       <InForceSection inForce={provision.in_force} date={date} />
 
