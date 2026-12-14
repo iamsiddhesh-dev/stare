@@ -550,16 +550,16 @@ function Numbers() {
   const [task, setTask] = useState<Task>('B')
   const [ref, seen] = useInView<HTMLDivElement>()
   const board = data?.boards.find((b) => b.task === task)
-  const ablation = data?.ablation
+  const asof = data?.asof
   return (
     <section className="sec on-green ruled-green" id="numbers">
       <div className="wrap">
         <div className="sec-head" style={{ maxWidth: 780 }}>
           <Reveal as="h2" className="h2">
-            Close to vector RAG on accuracy. And every answer <span className="hl">shows its work.</span>
+            Level with vector RAG on the test. And every answer <span className="hl">shows its work.</span>
           </Reveal>
           <Reveal as="p" className="lead" d={1}>
-            Micro-F1 on which Convention articles a case raises, on the same 150 held-out development cases, with the same model. The final test on 300 frozen cases runs once.
+            Micro-F1 on which Convention articles a case raises, on the same {data?.cases ?? 300} frozen test cases, with the same model. The graph system matched a strong vector RAG baseline and the model alone, within noise.
           </Reveal>
         </div>
         <div className="bm-grid">
@@ -583,11 +583,11 @@ function Numbers() {
             </div>
           </div>
           <div style={{ display: 'grid', gap: 24 }}>
-            {ablation && (
+            {asof && asof.graph_correct !== null && (
               <Reveal className="stat">
-                <CountUp as="b" to={ablation.delta_micro} decimals={1} prefix="+" />
+                <CountUp as="b" to={asof.graph_correct} decimals={0} suffix={`/${asof.questions_total}`} />
                 <span className="small">
-                  points for the graph over nearest-case voting with no language model, on all {ablation.cases.toLocaleString('en-GB')} development cases (p = {ablation.p_micro}). Most of those cases also chose its settings; on the other {ablation.held_out_cases} the two are level.
+                  date questions answered by the graph, against {asof.rag_correct}/{asof.questions_total} for vector RAG, both on {asof.model}. Our own supplementary set, built from the Protocol texts; see <a href={`${REPO_URL}/blob/main/docs/adr/0011-evidence-table-and-as-of-check.md`} style={{ color: 'inherit' }}>ADR 0011</a> for its limits.
                 </span>
               </Reveal>
             )}
@@ -609,14 +609,14 @@ const FAQ: [string, ReactNode][] = [
   ['Can Stare invent a citation?', 'Every numbered citation has to resolve to a real document: an article of the Convention or a past case in the dataset. If the model cites something that doesn’t resolve, Stare hides it and tells you, instead of showing it. Resolving means the document exists, not that it proves the point, so read it. Courts take this seriously: in Mata v. Avianca (New York, 2023) lawyers were sanctioned over six invented cases, and in 2026 India’s Supreme Court called unverified AI precedents misconduct.'],
   ['Where do the sources come from?', 'The Convention text comes from the Council of Europe’s official version. The 9,000 past cases are European Court of Human Rights judgments from 2001 to 2016 in the public LexGLUE dataset. The dataset carries no case names, so past cases are cited by their dataset number.'],
   ['Why a graph, and not just vector search?', 'Vector search finds similar text. The graph adds structure: which concepts engage which articles, how often similar cases alleged an article compared with cases in general, and which version of a rule was in force when. That structure is what lets Stare show a path instead of a guess.'],
-  ['How accurate is it?', 'On 150 held-out development cases, Stare scores 84.3 micro-F1 on which articles a case raises, against 86.4 for vector RAG and 83.4 for the model alone. On violations found it is level with vector RAG, 75.3 against 75.6. Without the language model, the graph beats nearest-case voting by 2.2 points on all 1,000 development cases, 800 of which also chose its settings; on the other 200 the two are level. The final test on 300 frozen cases runs once, and its result will be published whatever it is.'],
-  ['How did you keep the benchmark fair?', 'The test case ids were frozen at random before any system existed. All tuning used development data. Every system used the same pinned model and the same budget for the facts. Every run is logged, including the ones that lost, and both micro and macro F1 are reported.'],
+  ['How accurate is it?', 'On 300 frozen test cases, micro-F1 on which articles a case raises was 81.0 for Stare, 80.7 for vector RAG and 82.1 for the model alone. None of those differences is statistically significant: the graph system matched both, within noise. The likely reason is that the model already knows the Convention well, so retrieval adds little on this task. On development cases Stare trailed vector RAG, 84.3 against 86.4. What Stare adds is an answer you can check.'],
+  ['How did you keep the benchmark fair?', 'The test case ids were frozen at random before any system existed. All tuning used development data. Every system used the same pinned model and the same budget for the facts, and each ran once on the test cases. Every run is logged, including the ones that lost, and both micro and macro F1 are reported.'],
   ['What do “strong support” and “lift” mean?', 'Lift is how much more often the most similar past cases alleged an article than cases in general: lift 2.8× means 2.8 times the usual rate. Support (strong, moderate or weak) sums up the graph’s evidence. Stare shows these words and numbers instead of an invented confidence percentage.'],
   ['What happens to the facts I type?', 'They are sent to the language model (Gemini, on its free tier) to write the answer, and answers are cached so the same question is free next time. Please don’t paste confidential client information into the public demo.'],
   ['Why does the first answer take a minute?', 'The demo runs on a free server that sleeps when nobody is using it. The first request wakes it up and loads the graph. After that, answers take seconds.'],
   ['Which law does it cover?', 'The European Convention on Human Rights, which binds 46 countries, is benchmarked. A preview pack shows how a replaced code works: India’s Indian Penal Code and the Bharatiya Nyaya Sanhita that replaced it on 1 July 2024.'],
   ['What does HydraDB do here?', 'HydraDB stores the legal graph: the articles, about 175 legal concepts, 9,000 past cases and the dated versions of rules, around 9,300 nodes and 24,500 edges. Stare walks that graph for every answer.'],
-  ['Can I run it myself?', <>Yes. The code and the benchmark are open source. <code>make eval</code> rebuilds every table from the cached answers, with no API key.</>],
+  ['Can I run it myself?', <>Yes. The code and the benchmark are open source. <code>make eval</code> rebuilds the result tables from the cached answers, with no API key.</>],
 ]
 
 function Faq() {

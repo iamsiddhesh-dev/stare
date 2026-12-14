@@ -34,6 +34,7 @@ function Sections({ data }: { data: BenchmarkResponse }) {
   return (
     <>
       <Hero data={data} />
+      <Tables data={data} />
       <Explorer cases={data.explorer} />
       <AsOf track={data.asof} />
       <Ablation data={data} />
@@ -48,37 +49,27 @@ function Sections({ data }: { data: BenchmarkResponse }) {
 
 const NAMES: Record<SystemId, string> = { graph: 'Stare graph', rag: 'vector RAG', llm_only: 'model only' }
 
+const spansZero = ([low, high]: [number, number]) => low <= 0 && high >= 0
+
 const range = ([low, high]: [number, number]) => (
   <b>
     {signed(low)} to {signed(high)}
   </b>
 )
 
-const pValue = (p: number | null) => (p === null ? null : ` (p = ${p.toFixed(2)})`)
-
-/** One plain sentence about the graph against vector RAG, and one that qualifies it. */
+/** Whether any of the paired micro-F1 differences is real, then each of the graph's two. */
 function Delta({ board }: { board: TaskBoard }) {
-  const rag = board.comparisons.find((c) => c.against === 'rag')
-  const alone = board.comparisons.find((c) => c.against === 'llm_only')
-  if (!rag) return null
-  const tie = rag.ci_micro ? rag.ci_micro[0] <= 0 && rag.ci_micro[1] >= 0 : rag.delta_micro === 0
-  const macroClear = rag.ci_macro ? rag.ci_macro[0] > 0 || rag.ci_macro[1] < 0 : true
+  const tie = board.comparisons.every((c) => spansZero(c.ci_micro))
   return (
     <div className="delta">
-      <span className={cx('pill', tie ? 'pill--tie' : 'pill--down')}>
-        {tie ? 'A tie with vector RAG' : `Graph ${Math.abs(rag.delta_micro).toFixed(1)} points ${rag.delta_micro < 0 ? 'below' : 'above'} ${NAMES.rag}`}
-      </span>
-      {tie && alone ? (
-        <span>
-          Graph against model only: <b>{signed(alone.delta_micro)}</b> micro{pValue(alone.p_micro)}, <b>{signed(alone.delta_macro)}</b> macro{pValue(alone.p_macro)}
-        </span>
-      ) : (
-        rag.ci_micro && (
-          <span>
-            95% CI {range(rag.ci_micro)} · macro-F1 <b>{signed(rag.delta_macro)}</b> for the graph{macroClear ? '' : ' (not significant)'}
+      <span className={cx('pill', tie ? 'pill--tie' : 'pill--down')}>{tie ? 'A statistical tie' : 'Not a tie: see the tables'}</span>
+      {board.comparisons
+        .filter((c) => c.system === 'graph')
+        .map((c) => (
+          <span key={c.against}>
+            Graph minus {NAMES[c.against]}: <b>{signed(c.delta_micro)}</b>, 95% CI {range(c.ci_micro)}
           </span>
-        )
-      )}
+        ))}
     </div>
   )
 }
@@ -99,7 +90,7 @@ function Hero({ data }: { data: BenchmarkResponse }) {
             Graph vs vector RAG, <span className="hl">measured in the open.</span>
           </Reveal>
           <Reveal as="p" className="lead" d={2}>
-            Which articles of the Convention does a case raise? Three systems answered for the same {data.cases} {heldOut ? 'held-out' : 'frozen'} European Court cases, with the same model and the same budget for the facts. Here is how they did, including where the graph lost.
+            Which articles of the Convention does a case raise? Three systems answered for the same {data.cases} {heldOut ? 'held-out' : 'frozen'} European Court test cases, with the same model and the same budget for the facts. On the official test split, the graph system matched a strong vector RAG baseline and the model alone, within noise. It is published as it came out.
           </Reveal>
         </div>
         <Reveal className="board" d={2}>
@@ -122,11 +113,122 @@ function Hero({ data }: { data: BenchmarkResponse }) {
           </div>
           <Delta board={board} />
         </Reveal>
-        {data.test_status === 'pending' && (
-          <Reveal as="p" className="small">
-            Development results. The final test on {data.test_cases_planned} frozen cases is pending: it runs once per system, and its numbers will replace these whatever they are.
+        <Reveal as="p" className="small">
+          Why level: most likely because the model already knows the Convention well, so retrieved cases add little on this task. On development cases the graph trailed vector RAG on articles alleged. Stare’s case for the graph is that every answer can be checked, not that it scores higher.
+        </Reveal>
+      </div>
+    </section>
+  )
+}
+
+// ---------- every number ----------
+
+const TASKS: Record<Task, string> = { B: 'Articles alleged (ECtHR-B)', A: 'Violations found (ECtHR-A)' }
+
+const interval = ([low, high]: [number, number]) => `${low.toFixed(1)} to ${high.toFixed(1)}`
+const capital = (text: string) => text[0].toUpperCase() + text.slice(1)
+
+function ScoreTable({ boards, caption }: { boards: TaskBoard[]; caption: string }) {
+  return (
+    <Reveal className="tbox">
+      <table className="t">
+        <caption>{caption}</caption>
+        <thead>
+          <tr>
+            <th scope="col">System</th>
+            {boards.flatMap((b) =>
+              ['micro', 'macro'].map((metric) => (
+                <th key={`${b.task}-${metric}`} scope="col" className="r">
+                  ECtHR-{b.task} {metric}-F1
+                </th>
+              )),
+            )}
+          </tr>
+        </thead>
+        <tbody>
+          {boards[0].scores.map((row, i) => (
+            <tr key={row.system}>
+              <th scope="row">
+                {row.name}
+                <small>{row.detail}</small>
+              </th>
+              {boards.flatMap((b) => {
+                const s = b.scores[i]
+                return [
+                  <td key={`${b.task}-micro`} className="r">
+                    {s.micro.toFixed(1)}
+                    <small>{interval(s.ci_micro)}</small>
+                  </td>,
+                  <td key={`${b.task}-macro`} className="r">
+                    {s.macro.toFixed(1)}
+                    <small>{interval(s.ci_macro)}</small>
+                  </td>,
+                ]
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </Reveal>
+  )
+}
+
+function PairTable({ boards }: { boards: TaskBoard[] }) {
+  const cell = (delta: number, ci: [number, number], p: number) => (
+    <td className="r">
+      {signed(delta)}
+      <small>
+        {signed(ci[0])} to {signed(ci[1])} · p {p.toFixed(3)}
+      </small>
+    </td>
+  )
+  return (
+    <Reveal className="tbox">
+      <table className="t">
+        <caption>Paired differences on the same test cases</caption>
+        <thead>
+          <tr>
+            <th scope="col">Difference</th>
+            <th scope="col" className="r">micro-F1</th>
+            <th scope="col" className="r">macro-F1</th>
+          </tr>
+        </thead>
+        <tbody>
+          {boards.flatMap((b) =>
+            b.comparisons.map((c) => (
+              <tr key={`${b.task}-${c.system}-${c.against}`}>
+                <th scope="row">
+                  {capital(NAMES[c.system])} minus {NAMES[c.against]}
+                  <small>{TASKS[b.task]}</small>
+                </th>
+                {cell(c.delta_micro, c.ci_micro, c.p_micro)}
+                {cell(c.delta_macro, c.ci_macro, c.p_macro)}
+              </tr>
+            )),
+          )}
+        </tbody>
+      </table>
+    </Reveal>
+  )
+}
+
+function Tables({ data }: { data: BenchmarkResponse }) {
+  return (
+    <section className="sec" id="numbers" style={{ paddingBottom: 0 }}>
+      <div className="wrap" style={{ display: 'grid', gap: 24 }}>
+        <div className="sec-head" style={{ margin: 0 }}>
+          <Reveal as="h2" className="h2">
+            Every number.
           </Reveal>
-        )}
+          <Reveal as="p" className="lead" d={1}>
+            Micro- and macro-F1 for both tasks, with 95% bootstrap intervals. ECtHR-B micro-F1 was fixed as the headline before any test run.
+          </Reveal>
+        </div>
+        <ScoreTable boards={data.boards} caption={`Test: ${data.cases} frozen cases, each system run once`} />
+        <PairTable boards={data.boards} />
+        <p className="small">p is one-sided: the share of 1,000 resamples in which the first system does not score above the second. An interval that includes zero means no real difference.</p>
+        <ScoreTable boards={data.dev.boards} caption={`Development: ${data.dev.cases} cases, used to build the systems (not the final result)`} />
+        <p className="small">On development cases the graph system scored below vector RAG on articles alleged, and vector RAG’s gain over the model alone did not carry to the test cases.</p>
       </div>
     </section>
   )
@@ -278,7 +380,7 @@ function AsOf({ track }: { track: AsofTrack }) {
             When the date <span className="hl">changes the answer.</span>
           </Reveal>
           <Reveal as="p" className="lead" d={1}>
-            A second, smaller track we built ourselves: {total} questions about the Convention’s own history, each tied to a date and an official source. Same model, prompt and documents for both systems; only the context differs. The graph reads the rule in force on the question’s date, while vector RAG retrieves passages of text.
+            Our own supplementary set, built from the Protocol texts: {total} questions about the Convention’s own history, each tied to a date and an official source. Same model, prompt and documents for both systems; only the context differs. The graph reads the rule in force on the question’s date, while vector RAG retrieves passages of text.
           </Reveal>
         </div>
         <Reveal className="asof" d={1}>
@@ -340,7 +442,7 @@ function AsOf({ track }: { track: AsofTrack }) {
             ))}
           </div>
           <p className="small">
-            Self-made and supplementary, not an official benchmark: the graph’s dated rules were written from the same clauses as the questions. The <a href={`${REPO_URL}/tree/main/bench`}>question file</a>, with each answer’s source, is in the repository.
+            Our own supplementary set, built from the Protocol texts, not an official benchmark: the graph’s dated rules were written from the same clauses as the questions. See <a href={`${REPO_URL}/blob/main/docs/adr/0011-evidence-table-and-as-of-check.md`}>ADR 0011</a> for its limits, and the <a href={`${REPO_URL}/tree/main/bench/asof`}>question file</a> with each answer’s source.
           </p>
         </Reveal>
       </div>
@@ -392,7 +494,7 @@ function Ablation({ data }: { data: BenchmarkResponse }) {
           <i />
         </div>
         <p className="small" style={{ marginTop: 20 }}>
-          The axis starts at {ablation.axis_min} so the differences are visible. Graph against nearest-case voting: {signed(ablation.delta_micro)} points, p = {ablation.p_micro}. Most of these cases also chose the graph’s settings; on the {ablation.held_out_cases} that did not, the difference is {signed(ablation.held_out_delta_micro)} (not significant).
+          The axis starts at {ablation.axis_min} so the differences are visible. Graph scoring against nearest-case voting: {signed(ablation.delta_micro)} points, p = {ablation.p_micro}. Most of these cases also chose the graph’s settings; on the {ablation.held_out_cases} that did not, the difference is {signed(ablation.held_out_delta_micro)} (not significant), so read the gap as tuning fit, not as proven accuracy.
         </p>
       </div>
     </section>
@@ -404,9 +506,9 @@ function Ablation({ data }: { data: BenchmarkResponse }) {
 function Costs({ data }: { data: BenchmarkResponse }) {
   const e = data.efficiency
   const tiles = [
-    { label: 'Tokens per question', value: e.tokens.graph, decimals: 0, note: `vector RAG ${e.tokens.rag.toLocaleString('en-GB')}` },
-    { label: 'Retrieval time, median', value: e.retrieval_p50_s.graph, decimals: 2, suffix: ' s', note: `vector RAG ${e.retrieval_p50_s.rag.toFixed(2)} s` },
-    { label: 'Cost per 1,000 questions', value: e.cost_per_1k_usd.graph, decimals: 2, prefix: '$', note: `vector RAG $${e.cost_per_1k_usd.rag.toFixed(2)}, at the paid price` },
+    { label: 'Tokens per question', value: e.tokens.graph, decimals: 0, note: `vector RAG ${e.tokens.rag.toLocaleString('en-GB')} · model only ${e.tokens.llm_only.toLocaleString('en-GB')}` },
+    { label: 'Model call, median', value: e.model_p50_s.graph, decimals: 2, suffix: ' s', note: `vector RAG ${e.model_p50_s.rag.toFixed(2)} s. Retrieval adds about ${e.retrieval_p50_s.graph.toFixed(1)} s (vector RAG ${e.retrieval_p50_s.rag.toFixed(1)} s), measured on development cases` },
+    { label: 'Cost per 1,000 questions', value: e.cost_per_1k_usd.graph, decimals: 2, prefix: '$', note: `vector RAG $${e.cost_per_1k_usd.rag.toFixed(2)} · model only $${e.cost_per_1k_usd.llm_only.toFixed(2)}, at the paid price` },
     { label: 'Building the graph, once', value: e.graph_build_usd, decimals: 3, prefix: '$', note: `${data.graph_snapshot.nodes.toLocaleString('en-GB')} nodes · about ${e.graph_rebuild_minutes} min to rebuild` },
   ]
   return (
@@ -476,7 +578,7 @@ function Published({ data }: { data: BenchmarkResponse }) {
         <div>
           <div className="sec-head" style={{ marginBottom: 28 }}>
             <Reveal as="h2" className="h2">
-              How we kept it fair
+              How the test was kept fair
             </Reveal>
           </div>
           <Reveal as="ol" className="tline">
@@ -492,9 +594,9 @@ function Published({ data }: { data: BenchmarkResponse }) {
               <b>Ran each final system once</b>
               <p>Same pinned model, same 16,000-character budget for the facts, both tasks, micro and macro F1.</p>
             </li>
-            <li>
+            <li className={data.test_status === 'done' ? 'on' : undefined}>
               <b>Published every run</b>
-              <p>Including the ones that lost. If the free quota runs short, we report the largest prefix every system finished, and say so.</p>
+              <p>Including the ones that lost. All three systems finished all {data.test_cases_planned} cases.</p>
             </li>
           </Reveal>
         </div>
@@ -505,7 +607,7 @@ function Published({ data }: { data: BenchmarkResponse }) {
 
 // ---------- reproduce ----------
 
-const COMMANDS = [`git clone ${REPO_URL}`, 'cd stare', 'make setup', 'make up', 'make index', 'make graph', 'make eval']
+const COMMANDS = [`git clone ${REPO_URL}`, 'cd stare', 'make setup', 'make data', 'make index', 'make up', 'make graph ARGS=--offline', 'make eval']
 const COMMENT = 'replays cached answers, no key needed'
 const SCRIPT = `${COMMANDS.join('\n')}\n${COMMENT}`
 
@@ -553,10 +655,10 @@ function Reproduce() {
       <div className="wrap two" style={{ alignItems: 'center' }}>
         <div className="sec-head" style={{ margin: 0 }}>
           <Reveal as="h2" className="h2">
-            Reproduce it in five commands.
+            Reproduce it with no API key.
           </Reveal>
           <Reveal as="p" className="lead" d={1}>
-            Every model answer is cached in the repository, so the tables rebuild with no API key and match these numbers exactly. Docker runs the graph database.
+            Every model answer is cached in the repository, so the result tables rebuild from the cache and match these numbers. Docker runs the graph database.
           </Reveal>
         </div>
         <Reveal className="term" d={1}>

@@ -1,8 +1,8 @@
 {
-  "split": "dev",
-  "cases": 150,
+  "split": "test",
+  "cases": 300,
   "model": "Gemini 3.5 Flash-Lite",
-  "test_status": "pending",
+  "test_status": "done",
   "test_cases_planned": 300,
   "boards": [
     {
@@ -12,39 +12,96 @@
           "system": "graph",
           "name": "Stare graph",
           "detail": "vector RAG + graph evidence",
-          "micro": 84.3,
-          "macro": 78.4
+          "micro": 81.0,
+          "macro": 76.6,
+          "ci_micro": [
+            78.6,
+            83.6
+          ],
+          "ci_macro": [
+            65.9,
+            78.9
+          ]
         },
         {
           "system": "rag",
           "name": "Vector RAG",
           "detail": "5 similar cases + Convention text",
-          "micro": 86.4,
-          "macro": 80.7
+          "micro": 80.7,
+          "macro": 73.8,
+          "ci_micro": [
+            77.9,
+            83.2
+          ],
+          "ci_macro": [
+            64.6,
+            77.7
+          ]
         },
         {
           "system": "llm_only",
           "name": "Model only",
           "detail": "no retrieval",
-          "micro": 83.4,
-          "macro": 88.6
+          "micro": 82.1,
+          "macro": 72.2,
+          "ci_micro": [
+            79.7,
+            84.5
+          ],
+          "ci_macro": [
+            65.3,
+            77.1
+          ]
         }
       ],
       "comparisons": [
         {
+          "system": "graph",
           "against": "rag",
-          "delta_micro": -2.1,
+          "delta_micro": 0.3,
           "ci_micro": [
-            -4.1,
-            -0.2
+            -1.5,
+            2.1
           ],
-          "p_micro": 0.981,
-          "delta_macro": -2.3,
+          "p_micro": 0.357,
+          "delta_macro": 2.8,
           "ci_macro": [
-            -5,
-            -0.3
+            -0.5,
+            6.5
           ],
-          "p_macro": 0.992
+          "p_macro": 0.076
+        },
+        {
+          "system": "rag",
+          "against": "llm_only",
+          "delta_micro": -1.4,
+          "ci_micro": [
+            -3.5,
+            0.4
+          ],
+          "p_micro": 0.93,
+          "delta_macro": 1.6,
+          "ci_macro": [
+            -3.2,
+            8.1
+          ],
+          "p_macro": 0.352
+        },
+        {
+          "system": "graph",
+          "against": "llm_only",
+          "delta_micro": -1.1,
+          "ci_micro": [
+            -3.1,
+            1.0
+          ],
+          "p_micro": 0.849,
+          "delta_macro": 4.4,
+          "ci_macro": [
+            -1.4,
+            10.2
+          ],
+          "p_macro": 0.146
         }
       ]
     },
@@ -55,52 +112,273 @@
           "system": "graph",
           "name": "Stare graph",
           "detail": "vector RAG + graph evidence",
-          "micro": 75.3,
-          "macro": 68
+          "micro": 73.4,
+          "macro": 69.6,
+          "ci_micro": [
+            69.4,
+            77.4
+          ],
+          "ci_macro": [
+            64.5,
+            73.1
+          ]
         },
         {
           "system": "rag",
           "name": "Vector RAG",
           "detail": "5 similar cases + Convention text",
-          "micro": 75.6,
-          "macro": 69.1
+          "micro": 71.8,
+          "macro": 73.4,
+          "ci_micro": [
+            68.0,
+            75.7
+          ],
+          "ci_macro": [
+            63.2,
+            79.0
+          ]
         },
         {
           "system": "llm_only",
           "name": "Model only",
           "detail": "no retrieval",
-          "micro": 73,
-          "macro": 63.3
+          "micro": 73.8,
+          "macro": 77.7,
+          "ci_micro": [
+            69.9,
+            77.5
+          ],
+          "ci_macro": [
+            64.7,
+            81.0
+          ]
         }
       ],
       "comparisons": [
         {
+          "system": "graph",
           "against": "rag",
-          "delta_micro": -0.3,
+          "delta_micro": 1.7,
           "ci_micro": [
-            -3.7,
-            3.5
+            -1.3,
+            4.6
           ],
-          "p_micro": 0.555,
-          "delta_macro": -1.1,
+          "p_micro": 0.128,
+          "delta_macro": -3.8,
           "ci_macro": [
-            -4.8,
-            2.4
+            -10.0,
+            6.1
           ],
-          "p_macro": 0.711
+          "p_macro": 0.644
         },
         {
+          "system": "rag",
           "against": "llm_only",
-          "delta_micro": 2.3,
-          "ci_micro": null,
-          "p_micro": null,
-          "delta_macro": 4.7,
-          "ci_macro": null,
-          "p_macro": null
+          "delta_micro": -2.0,
+          "ci_micro": [
+            -5.1,
+            0.8
+          ],
+          "p_micro": 0.91,
+          "delta_macro": -4.3,
+          "ci_macro": [
+            -9.5,
+            3.0
+          ],
+          "p_macro": 0.8
+        },
+        {
+          "system": "graph",
+          "against": "llm_only",
+          "delta_micro": -0.4,
+          "ci_micro": [
+            -3.5,
+            2.9
+          ],
+          "p_micro": 0.598,
+          "delta_macro": -8.1,
+          "ci_macro": [
+            -11.1,
+            3.6
+          ],
+          "p_macro": 0.731
         }
       ]
     }
   ],
+  "dev": {
+    "cases": 150,
+    "boards": [
+      {
+        "task": "B",
+        "scores": [
+          {
+            "system": "graph",
+            "name": "Stare graph",
+            "detail": "vector RAG + graph evidence",
+            "micro": 84.3,
+            "macro": 78.4,
+            "ci_micro": [
+              80.9,
+              87.5
+            ],
+            "ci_macro": [
+              64.5,
+              81.5
+            ]
+          },
+          {
+            "system": "rag",
+            "name": "Vector RAG",
+            "detail": "5 similar cases + Convention text",
+            "micro": 86.4,
+            "macro": 80.7,
+            "ci_micro": [
+              83.1,
+              89.4
+            ],
+            "ci_macro": [
+              67.6,
+              83.5
+            ]
+          },
+          {
+            "system": "llm_only",
+            "name": "Model only",
+            "detail": "no retrieval",
+            "micro": 83.4,
+            "macro": 88.6,
+            "ci_micro": [
+              80.0,
+              86.8
+            ],
+            "ci_macro": [
+              68.0,
+              90.9
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "system": "rag",
+            "against": "llm_only",
+            "delta_micro": 2.9,
+            "ci_micro": [
+              0.3,
+              5.5
+            ],
+            "p_micro": 0.016,
+            "delta_macro": -7.9,
+            "ci_macro": [
+              -11.2,
+              3.0
+            ],
+            "p_macro": 0.704
+          },
+          {
+            "system": "graph",
+            "against": "rag",
+            "delta_micro": -2.1,
+            "ci_micro": [
+              -4.1,
+              -0.2
+            ],
+            "p_micro": 0.981,
+            "delta_macro": -2.3,
+            "ci_macro": [
+              -5.0,
+              -0.3
+            ],
+            "p_macro": 0.992
+          }
+        ]
+      },
+      {
+        "task": "A",
+        "scores": [
+          {
+            "system": "graph",
+            "name": "Stare graph",
+            "detail": "vector RAG + graph evidence",
+            "micro": 75.3,
+            "macro": 68.0,
+            "ci_micro": [
+              70.1,
+              80.2
+            ],
+            "ci_macro": [
+              60.3,
+              72.6
+            ]
+          },
+          {
+            "system": "rag",
+            "name": "Vector RAG",
+            "detail": "5 similar cases + Convention text",
+            "micro": 75.6,
+            "macro": 69.1,
+            "ci_micro": [
+              69.2,
+              80.4
+            ],
+            "ci_macro": [
+              60.5,
+              73.9
+            ]
+          },
+          {
+            "system": "llm_only",
+            "name": "Model only",
+            "detail": "no retrieval",
+            "micro": 73.0,
+            "macro": 63.3,
+            "ci_micro": [
+              67.4,
+              78.4
+            ],
+            "ci_macro": [
+              57.5,
+              66.6
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "system": "rag",
+            "against": "llm_only",
+            "delta_micro": 2.6,
+            "ci_micro": [
+              -2.1,
+              6.9
+            ],
+            "p_micro": 0.154,
+            "delta_macro": 5.8,
+            "ci_macro": [
+              -1.4,
+              10.4
+            ],
+            "p_macro": 0.061
+          },
+          {
+            "system": "graph",
+            "against": "rag",
+            "delta_micro": -0.3,
+            "ci_micro": [
+              -3.7,
+              3.5
+            ],
+            "p_micro": 0.555,
+            "delta_macro": -1.1,
+            "ci_macro": [
+              -4.8,
+              2.4
+            ],
+            "p_macro": 0.711
+          }
+        ]
+      }
+    ]
+  },
   "explorer": [
     {
       "id": 387,
@@ -220,7 +498,7 @@
           "line": "1 of 50 similar cases (1% vs 17%, lift 0.1×)"
         }
       ],
-      "verdict": "The graph’s main failure. Its own numbers say Article 8 is far less common than usual here, yet naming it was enough for the model to add it. This is why the graph still trails vector RAG on articles alleged."
+      "verdict": "The graph’s main failure. Its own numbers say Article 8 is far less common than usual here, yet naming it was enough for the model to add it. This pattern is why the graph trailed vector RAG on articles alleged on the development cases."
     }
   ],
   "asof": {
@@ -311,19 +589,31 @@
   },
   "efficiency": {
     "tokens": {
-      "graph": 3970,
-      "rag": 3760
+      "graph": 4044,
+      "rag": 3817,
+      "llm_only": 2711
     },
     "retrieval_p50_s": {
       "graph": 1.1,
       "rag": 0.78
     },
     "cost_per_1k_usd": {
-      "graph": 1.39,
-      "rag": 1.31
+      "graph": 1.41,
+      "rag": 1.33,
+      "llm_only": 1.01
     },
     "graph_build_usd": 0.024,
-    "graph_rebuild_minutes": 3.5
+    "graph_rebuild_minutes": 3.5,
+    "model_p50_s": {
+      "graph": 1.125,
+      "rag": 1.086,
+      "llm_only": 1.312
+    },
+    "model_p95_s": {
+      "graph": 1.69,
+      "rag": 2.451,
+      "llm_only": 2.503
+    }
   },
   "published": [
     {
