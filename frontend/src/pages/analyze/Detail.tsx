@@ -27,7 +27,7 @@ export function Detail({ ref, provision, date, decision, onDecide, onOpenCase }:
   date: string
   decision: Decision | undefined
   onDecide: (decision: VerifyDecision, reason: string) => void
-  onOpenCase: (number: number) => void
+  onOpenCase: (number: number, quote: string) => void
 }) {
   const { graph, sources, status } = provision
   const review = status === 'needs_review'
@@ -138,7 +138,7 @@ export function Detail({ ref, provision, date, decision, onDecide, onOpenCase }:
                 <div className="src__k">{s.label}</div>
                 <blockquote>{s.text}</blockquote>
                 {s.kind === 'case' ? (
-                  <button type="button" className="link" onClick={() => onOpenCase(Number(s.id.slice('case:'.length)))}>
+                  <button type="button" className="btn btn--strong btn--sm src__open" onClick={() => onOpenCase(Number(s.id.slice('case:'.length)), s.text)}>
                     Open the full facts
                   </button>
                 ) : (

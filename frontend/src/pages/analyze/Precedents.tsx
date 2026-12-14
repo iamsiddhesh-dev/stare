@@ -3,7 +3,7 @@ import { Badge } from '../../components/ui'
 import { CASE_NOTE } from './shared'
 
 /** Similar past cases that alleged the article: those it helped, and those it did not. */
-export function Precedents({ data, onOpen }: { data: Data; onOpen: (number: number) => void }) {
+export function Precedents({ data, onOpen }: { data: Data; onOpen: (number: number, quote: string) => void }) {
   const shown = data.supports.length + data.against.length
 
   const column = (title: string, note: string, colour: string, rows: Precedent[], total: number) => (
@@ -20,8 +20,8 @@ export function Precedents({ data, onOpen }: { data: Data; onOpen: (number: numb
             {p.violation ? <Badge tone="ok">Violation found</Badge> : <Badge tone="bad">No violation</Badge>}
             <span>similarity {p.similarity.toFixed(2)}</span>
           </span>
-          <button type="button" className="link" aria-label={`Open past case ${p.number}`} onClick={() => onOpen(p.number)}>
-            Open
+          <button type="button" className="btn btn--strong btn--sm" aria-label={`Open past case ${p.number}`} onClick={() => onOpen(p.number, p.excerpt)}>
+            Open case
           </button>
         </div>
       ))}

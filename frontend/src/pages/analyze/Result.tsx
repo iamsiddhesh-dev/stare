@@ -3,6 +3,7 @@ import { flushSync } from 'react-dom'
 import { Link } from 'react-router-dom'
 import { api } from '../../api'
 import type { AnalyzeRequest, AnalyzeResponse, Provision, VerifyDecision } from '../../api/types'
+import { CopyIcon } from '../../components/art'
 import { Badge, Drawer } from '../../components/ui'
 import { articleName, cx, day } from '../../lib/format'
 import { prefersReducedMotion } from '../../lib/hooks'
@@ -46,7 +47,8 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
   const [problem, setProblem] = useState<string | null>(null)
   const detail = useRef<HTMLElement>(null)
   const handle = useRef<DetailHandle>(null)
-  const [openCase, setOpenCase] = useState<number | null>(null)
+  const [openCase, setOpenCase] = useState<{ number: number; quote: string } | null>(null)
+  const showCase = (number: number, quote: string) => setOpenCase({ number, quote })
 
   const provision = provisions.find((p) => p.id === selected)
   const outside = out_of_scope.find((p) => p.id === selected)
@@ -54,9 +56,11 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
 
   const select = (id: string) => {
     setSelected(id)
-    if (window.innerWidth < 1000) {
-      detail.current?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' })
-    }
+    // A newly picked article is read from its start. Beside the list that is the top of the page;
+    // on a narrow screen the list sits above the article, so it is the article's own top.
+    const behavior = prefersReducedMotion() ? 'instant' : 'smooth'
+    if (window.innerWidth < 1000) detail.current?.scrollIntoView({ behavior, block: 'start' })
+    else window.scrollTo({ top: 0, behavior })
   }
 
   // A number in the summary may belong to another provision: switch to it, then open the source.
@@ -117,7 +121,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
             <button className="btn btn--secondary btn--sm" type="button" onClick={() => setDrawer(true)}>
               Edit facts
             </button>
-            <button className="btn btn--ghost btn--sm" type="button" onClick={onNew}>
+            <button className="btn btn--secondary btn--sm" type="button" onClick={onNew}>
               New analysis
             </button>
           </div>
@@ -157,15 +161,18 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
             ))}
           </div>
           <div className="side-actions">
-            <button className="btn btn--secondary btn--sm" type="button" onClick={() => void copy()}>
-              {copied ?? 'Copy with citations'}
-            </button>
+            <span className="lift">
+              <button className="btn btn--primary btn--sm" type="button" onClick={() => void copy()}>
+                <CopyIcon />
+                {copied ?? 'Copy with citations'}
+              </button>
+            </span>
             {matterId ? (
-              <Link className="btn btn--secondary btn--sm" to={`/app/matters/${matterId}`}>
+              <Link className="btn btn--strong btn--sm" to={`/app/matters/${matterId}`}>
                 Open matter
               </Link>
             ) : (
-              <button className="btn btn--secondary btn--sm" type="button" disabled={saving} onClick={() => void save()}>
+              <button className="btn btn--strong btn--sm" type="button" disabled={saving} onClick={() => void save()}>
                 {saving ? 'Saving…' : 'Save to matter'}
               </button>
             )}
@@ -189,7 +196,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
         </aside>
         <article className="detail" ref={detail} role="tabpanel">
           {provision ? (
-            <Detail key={provision.id} ref={handle} provision={provision} date={result.date} decision={decisions[provision.id]} onDecide={(decision, reason) => void decide(provision.id, decision, reason)} onOpenCase={setOpenCase} />
+            <Detail key={provision.id} ref={handle} provision={provision} date={result.date} decision={decisions[provision.id]} onDecide={(decision, reason) => void decide(provision.id, decision, reason)} onOpenCase={showCase} />
           ) : outside ? (
             <>
               <div className="d-head">
@@ -213,6 +220,8 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
       {result.summary && (
         <Summary
           summary={result.summary}
+          onCopyAll={() => void copy()}
+          copyAllLabel={copied ?? 'Copy with citations'}
           sources={new Set(result.summary.text?.match(/\[\d+\]/g)).size}
           cite={(n) => (
             <button type="button" className="cite" aria-label={`Source ${n}`} onClick={() => jump(n)}>
@@ -228,9 +237,9 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
         Stare is a research tool, not legal advice. Past cases are from the LexGLUE ECtHR dataset (CC BY 4.0).
       </p>
 
-      <CaseDrawer number={openCase} onClose={() => setOpenCase(null)} />
+      <CaseDrawer open={openCase} onClose={() => setOpenCase(null)} />
 
-      <Drawer open={drawer} title="Edit the matter" onClose={() => setDrawer(false)}>
+      <Drawer open={drawer} title="Edit the matter" kicker="Analysis" onClose={() => setDrawer(false)}>
         <form
           className="drawer__b"
           onSubmit={(e) => {
