@@ -3,6 +3,7 @@
   *, *::before, *::after { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 88px; scrollbar-width: thin; scrollbar-color: var(--color-rule-2) transparent; }
   body { margin: 0; background: var(--color-paper); color: var(--color-ink); font: 400 16px/1.6 var(--font-sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  @supports not (overflow: clip) { body { overflow-x: hidden; } }
   ::selection { background: var(--color-hl); color: var(--color-ink); }
   ::-webkit-scrollbar { width: 8px; height: 8px; }
   ::-webkit-scrollbar-track { background: transparent; }
