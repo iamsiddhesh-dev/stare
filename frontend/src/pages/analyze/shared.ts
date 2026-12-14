@@ -40,6 +40,12 @@ export function headline(provisions: Provision[]): string {
   return `${capital(word(likely))} ${applies}; ${word(review)} ${review === 1 ? 'needs' : 'need'} review.`
 }
 
+/** The model read the facts and alleged nothing: whatever is listed comes from similar cases alone. */
+export function modelFoundNothing(result: AnalyzeResponse): boolean {
+  // the engine's own wording for a provision the graph points to and the model did not (engine.py)
+  return result.provisions.length > 0 && result.provisions.every((p) => p.review_reason?.includes('did not find that complaint'))
+}
+
 /** Gibberish or another language: the nearest past cases are not near, so their numbers mean little. */
 export function resemblesNothing(result: AnalyzeResponse): boolean {
   const rows = result.provisions.flatMap((p) => [...p.precedents.supports, ...p.precedents.against])
