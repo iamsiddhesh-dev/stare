@@ -59,8 +59,10 @@ def git_sha() -> str:
         sha = subprocess.run(
             ["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True, cwd=ROOT
         ).stdout.strip()
+        # the run log and the cache grow during a run; only other changes make a run "dirty"
         dirty = subprocess.run(
-            ["git", "status", "--porcelain", "--untracked-files=no"],
+            ["git", "status", "--porcelain", "--untracked-files=no", "--", "."]
+            + [":(exclude)bench/results", ":(exclude)bench/cache"],
             capture_output=True,
             text=True,
             cwd=ROOT,
@@ -68,6 +70,24 @@ def git_sha() -> str:
         return sha + ("-dirty" if dirty else "")
     except OSError:
         return "unknown"
+
+
+def chunk(ids: list[int], offset: int = 0, limit: int | None = None) -> list[int]:
+    """ids[offset:offset + limit]: the test ids are run in chunks, in their frozen order."""
+    return ids[offset : offset + limit] if limit else ids[offset:]
+
+
+def make_run_id(
+    split: str, ids: str, system: str, tag: str, params: dict[str, Any], offset: int = 0
+) -> str:
+    digest = hashlib.sha256(json.dumps(params, sort_keys=True).encode()).hexdigest()[:6]
+    name = f"{split}-test_ids" if split == "test" else f"{split}-{ids}"
+    at = f"-at{offset:03d}" if split == "test" or offset else ""
+    return f"{name}-{system}-{tag or 'run'}{at}-{digest}"
+
+
+def system_params(config: dict[str, Any], system: str, sets: list[str] | None) -> dict[str, Any]:
+    return {**(config["systems"].get(system) or {}), **parse_sets(sets or [])}
 
 
 def parse_sets(pairs: list[str]) -> dict[str, Any]:
@@ -146,10 +166,10 @@ def run(args: argparse.Namespace, config: dict[str, Any], log: bool = True) -> d
         ids = [i for i in sample["dev"] if i not in set(sample["tune"])]
     else:
         ids = dev_ids(config)[args.ids]
-    if args.limit:
-        ids = ids[: args.limit]
+    offset = getattr(args, "offset", 0)
+    ids = chunk(ids, offset, args.limit)
 
-    params = {**(config["systems"].get(args.system) or {}), **parse_sets(args.set or [])}
+    params = system_params(config, args.system, args.set)
     system = make_system(args.system, params)
     model = args.model or config["llm"]["model"]
     provider = args.provider or config["llm"]["provider"]
@@ -220,8 +240,9 @@ def run(args: argparse.Namespace, config: dict[str, Any], log: bool = True) -> d
         "facts_max_chars": budget,
         **summary,
     }
-    config_hash = hashlib.sha256(json.dumps(record["params"], sort_keys=True).encode()).hexdigest()
-    run_id = f"{args.split}-{args.ids}-{args.system}-{args.tag or 'run'}-{config_hash[:6]}"
+    if args.split == "test" or offset:
+        record.update(offset=offset, limit=args.limit)
+    run_id = make_run_id(args.split, args.ids, args.system, args.tag, params, offset)
     record = {
         "run_id": run_id,
         "time": datetime.now(UTC).isoformat(timespec="seconds"),
@@ -360,6 +381,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--split", choices=["dev", "test"], default="dev")
     parser.add_argument("--ids", choices=["dev", "tune", "rest", "all"], default="dev")
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--offset", type=int, default=0, help="skip the first N ids (chunked runs)")
     parser.add_argument("--tag", default="")
     parser.add_argument("--set", action="append", help="override a system parameter: key=value")
     parser.add_argument("--final", action="store_true", help="allow the test split (logged)")

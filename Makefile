@@ -39,9 +39,10 @@ index-bge:
 tune-retrieval:
 	uv run python scripts/tune_retrieval.py
 
-# replays every run in bench/config.yaml eval_suite from the committed cache (no api key)
+# replays the dev suite and the final test runs from the committed cache (no api key)
 eval:
 	uv run python -m bench.run --suite
+	uv run python -m bench.test_report
 
 # same runs, but re-calls the model (needs GEMINI_API_KEY; about 6.5 s per call on the free tier)
 eval-fresh:
