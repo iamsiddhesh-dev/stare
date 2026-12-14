@@ -1,0 +1,19 @@
+name: keep warm
+
+# a free render service sleeps after 15 idle minutes and takes minutes to load again.
+# off until the repository variable KEEP_WARM_URL holds the api's address.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    if: vars.KEEP_WARM_URL != ''
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl --silent --show-error --fail --retry 5 --retry-all-errors --max-time 90 "$URL/health"
+        env:
+          URL: ${{ vars.KEEP_WARM_URL }}
