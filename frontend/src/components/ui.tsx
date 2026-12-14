@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+import { ApiError } from '../api'
 import { useEffect, useRef, useState, type CSSProperties, type ElementType, type ReactNode } from 'react'
 import { useInView, useReducedMotion } from '../lib/hooks'
 import { cx } from '../lib/format'
@@ -146,12 +148,23 @@ export function Loading({ what }: { what: string }) {
 }
 
 export function LoadError({ error, retry }: { error: Error; retry: () => void }) {
+  // Asking again cannot find what is not there. Saved work is cleared when the demo server restarts.
+  const gone = error instanceof ApiError && error.code === 'not_found'
   return (
     <div className="card load-error" role="alert">
-      <p className="body">{error.message}</p>
-      <button className="btn btn--secondary btn--sm" type="button" onClick={retry}>
-        Try again
-      </button>
+      <p className="body">
+        {error.message}
+        {gone && ' It may have been cleared when the demo server restarted.'}
+      </p>
+      {gone ? (
+        <Link className="btn btn--secondary btn--sm" to="/app">
+          Back to matters
+        </Link>
+      ) : (
+        <button className="btn btn--secondary btn--sm" type="button" onClick={retry}>
+          Try again
+        </button>
+      )}
     </div>
   )
 }
