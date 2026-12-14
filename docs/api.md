@@ -58,7 +58,9 @@ counts of the last graph build (a live count scans every edge and times out).
   "pack": "echr", "mode": "full" }
 ```
 
-`pack` is `echr` or `in-bns`. `mode` is `full` (default) or `graph_only`, which skips the language
+`date` is the matter's key date: the date that decides which version of the law applies, such as
+the offence date (India) or the date of the final domestic decision (ECHR filing limit). It is not
+a hearing date. `pack` is `echr` or `in-bns`. `mode` is `full` (default) or `graph_only`, which skips the language
 model: `answer` is `null`, `model` is `null` and every provision is `needs_review`.
 
 The response, shortened:
@@ -99,15 +101,16 @@ The response, shortened:
                  "unit": "months",
                  "versions": [
                    {"value": "6", "valid_from": null, "valid_to": "2022-01-31",
-                    "note": "From the final domestic decision.", "summary": "The original rule."},
+                    "note": "For a final domestic decision taken before 1 February 2022.", "summary": "..."},
                    {"value": "4", "valid_from": "2022-02-01", "valid_to": null,
-                    "note": "Protocol No. 15, ...", "summary": "For final decisions from 1 Feb 2022, ..."}
+                    "note": "For a final domestic decision taken on or after 1 February 2022 ...",
+                     "summary": "..."}
                  ]}]
     }
   }],
   "out_of_scope": [{"id": "18", "title": "Limitation on use of restrictions", "note": "..."}],
   "evidence_table": [{ "...": "info[\"evidence_table\"], all 10 articles" }],
-  "summary": {"text": "... [1][2]. On 3 March 2021 the time limit ... [4].", "hidden": []},
+  "summary": {"text": "... [1][2]. The time limit to apply to the Court runs from ... [4].", "hidden": []},
   "citations_verified": true,
   "citation_count": 14
 }
@@ -151,7 +154,9 @@ Rules the UI relies on:
 3. A second call writes the cited answers, the summary and, at most, two out-of-scope articles
    from the numbered sources. It never writes a source.
 4. The closing sentence of the summary (the filing limit) is written from the graph's dated rule,
-   not by the model.
+   not by the model. The limit goes by the date of the final domestic decision (six months before
+   1 February 2022, four months on or after it), so the sentence gives both and names no matter
+   date.
 
 `graph_only` mode skips both calls: the graph's strong candidates, each `needs_review`, with
 `answer`, `summary` and `model` null.
@@ -206,7 +211,8 @@ needs review). The returned `AuditEvent` is added to the matter that holds the r
 date). `law_changes` is the number of entries in the pack's change log dated after the matter was
 opened; `GET /matters/{id}/law-watch` returns those as `since_opened` and the rest as `earlier`.
 The dates come from the graph's dated rule values. `affects` marks the filing limit when it
-changed while the matter was open and after its relevant date.
+changed while the matter was open; the text says what the matter's key date (`relevant_date`)
+implies.
 
 `MatterDetail.audit` is newest first; `notes` are oldest first.
 
