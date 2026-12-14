@@ -2,9 +2,11 @@
  * The mock backend: canned sample data in the exact shapes of `types.ts`.
  *
  * The Ilyin matter, its quotes and the other matters are illustrative. Benchmark numbers are the
- * real development results (bench/results/dev.md, graph_ablation.md, asof.md). "Stare graph" is the
- * frozen `graph_rag` system: vector RAG's context plus a block of graph evidence.
+ * real development results (bench/results/dev.md, graph_ablation.md, asof.md), read from the same
+ * file the backend serves. "Stare graph" is the frozen `graph_rag` system: vector RAG's context
+ * plus a block of graph evidence.
  */
+import benchmark from '../../../backend/app/data/benchmark.json'
 import { ApiError, type Api } from './client'
 import { SAMPLE_DATE, SAMPLE_FACTS } from './sample'
 import type {
@@ -16,11 +18,14 @@ import type {
   EvidenceRow,
   GraphCandidate,
   GraphPath,
+  IndiaPack,
   InForce,
   LawChange,
   MatterDetail,
   MatterStats,
   MatterSummary,
+  Precedent,
+  Precedents,
   Provision,
   Source,
   SourceKind,
@@ -35,6 +40,8 @@ const P15_URL = 'https://www.echr.coe.int/documents/d/echr/Protocol_15_ENG'
 /** The day the sample data was written; matter statistics are counted from it. */
 const TODAY = '2026-12-13'
 const NOW = `${TODAY}T15:10:00+05:30`
+
+const BENCHMARK = benchmark as BenchmarkResponse
 
 const clone = <T>(value: T): T => structuredClone(value)
 
@@ -61,7 +68,8 @@ function fail(code: ApiErrorCode, message: string): never {
 
 function source(n: number, kind: SourceKind, id: string, label: string, text: string): Source {
   // The case quotes are illustrative, so they do not link to a real record.
-  return { n, kind, id, label, text, url: kind === 'convention' ? CONVENTION_URL : null }
+  const url = kind === 'convention' ? CONVENTION_URL : kind === 'protocol' ? P15_URL : null
+  return { n, kind, id, label, text, url, node: id, evidence: id }
 }
 
 const SOURCES = {
@@ -72,7 +80,54 @@ const SOURCES = {
   case30: source(5, 'case', 'case:30', 'Past case · LexGLUE #30 · similarity 0.33 · alleged Articles 10 and 5', '“The applicant, the editor of a local newspaper, was detained two days after publishing a series of reports on the conduct of the regional administration.”'),
   art6: source(6, 'convention', 'echr:6', 'Convention text · Article 6 § 3(c)', '“Everyone charged with a criminal offence has the following minimum rights: … to defend himself in person or through legal assistance of his own choosing …”'),
   case2290: source(7, 'case', 'case:2290', 'Past case · LexGLUE #2290 · similarity 0.36 · alleged Articles 6 and 5', '“The applicant was questioned by the police without a lawyer during the first two days of his custody. The trial court later relied on those statements.”'),
+  filing: source(8, 'protocol', 'echr:P15-4', 'Protocol No. 15, Article 4 · the filing limit', '“In Article 35, paragraph 1 of the Convention, the words ‘within a period of six months’ shall be replaced by the words ‘within a period of four months’.”'),
 }
+
+// Illustrative precedents: [case number, similarity, excerpt].
+type Row = [number, number, string]
+const PRECEDENTS: Record<string, { pro: Row[]; con: Row[] }> = {
+  '5': {
+    pro: [
+      [4211, 0.41, 'Detention extended four times; the court cited only the gravity of the charges and never the applicant’s own circumstances.'],
+      [917, 0.38, 'Appeals against detention orders were dismissed in summary form, without a hearing or reasons.'],
+      [5530, 0.35, 'A journalist was held for eleven months while requests for release went unanswered.'],
+    ],
+    con: [
+      [2788, 0.37, 'Pre-trial detention of thirteen months, reviewed by a court every two months with reasons given each time.'],
+      [6104, 0.31, 'Detention found justified by a concrete risk of absconding, assessed afresh at each extension.'],
+    ],
+  },
+  '10': {
+    pro: [
+      [30, 0.33, 'An editor was detained two days after publishing reports on the conduct of the regional administration.'],
+      [7342, 0.3, 'A blogger was prosecuted for posts criticising local officials; the sanction was found disproportionate.'],
+    ],
+    con: [[1189, 0.29, 'A journalist was convicted for publishing a private individual’s medical records; the interference was found necessary.']],
+  },
+  '6': {
+    pro: [[2290, 0.36, 'Statements given without a lawyer in the first two days of custody were later relied on at trial.']],
+    con: [
+      [8015, 0.34, 'No lawyer for the first 24 hours, but nothing said then was used, and the trial as a whole was found fair.'],
+      [3377, 0.32, 'Early restriction on access to a lawyer was justified by an urgent need to prevent harm, and the trial was fair.'],
+    ],
+  },
+}
+
+function precedents(article: string): Precedents {
+  const rows = (list: Row[], violation: boolean): Precedent[] =>
+    list.map(([number, similarity, excerpt]) => ({ id: `case:${number}`, number, similarity, excerpt, violation, url: `/cases/${number}` }))
+  const found = PRECEDENTS[article]
+  return {
+    supports: rows(found.pro, true),
+    against: rows(found.con, false),
+    supports_total: found.pro.length,
+    against_total: found.con.length,
+    seeds: 50,
+    query: "MATCH (c:Entity)-[r:RELATES]->(a:Entity) WHERE c.id IN $ids AND r.etype = $t AND r.is_current = true RETURN c.sid AS case_id, a.sid AS article",
+  }
+}
+
+const SUMMARY = 'On these facts, Article 5 likely applies: fourteen months of pre-trial detention without any review of its lawfulness, and release refused without reasons [1][2][3]. Article 10 likely applies too, because the arrest followed articles criticising the regional government [4][5]. Article 6 needs counsel’s review: the 48 hours without a lawyer matter only if charges followed and anything said was used later [6][7]. On 3 March 2021 the time limit to apply to the Court was six months from the final domestic decision; it became four months for decisions from 1 February 2022 [8].'
 
 interface Mid {
   kind: 'concept' | 'precedent'
@@ -154,7 +209,7 @@ function inForce(date: string): InForce {
 
 function provisions(date: string): Provision[] {
   const in_force = inForce(date)
-  return [
+  const found: Omit<Provision, 'precedents' | 'citations'>[] = [
     {
       id: '5',
       title: 'Right to liberty and security',
@@ -176,7 +231,7 @@ function provisions(date: string): Provision[] {
         { kind: 'concept', label: '“pre-trial detention”', caption: 'Concept · lift 3.1×', cites: [1], edge: 'engages' },
         { kind: 'precedent', label: '27 of 50 similar cases', caption: 'Precedent · lift 3.2×', cites: [2, 3], edge: 'alleged' },
       ]),
-      sources: [SOURCES.art5, SOURCES.case4211, SOURCES.case917],
+      sources: [SOURCES.art5, SOURCES.case4211, SOURCES.case917, SOURCES.filing],
       in_force,
     },
     {
@@ -200,7 +255,7 @@ function provisions(date: string): Provision[] {
         { kind: 'concept', label: '“publishing articles”', caption: 'Concept · lift 2.4×', cites: [4], edge: 'engages' },
         { kind: 'precedent', label: '11 of 50 similar cases', caption: 'Precedent · lift 2.1×', cites: [5], edge: 'alleged' },
       ]),
-      sources: [SOURCES.art10, SOURCES.case30],
+      sources: [SOURCES.art10, SOURCES.case30, SOURCES.filing],
       in_force,
     },
     {
@@ -224,10 +279,15 @@ function provisions(date: string): Provision[] {
         { kind: 'concept', label: '“access to a lawyer”', caption: 'Concept · lift 1.4×', cites: [6], edge: 'engages' },
         { kind: 'precedent', label: '14 of 50 similar cases', caption: 'Precedent · lift 0.5×', cites: [7], edge: 'alleged', weak: true },
       ]),
-      sources: [SOURCES.art6, SOURCES.case2290],
+      sources: [SOURCES.art6, SOURCES.case2290, SOURCES.filing],
       in_force,
     },
   ]
+  return found.map((p) => ({
+    ...p,
+    precedents: precedents(p.id),
+    citations: { verified: p.sources.length, hidden: [] },
+  }))
 }
 
 type EvidenceTuple = [string, string, number, number, number, [string, number][], number]
@@ -289,8 +349,28 @@ function analysis(request: AnalyzeRequest, runId: string): AnalyzeResponse {
       },
     ],
     evidence_table: EVIDENCE,
+    summary: graphOnly ? null : { text: SUMMARY, hidden: [] },
+    citations_verified: true,
+    citation_count: new Set(found.flatMap((p) => [...p.sources.map((s) => s.id), ...p.precedents.supports.map((c) => c.id), ...p.precedents.against.map((c) => c.id)])).size,
     sample: true,
   }
+}
+
+// ---------- the India preview pack ----------
+
+const INDIA_PACK: IndiaPack = {
+  effective_from: '2024-07-01',
+  sample: true,
+  source_label: 'BPR&D comparison table of the BNS and the IPC',
+  source_url: 'https://www.keralaprisons.gov.in/userfiles/act-and-rules/comparison_summary_BNS_to_IPC.pdf',
+  rows: [
+    { offence: 'Murder, punishment', ipc: ['302'], bns: ['103(1)'], change: 'renumbered', summary: 'Renumbered. A separate new sub-section, 103(2), covers murder by a group.' },
+    { offence: 'Cheating', ipc: ['420'], bns: ['318(4)'], change: 'renumbered', summary: 'Same offence and punishment under a new number.' },
+    { offence: 'Theft, punishment', ipc: ['379'], bns: ['303(2)'], change: 'changed', summary: 'The punishment provision changed. Compare both texts.' },
+    { offence: 'Cruelty by husband or relatives', ipc: ['498A'], bns: ['85', '86'], change: 'changed', summary: 'Split in two: the definition of cruelty moves to section 86.' },
+    { offence: 'Dowry death', ipc: ['304B'], bns: ['80'], change: 'renumbered', summary: 'Same offence and punishment under a new number.' },
+    { offence: 'Sedition', ipc: ['124A'], bns: [], change: 'deleted', summary: 'Sedition is deleted. Section 152 is a new offence, not its renumbering.' },
+  ],
 }
 
 // ---------- matters ----------
@@ -386,161 +466,6 @@ function stats(): MatterStats {
     awaiting_review: matters.filter((m) => m.open_reviews > 0).length,
     hearings_60d: matters.filter((m) => m.next_hearing && m.next_hearing >= TODAY && m.next_hearing <= limit).length,
   }
-}
-
-// ---------- benchmark: development results ----------
-
-const BENCHMARK: BenchmarkResponse = {
-  split: 'dev',
-  cases: 150,
-  model: MODEL,
-  test_status: 'pending',
-  test_cases_planned: 300,
-  boards: [
-    {
-      task: 'B',
-      scores: [
-        { system: 'graph', name: 'Stare graph', detail: 'vector RAG + graph evidence', micro: 84.3, macro: 78.4 },
-        { system: 'rag', name: 'Vector RAG', detail: '5 similar cases + Convention text', micro: 86.4, macro: 80.7 },
-        { system: 'llm_only', name: 'Model only', detail: 'no retrieval', micro: 83.4, macro: 88.6 },
-      ],
-      comparisons: [
-        { against: 'rag', delta_micro: -2.1, ci_micro: [-4.1, -0.2], p_micro: 0.981, delta_macro: -2.3, ci_macro: [-5.0, -0.3], p_macro: 0.992 },
-      ],
-    },
-    {
-      task: 'A',
-      scores: [
-        { system: 'graph', name: 'Stare graph', detail: 'vector RAG + graph evidence', micro: 75.3, macro: 68.0 },
-        { system: 'rag', name: 'Vector RAG', detail: '5 similar cases + Convention text', micro: 75.6, macro: 69.1 },
-        { system: 'llm_only', name: 'Model only', detail: 'no retrieval', micro: 73.0, macro: 63.3 },
-      ],
-      comparisons: [
-        { against: 'rag', delta_micro: -0.3, ci_micro: [-3.7, 3.5], p_micro: 0.555, delta_macro: -1.1, ci_macro: [-4.8, 2.4], p_macro: 0.711 },
-        // dev.md has no paired test for graph against model only: these are the score differences.
-        { against: 'llm_only', delta_micro: 2.3, ci_micro: null, p_micro: null, delta_macro: 4.7, ci_macro: null, p_macro: null },
-      ],
-    },
-  ],
-  explorer: [
-    {
-      id: 387,
-      title: 'Injuries in police custody',
-      summary: 'Both systems match the Court',
-      facts_excerpt: 'At around 10 p.m. on 6 October 2006 the applicant was arrested on the street. He was handcuffed and taken to the police station … According to Ms P. and two other female witnesses, the applicant had no injuries before his arrest …',
-      gold: ['3', '5'],
-      graph: ['3', '5'],
-      rag: ['3', '5'],
-      candidates: [
-        { article: '3', lift: 5.173, line: '50 of 50 similar cases alleged it (100% vs 19% of all cases, lift 5.2×)' },
-        { article: '5', lift: 1.083, line: '8 of 50 similar cases (20% vs 18%, lift 1.1×); facts mention “liberty”' },
-        { article: '6', lift: 0.382, line: '12 of 50 similar cases (23% vs 60%, lift 0.4×)' },
-      ],
-      verdict: 'Both answers are exactly the Court’s. Article 5 is only about as common as usual among the neighbours, but the facts carry it. An earlier version of the graph, which replaced vector RAG’s context instead of adding to it, missed it.',
-    },
-    {
-      id: 367,
-      title: 'A father’s contact with his son',
-      summary: 'Graph right, vector RAG adds Article 6',
-      facts_excerpt: 'The applicant’s son, D., was born on 18 July 1998. The applicant and D.’s mother, Ms K., separated in 1999 … Since 1999, the parents have been in dispute over contact and custody …',
-      gold: ['8'],
-      graph: ['8'],
-      rag: ['6', '8'],
-      candidates: [
-        { article: '6', lift: 0.959, line: '25 of 50 similar cases alleged it (58% vs 60% of all cases, lift 1.0×)' },
-        { article: '8', lift: 6.602, line: '44 of 50 similar cases (77% vs 12%, lift 6.6×)' },
-        { article: '10', lift: 1.065, line: '1 of 50 similar cases (5% vs 5%, lift 1.1×)' },
-      ],
-      verdict: 'Vector RAG copied Article 6 from its neighbours, as it often does: Article 6 is alleged in 60% of all cases. The graph’s numbers say it is no more common here than anywhere, and the model left it out.',
-    },
-    {
-      id: 6,
-      title: 'Opposition activists detained',
-      summary: 'Graph adds Article 8',
-      facts_excerpt: 'At the material time the applicants were members of the main opposition parties or groups in the country … The year 2011 was marked by an increased number of opposition demonstrations …',
-      gold: ['5', '6', '11'],
-      graph: ['5', '6', '8', '11'],
-      rag: ['5', '6', '11'],
-      candidates: [
-        { article: '5', lift: 5.008, line: '22 of 50 similar cases alleged it (90% vs 18% of all cases, lift 5.0×)' },
-        { article: '6', lift: 1.558, line: '30 of 50 similar cases (94% vs 60%, lift 1.6×); facts mention “legal assistance”' },
-        { article: '8', lift: 0.139, line: '3 of 50 similar cases (2% vs 12%, lift 0.1×); facts mention “home”' },
-        { article: '11', lift: 48.189, line: '17 of 50 similar cases (87% vs 2%, lift 48.2×); facts mention “police”' },
-        { article: 'P1-1', lift: 0.057, line: '1 of 50 similar cases (1% vs 17%, lift 0.1×)' },
-      ],
-      verdict: 'The graph’s main failure. Its own numbers say Article 8 is far less common than usual here, yet naming it was enough for the model to add it. This is why the graph still trails vector RAG on articles alleged.',
-    },
-  ],
-  asof: {
-    status: 'done',
-    questions_total: 33,
-    model: 'Gemini 3.1 Flash-Lite',
-    graph_correct: 33,
-    rag_correct: 21,
-    examples: [
-      {
-        id: 'significant-disadvantage@2010-05-31',
-        date: '2010-05-31',
-        question: 'An application is examined for admissibility on 31 May 2010. Does Article 35 § 3 of the Convention, as in force on that date, allow the Court to declare it inadmissible because the applicant has not suffered a significant disadvantage?',
-        answer: 'No',
-        unit: 'not yet',
-        source: 'Article 35 § 3(b) was added by Protocol No. 14, in force from 1 June 2010.',
-        graph_correct: true,
-        rag_correct: false,
-      },
-      {
-        id: 'filing-limit@2021-08-01',
-        date: '2021-08-01',
-        question: 'The final domestic decision in the applicant’s case was taken on 1 August 2021. Under Article 35 § 1 of the Convention, within what period from that decision must the application be lodged with the Court?',
-        answer: '6',
-        unit: 'months',
-        source: 'Protocol No. 15 is in force from this day, but its four-month limit applies only to final decisions from 1 February 2022.',
-        graph_correct: true,
-        rag_correct: false,
-      },
-      {
-        id: 'filing-limit@2022-02-01',
-        date: '2022-02-01',
-        question: 'The final domestic decision in the applicant’s case was taken on 1 February 2022. Under Article 35 § 1 of the Convention, within what period from that decision must the application be lodged with the Court?',
-        answer: '4',
-        unit: 'months',
-        source: 'Protocol No. 15, Article 4, amending Article 35 § 1; applies to final decisions from 1 February 2022.',
-        graph_correct: true,
-        rag_correct: true,
-      },
-    ],
-  },
-  ablation: {
-    cases: 1000,
-    axis_min: 70,
-    axis_max: 78,
-    delta_micro: 2.2,
-    p_micro: 0.001,
-    held_out_delta_micro: -0.4,
-    held_out_cases: 200,
-    steps: [
-      { name: 'Nearest-case voting', detail: '10 most similar cases vote', micro: 73.5, role: 'step' },
-      { name: 'Graph: precedent only', detail: '50 similar cases, weighted', micro: 74.7, role: 'step' },
-      { name: '+ base-rate correction', detail: 'discount articles common everywhere', micro: 75.5, role: 'step' },
-      { name: '+ legal concepts', detail: 'the scoring in use', micro: 75.8, role: 'frozen' },
-      { name: '+ co-allegation edges', detail: 'tried, left out', micro: 74.9, role: 'dropped' },
-      { name: '+ Article 14 hold-back', detail: 'tried, left out', micro: 75.6, role: 'dropped' },
-    ],
-  },
-  efficiency: {
-    tokens: { graph: 3970, rag: 3760 },
-    retrieval_p50_s: { graph: 1.1, rag: 0.78 },
-    cost_per_1k_usd: { graph: 1.39, rag: 1.31 },
-    graph_build_usd: 0.024,
-    graph_rebuild_minutes: 3.5,
-  },
-  published: [
-    { system: 'Legal-BERT, fine-tuned', source: 'LexGLUE paper', micro: 80.4, macro: 74.7 },
-    { system: 'TF-IDF and SVM', source: 'LexGLUE paper', micro: 73.0, macro: 63.8 },
-    { system: 'ChatGPT, zero-shot', source: 'arXiv 2304.12202', micro: 62.8, macro: 55.3 },
-    { system: 'Random', source: 'LexGLUE paper', micro: 15.0, macro: 12.5 },
-  ],
-  graph_snapshot: SNAPSHOT,
 }
 
 // ---------- the API ----------
@@ -656,5 +581,24 @@ export const mockApi: Api = {
   async benchmark() {
     await sleep(80)
     return clone(BENCHMARK)
+  },
+
+  async getCase(number) {
+    await sleep(120)
+    const all = Object.values(PRECEDENTS).flatMap((p) => [...p.pro, ...p.con])
+    const found = all.find(([n]) => n === number) ?? fail('not_found', 'No past case has this number.')
+    return {
+      id: `case:${number}`,
+      number,
+      facts: [found[2]],
+      alleged: [],
+      violated: [],
+      source: 'Illustrative sample, not the dataset’s text',
+    }
+  },
+
+  async indiaPack() {
+    await sleep(100)
+    return clone(INDIA_PACK)
   },
 }

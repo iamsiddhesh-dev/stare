@@ -92,7 +92,7 @@ export interface GraphPath {
   edges: PathEdge[]
 }
 
-export type SourceKind = 'convention' | 'case'
+export type SourceKind = 'convention' | 'case' | 'protocol'
 
 export interface Source {
   /** Citation number, unique within one analysis; `[n]` in answer text points here. */
@@ -102,7 +102,55 @@ export interface Source {
   id: string
   label: string
   text: string
+  /** An official page, or `/cases/<n>` (a path on the API) for a past case. */
   url: string | null
+  /** The graph node the citation resolved to before it was shown. */
+  node: string
+  /** The SelfGraph evidence record for a text; a past case is its own evidence. */
+  evidence: string
+}
+
+/** A similar past case that alleged the article, and what the Court found on it. */
+export interface Precedent {
+  /** `case:<n>`. */
+  id: string
+  number: number
+  similarity: number
+  /** The paragraph of that case closest to these facts, shortened. */
+  excerpt: string
+  violation: boolean
+  url: string
+}
+
+export interface Precedents {
+  /** Alleged and found violated: the closest few. */
+  supports: Precedent[]
+  /** Alleged, but no violation found: the closest few. */
+  against: Precedent[]
+  supports_total: number
+  against_total: number
+  /** How many similar cases were read. */
+  seeds: number
+  /** The graph query the split comes from (ALLEGES and VIOLATES edges). */
+  query: string
+}
+
+/** Something the model wrote that did not resolve, and was removed. */
+export interface HiddenCitation {
+  ref: string
+  reason: string
+}
+
+export interface CitationCheck {
+  /** Sources shown with this provision, each resolved in the graph. */
+  verified: number
+  hidden: HiddenCitation[]
+}
+
+/** One paragraph about the whole matter; its `[n]` markers point at the provisions' sources. */
+export interface MatterSummaryText {
+  text: string | null
+  hidden: HiddenCitation[]
 }
 
 export interface RuleVersion {
@@ -150,6 +198,8 @@ export interface Provision {
   graph: GraphCandidate | null
   paths: GraphPath[]
   sources: Source[]
+  precedents: Precedents
+  citations: CitationCheck
   in_force: InForce
 }
 
@@ -182,6 +232,11 @@ export interface AnalyzeResponse {
   provisions: Provision[]
   out_of_scope: OutOfScopeProvision[]
   evidence_table: EvidenceRow[]
+  summary: MatterSummaryText | null
+  /** Every document shown resolved in the graph, and every `[n]` has a source. */
+  citations_verified: boolean
+  /** Distinct documents shown (sources and precedents). */
+  citation_count: number
   /** True when the answer is canned sample data, not an analysis of `facts`. */
   sample: boolean
 }
@@ -312,6 +367,36 @@ export interface VerifyRequest {
   decision: VerifyDecision
   reason?: string
   by: string
+}
+
+// ---------- past cases and packs ----------
+
+export interface CaseDetail {
+  id: string
+  number: number
+  /** The facts paragraphs as LexGLUE has them. */
+  facts: string[]
+  alleged: ArticleId[]
+  violated: ArticleId[]
+  source: string
+}
+
+export interface PackMapping {
+  offence: string
+  ipc: string[]
+  bns: string[]
+  change: 'renumbered' | 'changed' | 'new' | 'deleted'
+  summary: string
+}
+
+export interface IndiaPack {
+  /** The day the Bharatiya Nyaya Sanhita came into force. */
+  effective_from: string
+  /** True while the rows are illustrative, not read from the sourced table. */
+  sample: boolean
+  source_label: string
+  source_url: string
+  rows: PackMapping[]
 }
 
 // ---------- benchmark ----------
