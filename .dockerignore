@@ -1,0 +1,12 @@
+# allow-list: only what infra/Dockerfile copies reaches the build (never .env or data/)
+*
+!pyproject.toml
+!uv.lock
+!core
+!backend
+!bench/__init__.py
+!bench/metrics.py
+!bench/config.yaml
+!bench/results/graph_build.json
+!infra
+**/__pycache__
