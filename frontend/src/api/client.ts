@@ -5,7 +5,9 @@ import type {
   ApiErrorCode,
   AuditEvent,
   BenchmarkResponse,
+  CaseDetail,
   HealthResponse,
+  IndiaPack,
   LawWatchResponse,
   MatterDetail,
   MatterNote,
@@ -27,6 +29,8 @@ export interface Api {
   addNote(id: string, note: { by: string; text: string }): Promise<MatterNote>
   lawWatch(id: string): Promise<LawWatchResponse>
   benchmark(): Promise<BenchmarkResponse>
+  getCase(number: number): Promise<CaseDetail>
+  indiaPack(): Promise<IndiaPack>
 }
 
 export class ApiError extends Error {
@@ -86,5 +90,7 @@ export function httpApi(base: string): Api {
     addNote: (id, note) => send('POST', `/matters/${enc(id)}/notes`, note),
     lawWatch: (id) => call(`/matters/${enc(id)}/law-watch`),
     benchmark: () => call('/benchmark'),
+    getCase: (number) => call(`/cases/${number}`),
+    indiaPack: () => call('/packs/in-bns'),
   }
 }
