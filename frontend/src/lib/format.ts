@@ -29,6 +29,14 @@ export function articleName(id: string): string {
   return id === 'P1-1' ? 'Protocol 1, Art. 1' : `Article ${id}`
 }
 
+/** A source id as a reader would name it: `case:5356` -> `LexGLUE #5356`. */
+export function sourceName(id: string): string {
+  if (id.startsWith('case:')) return `LexGLUE #${id.slice(5)}`
+  const protocol = /^echr:P(\d+)-(\d+)$/.exec(id)
+  if (protocol) return protocol[1] === '1' ? `Protocol 1, Art. ${protocol[2]}` : `Protocol ${protocol[1]}, Art. ${protocol[2]}`
+  return id.startsWith('echr:') ? `Art. ${id.slice(5)}` : id
+}
+
 /** The same bands as `lift_words` in core/retrievers/graph.py. */
 export function liftWords(lift: number): string {
   if (lift >= 1.2) return 'more common than usual for cases like this'

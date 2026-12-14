@@ -13,7 +13,7 @@ import { Detail, type Decision, type DetailHandle } from './Detail'
 import { Evidence } from './Evidence'
 import { PackNotice } from './PackNotice'
 import { Summary } from './Summary'
-import { CASE_NOTE, FACTS_LIMIT, KEY_DATE_HINT, MIN_KEY_DATE, PACKS, headline, packName, resemblesNothing, shortTitle } from './shared'
+import { CASE_NOTE, FACTS_LIMIT, KEY_DATE_HINT, MIN_KEY_DATE, PACKS, headline, modelFoundNothing, packName, resemblesNothing, shortTitle } from './shared'
 
 const USER = 'A. Novak'
 
@@ -53,6 +53,8 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
   const showCase = (number: number, quote: string) => setOpenCase({ number, quote })
 
   const provision = provisions.find((p) => p.id === selected)
+  const unlike = resemblesNothing(result)
+  const nothing = !unlike && modelFoundNothing(result)
   const kept = provisions.filter((p) => decisions[p.id]?.decision !== 'removed')
 
   const select = (id: string) => {
@@ -98,8 +100,10 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
     setSaving(true)
     setProblem(null)
     try {
-      const words = result.facts.split(/\s+/).slice(0, 6).join(' ')
-      const matter = await api.createMatter({ title: `${words}…`, facts: result.facts, relevant_date: result.date, pack: result.pack, run_id: result.run_id })
+      // a title a list can be read by; counsel renames it on the matter page
+      const main = provisions.find((p) => p.status === 'likely') ?? provisions[0]
+      const title = `${main ? shortTitle(main.title).replace(/ \(.*\)$/, '') : 'New matter'}, ${day(result.date)}`
+      const matter = await api.createMatter({ title, facts: result.facts, relevant_date: result.date, pack: result.pack, run_id: result.run_id })
       setMatterId(matter.id)
     } catch {
       setProblem('The matter could not be saved. Try again.')
@@ -131,10 +135,12 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
 
       <div className="wrap res" style={{ maxWidth: 1320 }}>
         <aside className="res__side" aria-label="Provisions">
-          <h1>{headline(kept)}</h1>
-          {resemblesNothing(result) && (
+          <h1>{unlike ? 'These facts resemble no past case.' : nothing ? 'No complaint found in these facts.' : headline(kept)}</h1>
+          {(unlike || nothing) && (
             <div className="review" role="status">
-              <b>Treat these numbers with care.</b> These facts resemble no past case. Write them in English: what happened, when and to whom.
+              {unlike
+                ? 'Treat the list below with care: its numbers come from unrelated cases. Write the facts in English: what happened, when and to whom.'
+                : 'The model found none. The articles below are only what similar past cases point to. For a real matter, say what happened, who did it and when.'}
             </div>
           )}
           <div className="plist" role="tablist" aria-label="Provisions, ranked">
@@ -216,7 +222,8 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
         </article>
       </div>
 
-      {result.summary && (
+      {/* a paragraph about provisions nobody alleged would only mislead */}
+      {result.summary && !unlike && !nothing && (
         <Summary
           summary={result.summary}
           onCopyAll={() => void copy()}

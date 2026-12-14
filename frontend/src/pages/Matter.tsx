@@ -5,7 +5,7 @@ import type { LawChange, LawWatchResponse, MatterDetail, MatterPatch, MatterStat
 import { PixelIcon } from '../components/art'
 import { Header } from '../components/chrome'
 import { Badge, Drawer, LoadError, Loading, Reveal } from '../components/ui'
-import { clock, day, paddedDay } from '../lib/format'
+import { clock, day, paddedDay, sourceName } from '../lib/format'
 import { useAsync, useTitle } from '../lib/hooks'
 
 const STATUSES: MatterStatus[] = ['Intake', 'Drafting application', 'Filed', 'Awaiting judgment']
@@ -174,12 +174,12 @@ function Page({ matter, watch, watchFailed, onChange }: {
                   <tbody>
                     {matter.audit.map((event) => (
                       <tr key={event.id}>
-                        <td className="d">
+                        <td className="d" data-l="When">
                           {day(event.at)}
                           <br />
                           <span className="s">{clock(event.at)}</span>
                         </td>
-                        <td>
+                        <td data-l="Event">
                           {event.event}
                           {event.detail && (
                             <>
@@ -188,7 +188,7 @@ function Page({ matter, watch, watchFailed, onChange }: {
                             </>
                           )}
                         </td>
-                        <td className={event.built_with_detail ? undefined : 's'}>
+                        <td data-l="Model and graph" className={event.built_with_detail ? undefined : 's'}>
                           {event.built_with}
                           {event.built_with_detail && (
                             <>
@@ -197,8 +197,8 @@ function Page({ matter, watch, watchFailed, onChange }: {
                             </>
                           )}
                         </td>
-                        <td className="ids">{event.sources.join(', ')}</td>
-                        <td className={event.by === 'Stare' ? 's' : undefined}>{event.by}</td>
+                        <td className="ids" data-l="Sources used">{event.sources.map(sourceName).join(', ')}</td>
+                        <td data-l="By" className={event.by === 'Stare' ? 's' : undefined}>{event.by}</td>
                       </tr>
                     ))}
                   </tbody>
