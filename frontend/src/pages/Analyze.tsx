@@ -7,6 +7,7 @@ import { PixelIcon } from '../components/art'
 import { Header } from '../components/chrome'
 import { clock, cx, day } from '../lib/format'
 import { useTitle } from '../lib/hooks'
+import { PackNotice } from './analyze/PackNotice'
 import { Result } from './analyze/Result'
 import { EMPTY_REQUEST, FACTS_LIMIT, KEY_DATE_HINT, PACKS, packName } from './analyze/shared'
 
@@ -188,6 +189,7 @@ function Compose({ draft, onChange, onSubmit }: {
   onSubmit: () => void
 }) {
   const facts = useRef<HTMLTextAreaElement>(null)
+  const preview = draft.pack !== 'echr'
   return (
     <section className="v" aria-label="New analysis">
       <div className="col">
@@ -236,11 +238,12 @@ function Compose({ draft, onChange, onSubmit }: {
               </select>
             </div>
             <span className="go lift">
-              <button className="btn btn--primary" type="submit">
+              <button className="btn btn--primary" type="submit" disabled={preview}>
                 Analyze
               </button>
             </span>
           </div>
+          {preview && <PackNotice className="composer__hint" />}
           <p className="composer__hint" id="date-hint">
             <b>Key date:</b> {KEY_DATE_HINT}
           </p>
