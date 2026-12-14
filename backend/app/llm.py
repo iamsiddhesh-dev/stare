@@ -1,8 +1,8 @@
 """The model behind the API: the benchmark's cached client, tuned for a web request.
 
-Two caches. ``backend/demo_cache`` is committed: it holds the answers for the sample matter, so
-"Try a sample" works with no key and no quota. Everything else is cached under the state
-directory. A request never waits out a long backoff: after one retry it fails with
+Two caches. ``backend/demo_cache`` is committed: it holds the answers for the example matters on
+the Analyze screen, so they work with no key, no quota and no wait. Everything else is cached
+under the state directory. A request never waits out a long backoff: after one retry it fails with
 ``llm_unavailable`` and the UI offers the graph-only result.
 """
 

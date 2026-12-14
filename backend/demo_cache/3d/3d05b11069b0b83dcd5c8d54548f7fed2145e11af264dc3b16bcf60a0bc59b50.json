@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant complained about the length and effectiveness of the court proceedings concerning contact enforcement.\",\n    \"8\": \"The State's failure to effectively enforce the applicant's contact rights breached his right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 2089,
+ "completion_tokens": 99,
+ "latency_s": 1.078
+}

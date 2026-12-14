@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"provisions\": {\n    \"Article 3\": {\n      \"answer\": \"The applicant alleges he suffered physical abuse by police officers who handcuffed him, beat the soles of his feet and ribs, and denied him water to extract a confession [2][3]. A medical examination the following day confirmed fractured ribs and extensive bruising, while the authorities failed to conduct a proper criminal investigation into these allegations [1].\",\n      \"review_question\": null\n    }\n  },\n  \"summary\": \"The applicant was taken to a police station on suspicion of theft and subjected to severe physical abuse by officers to force a confession [2][3]. Despite medical evidence documenting his rib fractures and bruising, the prosecutor repeatedly refused to open a criminal investigation based solely on the officers' denials. This situation engages the absolute prohibition against torture and inhuman or degrading treatment [1], as well as the procedural obligation to investigate credible claims of police brutality.\",\n  \"outside\": [\n    {\n      \"article\": \"13\",\n      \"note\": \"Counsel should check Article 13 regarding the lack of an effective domestic remedy to challenge the repeated refusals to open a criminal investigation.\"\n    }\n  ]\n}",
+ "prompt_tokens": 784,
+ "completion_tokens": 253,
+ "latency_s": 1.453
+}

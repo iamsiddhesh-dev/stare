@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"11\"], \"violated\": [\"5\", \"6\", \"11\"], \"rationale\": {\"5\": \"The detention of the three organisers overnight without proper justification violated their right to liberty and security.\", \"6\": \"The court appeal against the ban was heard only after the planned date had passed, breaching the right to a fair trial.\", \"11\": \"The blanket ban on the peaceful march and the subsequent police dispersal violated the applicants' freedom of assembly.\"}}",
+ "prompt_tokens": 1938,
+ "completion_tokens": 108,
+ "latency_s": 1.344
+}

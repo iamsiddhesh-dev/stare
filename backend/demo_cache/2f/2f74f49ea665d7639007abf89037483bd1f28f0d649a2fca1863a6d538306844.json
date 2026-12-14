@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"provisions\": {\n    \"P1-1\": {\n      \"answer\": \"The municipality took physical possession of the applicants' inherited orchard without a formal expropriation order or any payment, completing a bus depot on the land [2][3]. The domestic courts acknowledged the occupation was unlawful but refused restitution because a public building stood on the site, while the monetary claim was dismissed as time-barred.\",\n      \"review_question\": null\n    },\n    \"6\": {\n      \"answer\": \"The applicants sought judicial remedies for the unlawful occupation of their land and the lack of formal expropriation or compensation [2][6]. Their civil claim for money was declared time-barred by the courts, with the limitation period deemed to have started on the day the bulldozers arrived.\",\n      \"review_question\": null\n    }\n  },\n  \"summary\": \"Three siblings inherited a two-hectare orchard that the municipality seized without formal expropriation or compensation to construct a bus depot [2][3]. Although domestic courts found the occupation unlawful, they denied restitution because the public building was already completed, and ruled the monetary claims time-barred. The supreme court ultimately rejected the applicants' appeal, leaving them without land or compensation [2][7].\",\n  \"outside\": [\n    {\n      \"article\": \"13\",\n      \"note\": \"Counsel should check Article 13 regarding the effectiveness of domestic remedies for the time-barred compensation claim.\"\n    }\n  ]\n}",
+ "prompt_tokens": 1302,
+ "completion_tokens": 318,
+ "latency_s": 1.937
+}

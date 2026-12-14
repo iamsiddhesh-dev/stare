@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"provisions\": {\"Article 8\": {\"answer\": \"The right to respect for family life protects the bond between a parent and child, requiring authorities to take adequate measures to enforce contact rights [1]. In this case, the enforcement attempts were severely delayed and ineffective, leading to the child estranging from the applicant and the eventual suspension of contact [2][3].\", \"review_question\": null}, \"Article 6\": {\"answer\": \"Everyone is entitled to a fair hearing within a reasonable time for the determination of civil rights and obligations [5]. The judicial proceedings concerning contact and enforcement suffered from significant delays, such as waiting twenty months to appoint a psychologist [3][6].\", \"review_question\": null}}, \"summary\": \"Following the separation of the parents, the mother moved and repeatedly refused to comply with court-ordered contact, prompting the applicant to seek enforcement seven times [2]. Despite these requests, the authorities took minimal action, resulting in long delays before a psychologist was appointed and contact was ultimately suspended due to the prolonged separation [3][6]. This combination of sluggish enforcement and procedural delays undermined the applicant's family life and the fairness of the proceedings [1][5].\", \"outside\": []}",
+ "prompt_tokens": 1115,
+ "completion_tokens": 250,
+ "latency_s": 2.047
+}
