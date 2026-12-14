@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"5\"], \"violated\": [\"3\", \"5\"], \"rationale\": {\"3\": \"The applicant was detained in overcrowded conditions with inadequate facilities in Prison no. 13.\", \"5\": \"The domestic courts prolonged the applicant's pre-trial detention without addressing his arguments or demonstrating relevant and sufficient grounds.\"}}",
+ "prompt_tokens": 1290,
+ "completion_tokens": 74,
+ "latency_s": 1.796
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\", \"8\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The second applicant was confined in prison conditions that amounted to overcrowding and inadequate space.\", \"8\": \"The restrictions on receiving electronic items from non-relatives did not violate private life given the justification and alternatives available.\"}}",
+ "prompt_tokens": 2515,
+ "completion_tokens": 69,
+ "latency_s": 2.125
+}

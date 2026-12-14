@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"10\",\n    \"11\"\n  ],\n  \"violated\": [\n    \"10\",\n    \"11\"\n  ],\n  \"rationale\": {\n    \"10\": \"The applicants' criminal conviction and imprisonment for chanting slogans and participating in press statements constituted an interference with their freedom of expression.\",\n    \"11\": \"The criminal prosecution and sentencing of the applicants for participating in peaceful public gatherings and demonstrations infringed upon their right to freedom of peaceful assembly.\"\n  }\n}",
+ "prompt_tokens": 1884,
+ "completion_tokens": 121,
+ "latency_s": 2.281
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\",\n    \"8\"\n  ],\n  \"violated\": [\n    \"5\",\n    \"8\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained about the conditions of his detention in a disciplinary cell, but the Court examined the core detention issues under other provisions.\",\n    \"5\": \"The retroactive revocation of the final parole release order and subsequent re-detention violated the principle of legal certainty and Article 5.\",\n    \"8\": \"Serving a prison sentence 1,800 km away from the applicant's family home constituted an unjustified interference with his right to respect for family life.\"\n  }\n}",
+ "prompt_tokens": 2083,
+ "completion_tokens": 160,
+ "latency_s": 1.469
+}

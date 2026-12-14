@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The domestic courts ordered the applicants' eviction from their long-standing home without duly examining the proportionality of the measure in light of their personal circumstances.\"\n  }\n}",
+ "prompt_tokens": 1516,
+ "completion_tokens": 78,
+ "latency_s": 1.313
+}

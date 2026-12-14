@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was convicted in absentia and subsequently denied a proper re-examination of the case and the opportunity to question witnesses in his presence.\"}}",
+ "prompt_tokens": 1380,
+ "completion_tokens": 51,
+ "latency_s": 1.156
+}

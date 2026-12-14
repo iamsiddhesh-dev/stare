@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"P1-1\": \"The applicant was deprived of his possessions when the purchase of the shed at a public auction was subsequently nullified as unlawful, and the domestic courts arbitrarily denied him compensation for the loss.\"\n  }\n}",
+ "prompt_tokens": 1744,
+ "completion_tokens": 94,
+ "latency_s": 1.735
+}

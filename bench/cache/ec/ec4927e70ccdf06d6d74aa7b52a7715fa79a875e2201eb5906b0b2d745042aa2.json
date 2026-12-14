@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant was denied a fair trial by an impartial tribunal because the first-instance judge was the twin brother of a lawyer from the firm representing the opposing party, and the appellate courts failed to address this lack of impartiality.\"}}",
+ "prompt_tokens": 1913,
+ "completion_tokens": 67,
+ "latency_s": 0.921
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was tried by justices of the peace whose appointment procedures raised issues regarding the independence and establishment of the tribunal by law.\",\n    \"5\": \"The applicant faced multiple arrests and administrative detentions in connection with minor offences and court proceedings.\"\n  }\n}",
+ "prompt_tokens": 1921,
+ "completion_tokens": 103,
+ "latency_s": 1.265
+}

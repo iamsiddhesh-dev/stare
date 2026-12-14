@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"3\",\n    \"6\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant was subjected to severely overcrowded conditions of detention in the SIZO amounting to inhuman and degrading treatment.\",\n    \"6\": \"The applicant suffered multiple fair trial breaches, notably regarding the lack of legal representation during police questioning and appeal proceedings, and issues concerning the adversarial nature of the proceedings.\"\n  }\n}",
+ "prompt_tokens": 3213,
+ "completion_tokens": 119,
+ "latency_s": 1.328
+}

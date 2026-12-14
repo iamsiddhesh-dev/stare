@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"5\"\n  ],\n  \"violated\": [\n    \"5\"\n  ],\n  \"rationale\": {\n    \"3\": \"The applicant complained that his deportation to Syria would expose him to the risk of treatment contrary to Article 3.\",\n    \"5\": \"The Court examined the lawfulness and procedural safeguards of the applicant's prolonged immigration detention pending deportation as a national security risk.\"\n  }\n}",
+ "prompt_tokens": 4221,
+ "completion_tokens": 107,
+ "latency_s": 1.422
+}

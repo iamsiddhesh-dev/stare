@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [], \"rationale\": {\"6\": \"The applicant complained about the length of the criminal proceedings and the fairness of his trial, but the domestic courts addressed the length by mitigating the sentence and there was no overall unfairness.\"}}",
+ "prompt_tokens": 2097,
+ "completion_tokens": 57,
+ "latency_s": 1.188
+}

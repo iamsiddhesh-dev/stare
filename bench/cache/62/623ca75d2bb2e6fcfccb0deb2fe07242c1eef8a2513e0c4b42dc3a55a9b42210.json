@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"11\"], \"violated\": [\"5\", \"6\", \"11\"], \"rationale\": {\"5\": \"The applicants were kept in pre-trial detention and subjected to extended custody orders.\", \"6\": \"The applicants' trial suffered from severe constraints on defence rights, including lack of adequate time and facilities to communicate with counsel, restriction of confidential consultations, and limitations on questioning witnesses.\", \"11\": \"The criminal conviction and imprisonment for participating in a peaceful political protest violated their freedom of peaceful assembly and expression.\"}}",
+ "prompt_tokens": 2711,
+ "completion_tokens": 118,
+ "latency_s": 1.422
+}

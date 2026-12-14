@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"3\",\n    \"8\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"3\": \"The applicants complained that the planned exhumations of their relatives' bodies amounted to inhuman and degrading treatment, but the Court found no violation of Article 3.\",\n    \"8\": \"The applicants complained that the prosecutor's decision to order the exhumation of their husbands' remains violated their right to respect for private and family life.\"\n  }\n}",
+ "prompt_tokens": 4035,
+ "completion_tokens": 115,
+ "latency_s": 1.0
+}

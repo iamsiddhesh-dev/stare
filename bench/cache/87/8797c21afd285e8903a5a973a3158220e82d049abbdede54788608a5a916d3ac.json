@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"8\", \"P1-1\"], \"violated\": [\"8\", \"P1-1\"], \"rationale\": {\"8\": \"The severe environmental pollution and nuisance from the nearby mine affecting the applicant's home breached his right to respect for his private life and home.\", \"P1-1\": \"The destruction of the applicant's house and loss of his property due to the proximity of the state-run mine interfered with his peaceful enjoyment of possessions.\"}}",
+ "prompt_tokens": 2700,
+ "completion_tokens": 101,
+ "latency_s": 2.0
+}

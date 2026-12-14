@@ -28,3 +28,12 @@
 {"time": "2026-12-14T09:18:57+00:00", "git": "4393a2c", "system": "llm_only", "offset": 50, "limit": 25, "status": "stalled", "new_answers": 24, "seconds": 714}
 {"time": "2026-12-14T09:23:12+00:00", "git": "4393a2c", "system": "llm_only", "offset": 50, "limit": 25, "status": "ok", "new_answers": 1, "seconds": 183}
 {"time": "2026-12-14T09:36:06+00:00", "git": "4393a2c", "system": "llm_only", "offset": 75, "limit": 25, "status": "stalled", "new_answers": 21, "seconds": 774}
+{"time": "2026-12-14T09:51:02+00:00", "git": "2c13b92", "system": "llm_only", "offset": 75, "limit": 25, "status": "ok", "new_answers": 4, "seconds": 41}
+{"time": "2026-12-14T09:58:31+00:00", "git": "2c13b92", "system": "llm_only", "offset": 100, "limit": 25, "status": "ok", "new_answers": 25, "seconds": 448}
+{"time": "2026-12-14T10:03:03+00:00", "git": "2c13b92", "system": "llm_only", "offset": 125, "limit": 25, "status": "ok", "new_answers": 25, "seconds": 272}
+{"time": "2026-12-14T10:07:31+00:00", "git": "2c13b92", "system": "llm_only", "offset": 150, "limit": 25, "status": "ok", "new_answers": 25, "seconds": 268}
+{"time": "2026-12-14T10:10:48+00:00", "git": "2c13b92", "system": "llm_only", "offset": 175, "limit": 25, "status": "ok", "new_answers": 25, "seconds": 197}
+{"time": "2026-12-14T10:15:01+00:00", "git": "2c13b92", "system": "llm_only", "offset": 200, "limit": 25, "status": "ok", "new_answers": 25, "seconds": 253}
+{"time": "2026-12-14T10:18:53+00:00", "git": "2c13b92", "system": "llm_only", "offset": 225, "limit": 25, "status": "ok", "new_answers": 25, "seconds": 232}
+{"time": "2026-12-14T10:23:21+00:00", "git": "2c13b92", "system": "llm_only", "offset": 250, "limit": 25, "status": "ok", "new_answers": 25, "seconds": 268}
+{"time": "2026-12-14T10:27:13+00:00", "git": "2c13b92", "system": "llm_only", "offset": 275, "limit": 25, "status": "ok", "new_answers": 25, "seconds": 232}

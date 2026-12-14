@@ -4,6 +4,7 @@
 
 | system | cases | **ECtHR-B micro** | ECtHR-B macro | ECtHR-A micro | ECtHR-A macro | tokens / question | cost / question (paid price; actual $0) | p50 / p95 latency s | answers repaired / unreadable |
 |---|---|---|---|---|---|---|---|---|---|
+| llm_only | 300 | 82.1 [79.7, 84.5] | 72.2 [65.3, 77.1] | 73.8 [69.9, 77.5] | 77.7 [64.7, 81.0] | 2,711 | $0.00101 | 1.312 / 2.503 | 2 / 0 |
 | rag | 300 | 80.7 [77.9, 83.2] | 73.8 [64.6, 77.7] | 71.8 [68.0, 75.7] | 73.4 [63.2, 79.0] | 3,817 | $0.00133 | 1.086 / 2.451 | 0 / 0 |
 | graph_rag | 300 | 81.0 [78.6, 83.6] | 76.6 [65.9, 78.9] | 73.4 [69.4, 77.4] | 69.6 [64.5, 73.1] | 4,044 | $0.00141 | 1.125 / 1.69 | 2 / 1 |
 
@@ -17,6 +18,10 @@ p is one-sided: the share of 1,000 resamples in which the first-named system doe
 |---|---|---|---|---|
 | graph_rag − rag | ECtHR-B | +0.3 [-1.5, +2.1], p=0.357 | +2.8 [-0.5, +6.5], p=0.076 | 61 |
 | graph_rag − rag | ECtHR-A | +1.7 [-1.3, +4.6], p=0.128 | -3.8 [-10.0, +6.1], p=0.644 | 84 |
+| rag − llm_only | ECtHR-B | -1.4 [-3.5, +0.4], p=0.930 | +1.6 [-3.2, +8.1], p=0.352 | 83 |
+| rag − llm_only | ECtHR-A | -2.0 [-5.1, +0.8], p=0.910 | -4.3 [-9.5, +3.0], p=0.800 | 100 |
+| graph_rag − llm_only | ECtHR-B | -1.1 [-3.1, +1.0], p=0.849 | +4.4 [-1.4, +10.2], p=0.146 | 86 |
+| graph_rag − llm_only | ECtHR-A | -0.4 [-3.5, +2.9], p=0.598 | -8.1 [-11.1, +3.6], p=0.731 | 89 |
 
 ## Published reference points (not directly comparable)
 

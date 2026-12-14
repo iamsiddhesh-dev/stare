@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [\"3\"], \"rationale\": {\"3\": \"The applicant's detention conditions in the police station and prisons, coupled with his severe disability (amputated leg and health issues), amounted to degrading treatment and a failure to provide adequate medical care.\"}}",
+ "prompt_tokens": 2885,
+ "completion_tokens": 63,
+ "latency_s": 1.187
+}

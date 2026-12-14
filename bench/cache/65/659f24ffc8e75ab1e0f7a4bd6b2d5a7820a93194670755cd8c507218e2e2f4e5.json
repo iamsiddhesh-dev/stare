@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"8\",\n    \"6\"\n  ],\n  \"violated\": [\n    \"8\"\n  ],\n  \"rationale\": {\n    \"8\": \"The decision-making process regarding the child's return and residence failed to secure the applicants' right to respect for their family life, notably due to delays and shortcomings in properly balancing the competing interests.\",\n    \"6\": \"The length of the civil proceedings concerning the parental dispute over child custody was excessive.\"\n  }\n}",
+ "prompt_tokens": 3872,
+ "completion_tokens": 116,
+ "latency_s": 1.422
+}

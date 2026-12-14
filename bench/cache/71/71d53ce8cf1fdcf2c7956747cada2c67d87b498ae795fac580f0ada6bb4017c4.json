@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\", \"8\"], \"violated\": [\"8\"], \"rationale\": {\"6\": \"The applicant complained about the lack of effective judicial review of the search and seizure measures.\", \"8\": \"The Court found that the search of the lawyer's office and seizure of data and documents interfered with his right to respect for his private life and correspondence, and that the domestic legal framework and its application lacked sufficient safeguards regarding the handling of digital material covered by professional secrecy.\"}}",
+ "prompt_tokens": 3927,
+ "completion_tokens": 101,
+ "latency_s": 1.5
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"6\"], \"violated\": [\"6\"], \"rationale\": {\"6\": \"The applicant's conviction was based to a decisive extent on testimonies of absent witnesses (S.T. and H.O.) whom he had no opportunity to examine at any stage of the proceedings.\"}}",
+ "prompt_tokens": 2327,
+ "completion_tokens": 63,
+ "latency_s": 1.218
+}

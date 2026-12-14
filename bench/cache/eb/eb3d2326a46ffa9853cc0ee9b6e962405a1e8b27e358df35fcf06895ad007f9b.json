@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"10\"], \"violated\": [\"10\"], \"rationale\": {\"10\": \"The banning of the religious books as extremist materials constituted an unjustified interference with the applicants' freedom of expression.\"}}",
+ "prompt_tokens": 3955,
+ "completion_tokens": 47,
+ "latency_s": 1.218
+}

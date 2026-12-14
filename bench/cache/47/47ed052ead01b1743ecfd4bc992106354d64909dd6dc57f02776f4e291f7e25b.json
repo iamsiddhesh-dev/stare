@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The domestic courts failed to address the applicant company's arguments based on consistent Supreme Court case-law, thereby breaching the right to a fair trial.\",\n    \"P1-1\": \"The contradictory court practice and enforcement of default interest contrary to established Supreme Court jurisprudence interfered with the applicant company's peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 1282,
+ "completion_tokens": 131,
+ "latency_s": 1.312
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\"6\"],\n  \"violated\": [\"6\"],\n  \"rationale\": {\n    \"6\": \"The applicant was convicted largely on the basis of statements by a deceased victim who could not be cross-examined at trial, raising issues of fairness.\"\n  }\n}",
+ "prompt_tokens": 3549,
+ "completion_tokens": 66,
+ "latency_s": 1.172
+}

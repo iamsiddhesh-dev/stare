@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"3\"], \"violated\": [], \"rationale\": {\"3\": \"The applicant claimed that his expulsion to Morocco would expose him to a real risk of torture and ill-treatment due to his terrorism conviction and alleged links, but the Court found no violation as the domestic authorities had adequately examined the risk.\"}}",
+ "prompt_tokens": 4048,
+ "completion_tokens": 67,
+ "latency_s": 1.547
+}

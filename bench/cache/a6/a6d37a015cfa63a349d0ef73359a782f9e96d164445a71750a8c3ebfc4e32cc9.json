@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"2\",\n    \"3\"\n  ],\n  \"violated\": [\n    \"2\",\n    \"3\"\n  ],\n  \"rationale\": {\n    \"2\": \"The applicant's father died following police intervention involving forceful restraint and extraction from a vehicle, and the State failed to protect his right to life.\",\n    \"3\": \"The severe physical restraint, rough extraction, and handling of the elderly and intoxicated applicant's father by police officers amounted to inhuman and degrading treatment.\"\n  }\n}",
+ "prompt_tokens": 4231,
+ "completion_tokens": 123,
+ "latency_s": 1.953
+}

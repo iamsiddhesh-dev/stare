@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"5\"\n  ],\n  \"violated\": [],\n  \"rationale\": {\n    \"5\": \"The applicant was brought before a judge promptly, and his detention on remand was periodically reviewed and of relatively short duration.\"\n  }\n}",
+ "prompt_tokens": 935,
+ "completion_tokens": 64,
+ "latency_s": 2.0
+}

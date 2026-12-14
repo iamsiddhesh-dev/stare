@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"violated\": [\n    \"6\",\n    \"P1-1\"\n  ],\n  \"rationale\": {\n    \"6\": \"The strict and conflicting application of the limitation period by the domestic courts denied the applicants access to a court and a fair determination of their civil claims.\",\n    \"P1-1\": \"The dismissal of the applicants' compensation claims due to an unforeseeable interpretation of limitation periods infringed upon their right to the peaceful enjoyment of possessions.\"\n  }\n}",
+ "prompt_tokens": 2551,
+ "completion_tokens": 132,
+ "latency_s": 1.375
+}

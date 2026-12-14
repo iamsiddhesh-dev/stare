@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\"], \"violated\": [\"5\"], \"rationale\": {\"5\": \"The Court found that the applicants' preventive detention under the Police Act exceeded the statutory six-hour limit and was therefore unlawful under domestic law, violating Article 5 \\u00a7 1.\"}}",
+ "prompt_tokens": 3988,
+ "completion_tokens": 64,
+ "latency_s": 1.422
+}

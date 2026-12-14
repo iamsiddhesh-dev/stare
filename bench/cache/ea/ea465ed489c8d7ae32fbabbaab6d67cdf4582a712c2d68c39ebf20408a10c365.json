@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\n  \"alleged\": [\n    \"6\"\n  ],\n  \"violated\": [\n    \"6\"\n  ],\n  \"rationale\": {\n    \"6\": \"The applicant was denied a fair trial because the Kúria failed to provide any reasoning regarding his specific argument concerning the alleged violation of Article 234 of the EC Treaty.\"\n  }\n}",
+ "prompt_tokens": 4282,
+ "completion_tokens": 85,
+ "latency_s": 1.125
+}
