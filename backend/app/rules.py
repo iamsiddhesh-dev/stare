@@ -17,13 +17,18 @@ P14_URL = "https://www.echr.coe.int/documents/d/echr/Library_Collection_P14_ETS1
 P15_URL = "https://www.echr.coe.int/documents/d/echr/Protocol_15_ENG"
 PROTOCOL_URLS = {"P14": P14_URL, "P15": P15_URL}
 
+# The limit goes by the date of the final domestic decision, so every text here names that date.
 # How each value reads in the UI: (value, note when in force, summary when it is the other one)
 FILING = {
-    "value:six-months": ("6", "From the final domestic decision.", "The original rule."),
+    "value:six-months": (
+        "6",
+        "For a final domestic decision taken before 1 February 2022.",
+        "For final domestic decisions taken before 1 February 2022.",
+    ),
     "value:four-months": (
         "4",
-        "Protocol No. 15, for final decisions from 1 Feb 2022.",
-        "For final decisions from 1 Feb 2022, Protocol No. 15.",
+        "For a final domestic decision taken on or after 1 February 2022 (Protocol No. 15).",
+        "For final domestic decisions taken on or after 1 February 2022 (Protocol No. 15).",
     ),
 }
 # The source every answer cites for the filing limit: the article that changed the words.
@@ -37,7 +42,7 @@ CHANGES = [
         "value:four-months",
         "Article 35 § 1",
         "Filing limit cut from 6 to 4 months",
-        "For final domestic decisions from this date.",
+        "For final domestic decisions taken on or after this date. Earlier ones keep six months.",
         "echr:P15-8",
         "Protocol No. 15, Articles 4 and 8",
     ),
@@ -167,8 +172,9 @@ def in_force(day: str) -> dict:
         "version": f"Convention as amended by {version}",
         "valid_from": valid_from,
         "valid_to": valid_to,
-        "notes": "The four-month filing limit applies to final domestic decisions from "
-        "1 February 2022.",
+        "notes": "The filing limit goes by the date of the final domestic decision, not the "
+        "hearing date: six months if that decision was taken before 1 February 2022, four months "
+        "if on or after it.",
         "compare_date": compare.isoformat(),
         "rules": [filing_rule()],
     }
@@ -179,18 +185,16 @@ def long_date(iso: str) -> str:
     return f"{d.day} {d:%B %Y}"
 
 
-def filing_sentence(day: str, n: int) -> str:
-    """The summary's closing sentence about the time limit, from the graph, not from a model."""
-    four = _start("rule:filing-limit", "value:four-months")
-    if day < four:
-        return (
-            f"On {long_date(day)} the time limit to apply to the Court was six months from the "
-            f"final domestic decision; it became four months for decisions taken from "
-            f"{long_date(four)} [{n}]."
-        )
+def filing_sentence(n: int) -> str:
+    """The summary's closing sentence about the time limit, from the graph, not from a model.
+
+    It names no matter date: the limit depends on when the final domestic decision was taken,
+    which the key date of a matter need not be.
+    """
+    four = long_date(_start("rule:filing-limit", "value:four-months"))
     return (
-        f"On {long_date(day)} the time limit to apply to the Court is four months from the final "
-        f"domestic decision, for decisions taken from {long_date(four)} [{n}]."
+        "The time limit to apply to the Court runs from the final domestic decision: six months "
+        f"if it was taken before {four}, four months if on or after that day [{n}]."
     )
 
 
@@ -215,25 +219,28 @@ def changes(pack: str) -> list[dict]:
     return sorted(out, key=lambda c: c["date"], reverse=True)
 
 
-def law_watch(pack: str, opened: str, relevant: str) -> dict:
+def law_watch(pack: str, opened: str, key_date: str) -> dict:
     """``since_opened`` and ``earlier`` for one matter.
 
     A change ``affects`` the matter when it is the filing limit, which every application must
-    meet, and it took effect while the matter was open and after the matter's relevant date.
+    meet, and it took effect while the matter was open. Which side of the change the matter is
+    on depends on its final domestic decision, so the text says what the key date implies.
     """
     since, earlier = [], []
     for change in changes(pack):
         item = {k: v for k, v in change.items() if k not in ("source_id", "rule")}
         newer = change["date"] > opened
-        item["affects"] = bool(
-            newer and change.get("rule") == "rule:filing-limit" and relevant < change["date"]
-        )
+        item["affects"] = bool(newer and change.get("rule") == "rule:filing-limit")
         if item["affects"]:
-            item["text"] = (
-                f"For final domestic decisions from this date. This matter is dated "
-                f"{long_date(relevant)}: if its final decision came before "
-                f"{long_date(change['date'])}, six months still applies."
-            )
+            start, key = long_date(change["date"]), long_date(key_date)
+            if key_date < change["date"]:
+                implied = (
+                    f"six months still applies if its final domestic decision was taken before "
+                    f"{start}, four months if on or after."
+                )
+            else:
+                implied = "if that is the date of the final domestic decision, four months applies."
+            item["text"] = f"{item['text']} This matter's key date is {key}: {implied}"
         (since if newer else earlier).append(item)
     return {"since_opened": since, "earlier": earlier}
 
