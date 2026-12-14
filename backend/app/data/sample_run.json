@@ -1,14 +1,14 @@
 {
  "run_id": "run_ilyin_01",
  "matter_id": null,
- "created_at": "2026-12-14T09:04:45+05:30",
+ "created_at": "2026-12-14T09:23:41+05:30",
  "facts": "The applicant, a journalist, was arrested on 3 March 2021 after publishing articles criticising the regional government. He was held in pre-trial detention for 14 months without a review of the lawfulness of his detention. His requests for release were rejected without reasons. During detention he was denied access to a lawyer for the first 48 hours.",
  "date": "2021-03-03",
  "pack": "echr",
  "mode": "full",
  "model": "Gemini 3.5 Flash-Lite",
  "graph_snapshot": "2026-12-13",
- "latency_ms": 4047,
+ "latency_ms": 469,
  "provisions": [
   {
    "id": "5",
@@ -209,7 +209,7 @@
     "version": "Convention as amended by Protocol No. 14",
     "valid_from": "2010-06-01",
     "valid_to": "2021-07-31",
-    "notes": "The four-month filing limit applies to final domestic decisions from 1 February 2022.",
+    "notes": "The filing limit goes by the date of the final domestic decision, not the hearing date: six months if that decision was taken before 1 February 2022, four months if on or after it.",
     "compare_date": "2022-03-01",
     "rules": [
      {
@@ -222,15 +222,15 @@
         "value": "6",
         "valid_from": null,
         "valid_to": "2022-01-31",
-        "note": "From the final domestic decision.",
-        "summary": "The original rule."
+        "note": "For a final domestic decision taken before 1 February 2022.",
+        "summary": "For final domestic decisions taken before 1 February 2022."
        },
        {
         "value": "4",
         "valid_from": "2022-02-01",
         "valid_to": null,
-        "note": "Protocol No. 15, for final decisions from 1 Feb 2022.",
-        "summary": "For final decisions from 1 Feb 2022, Protocol No. 15."
+        "note": "For a final domestic decision taken on or after 1 February 2022 (Protocol No. 15).",
+        "summary": "For final domestic decisions taken on or after 1 February 2022 (Protocol No. 15)."
        }
       ]
      }
@@ -436,7 +436,7 @@
     "version": "Convention as amended by Protocol No. 14",
     "valid_from": "2010-06-01",
     "valid_to": "2021-07-31",
-    "notes": "The four-month filing limit applies to final domestic decisions from 1 February 2022.",
+    "notes": "The filing limit goes by the date of the final domestic decision, not the hearing date: six months if that decision was taken before 1 February 2022, four months if on or after it.",
     "compare_date": "2022-03-01",
     "rules": [
      {
@@ -449,15 +449,15 @@
         "value": "6",
         "valid_from": null,
         "valid_to": "2022-01-31",
-        "note": "From the final domestic decision.",
-        "summary": "The original rule."
+        "note": "For a final domestic decision taken before 1 February 2022.",
+        "summary": "For final domestic decisions taken before 1 February 2022."
        },
        {
         "value": "4",
         "valid_from": "2022-02-01",
         "valid_to": null,
-        "note": "Protocol No. 15, for final decisions from 1 Feb 2022.",
-        "summary": "For final decisions from 1 Feb 2022, Protocol No. 15."
+        "note": "For a final domestic decision taken on or after 1 February 2022 (Protocol No. 15).",
+        "summary": "For final domestic decisions taken on or after 1 February 2022 (Protocol No. 15)."
        }
       ]
      }
@@ -512,7 +512,7 @@
     "version": "Convention as amended by Protocol No. 14",
     "valid_from": "2010-06-01",
     "valid_to": "2021-07-31",
-    "notes": "The four-month filing limit applies to final domestic decisions from 1 February 2022.",
+    "notes": "The filing limit goes by the date of the final domestic decision, not the hearing date: six months if that decision was taken before 1 February 2022, four months if on or after it.",
     "compare_date": "2022-03-01",
     "rules": [
      {
@@ -525,15 +525,15 @@
         "value": "6",
         "valid_from": null,
         "valid_to": "2022-01-31",
-        "note": "From the final domestic decision.",
-        "summary": "The original rule."
+        "note": "For a final domestic decision taken before 1 February 2022.",
+        "summary": "For final domestic decisions taken before 1 February 2022."
        },
        {
         "value": "4",
         "valid_from": "2022-02-01",
         "valid_to": null,
-        "note": "Protocol No. 15, for final decisions from 1 Feb 2022.",
-        "summary": "For final decisions from 1 Feb 2022, Protocol No. 15."
+        "note": "For a final domestic decision taken on or after 1 February 2022 (Protocol No. 15).",
+        "summary": "For final domestic decisions taken on or after 1 February 2022 (Protocol No. 15)."
        }
       ]
      }
@@ -687,7 +687,7 @@
   }
  ],
  "summary": {
-  "text": "The applicant, a journalist, was arrested following the publication of articles criticising the regional government [8]. He experienced a 14-month pre-trial detention without a review of its lawfulness, and his release applications were denied without reasons [1][2][3]. Furthermore, he was denied access to legal counsel for the initial 48 hours of his detention [5][6][7]. These circumstances raise significant issues concerning liberty, procedural fairness, and freedom of expression [1][5][8]. On 3 March 2021 the time limit to apply to the Court was six months from the final domestic decision; it became four months for decisions taken from 1 February 2022 [4].",
+  "text": "The applicant, a journalist, was arrested following the publication of articles criticising the regional government [8]. He experienced a 14-month pre-trial detention without a review of its lawfulness, and his release applications were denied without reasons [1][2][3]. Furthermore, he was denied access to legal counsel for the initial 48 hours of his detention [5][6][7]. These circumstances raise significant issues concerning liberty, procedural fairness, and freedom of expression [1][5][8]. The time limit to apply to the Court runs from the final domestic decision: six months if it was taken before 1 February 2022, four months if on or after that day [4].",
   "hidden": []
  },
  "citations_verified": true,

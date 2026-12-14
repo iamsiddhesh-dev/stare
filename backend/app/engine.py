@@ -488,7 +488,7 @@ class Engine:
         if written.text or written.hidden:
             text = written.text
             if text and filing:
-                text += " " + rules.filing_sentence(day, filing["n"])
+                text += " " + rules.filing_sentence(filing["n"])
             summary = {"text": text, "hidden": written.hidden}
 
         return {

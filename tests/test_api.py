@@ -153,7 +153,9 @@ def test_analyze_cites_only_what_resolves(client):
     numbers = {s["n"] for p in body["provisions"] for s in p["sources"]}
     cited = citations.markers(body["summary"]["text"])
     assert cited <= numbers and len(cited) == 2  # the summary and the dated filing limit
-    assert "six months" in body["summary"]["text"]
+    sentence = "six months if it was taken before 1 February 2022, four months if on or after"
+    assert sentence in body["summary"]["text"]
+    assert "final domestic decision" in five["in_force"]["notes"]
     assert [o["id"] for o in body["out_of_scope"]] == ["13"]
     assert body["citation_count"] == 11  # 2 articles, 4 cases, 1 protocol + 4 more precedents
     assert client.get(f"/analyses/{body['run_id']}").json()["run_id"] == body["run_id"]
@@ -221,7 +223,9 @@ def test_law_watch_shows_the_filing_limit_change(client):
     (change,) = watch["since_opened"]
     assert set(change) == interface("LawChange")
     assert change["date"] == "2022-02-01" and change["affects"] is True
-    assert "six months still applies" in change["text"]
+    assert (
+        "six months still applies if its final domestic decision was taken before" in change["text"]
+    )
     assert [c["date"] for c in watch["earlier"]] == ["2021-08-01", "2021-08-01", "2010-06-01"]
 
     listed = client.get("/matters").json()
@@ -248,7 +252,10 @@ def test_in_force_follows_the_date(stubs):
     assert after["version"].endswith("Protocol No. 15") and after["valid_to"] is None
     assert rules.version_on("rule:filing-limit", "2022-01-31")["value"] == "value:six-months"
     assert rules.version_on("rule:filing-limit", "2022-02-01")["value"] == "value:four-months"
-    assert "four months" in rules.filing_sentence("2023-01-01", 4)
+    assert rules.filing_sentence(4).endswith("four months if on or after that day [4].")
+    later = rules.law_watch("echr", "2021-01-01", "2022-03-01")["since_opened"]
+    (limit,) = [c for c in later if c["affects"]]
+    assert "four months applies" in limit["text"]
 
 
 def test_the_sample_matter_is_the_one_the_web_app_offers():
