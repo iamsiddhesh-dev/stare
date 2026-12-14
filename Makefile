@@ -1,7 +1,7 @@
 # one line per step; see the readme for the same commands without make
 COMPOSE = docker compose -f infra/docker-compose.yml
 
-.PHONY: setup up down smoke data freeze check index index-bge tune-retrieval eval eval-fresh graph graph-counts tune-graph asof
+.PHONY: setup up down smoke data freeze check index index-bge tune-retrieval eval eval-fresh graph graph-counts tune-graph asof api api-bundle demo-run
 
 setup:
 	uv sync
@@ -62,3 +62,15 @@ tune-graph:
 # our own supplementary as-of check (graph vs rag, same model); replays from bench/cache_asof
 asof:
 	uv run python bench/asof/run_asof.py --offline
+
+# the http api on :8000 (needs make up, make graph, make index)
+api:
+	uv run uvicorn backend.app.main:app --port 8000
+
+# the training cases' facts as one small sqlite file, so a server needs no dataset library
+api-bundle:
+	uv run python scripts/build_api_bundle.py
+
+# records the sample matter's analysis and its two model answers (2 calls if not cached)
+demo-run:
+	uv run python scripts/seed_demo.py
