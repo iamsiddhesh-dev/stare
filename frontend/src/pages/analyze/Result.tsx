@@ -11,7 +11,7 @@ import { Detail, type Decision, type DetailHandle } from './Detail'
 import { Evidence } from './Evidence'
 import { PackNotice } from './PackNotice'
 import { Summary } from './Summary'
-import { CASE_NOTE, FACTS_LIMIT, KEY_DATE_HINT, PACKS, headline, packName, shortTitle } from './shared'
+import { CASE_NOTE, FACTS_LIMIT, KEY_DATE_HINT, MIN_KEY_DATE, PACKS, headline, packName, resemblesNothing, shortTitle } from './shared'
 
 const USER = 'A. Novak'
 
@@ -127,6 +127,11 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
       <div className="wrap res" style={{ maxWidth: 1320 }}>
         <aside className="res__side" aria-label="Provisions">
           <h1>{headline(kept)}</h1>
+          {resemblesNothing(result) && (
+            <div className="review" role="status">
+              <b>Treat these numbers with care.</b> These facts resemble no past case. Write them in English: what happened, when and to whom.
+            </div>
+          )}
           <div className="plist" role="tablist" aria-label="Provisions, ranked">
             {provisions.map((p) => (
               <button key={p.id} type="button" className="pitem" role="tab" aria-selected={selected === p.id} onClick={() => select(p.id)}>
@@ -240,7 +245,7 @@ export function Result({ result, reviewFirst, onRerun, onNew }: {
           </div>
           <div className="field">
             <label htmlFor="d-date">Key date</label>
-            <input className="input" id="d-date" type="date" required value={edit.date} onChange={(e) => setEdit({ ...edit, date: e.target.value })} />
+            <input className="input" id="d-date" type="date" required min={MIN_KEY_DATE} value={edit.date} onChange={(e) => setEdit({ ...edit, date: e.target.value })} />
             <span className="hint">{KEY_DATE_HINT}</span>
           </div>
           <div className="field">

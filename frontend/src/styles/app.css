@@ -27,6 +27,7 @@
     .meter__l { gap: 12px; }
     .composer__hint { padding: 0 14px 14px; font-size: 13px; line-height: 1.5; color: var(--color-ink-3); }
     .composer__hint b { font-weight: 600; color: var(--color-ink-2); }
+    @media (max-width: 640px) { .mini-field .input, .mini-field .select, .field .input, .field .select, .field .textarea { font-size: 16px; } }
     .pack-note { color: var(--color-ink-2); }
     .pack-note b { font-weight: 600; color: var(--color-ink); }
     .pack-note a { font-weight: 600; color: var(--color-green-2); white-space: nowrap; }

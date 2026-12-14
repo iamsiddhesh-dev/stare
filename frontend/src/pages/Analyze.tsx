@@ -9,7 +9,7 @@ import { clock, cx, day } from '../lib/format'
 import { useTitle } from '../lib/hooks'
 import { PackNotice } from './analyze/PackNotice'
 import { Result } from './analyze/Result'
-import { EMPTY_REQUEST, FACTS_LIMIT, KEY_DATE_HINT, PACKS, packName } from './analyze/shared'
+import { EMPTY_REQUEST, FACTS_LIMIT, KEY_DATE_HINT, MIN_KEY_DATE, PACKS, packName } from './analyze/shared'
 
 type View = 'compose' | 'waking' | 'loading' | 'error' | 'result'
 
@@ -215,15 +215,16 @@ function Compose({ draft, onChange, onSubmit }: {
             maxLength={FACTS_LIMIT}
             value={draft.facts}
             onChange={(e) => onChange({ ...draft, facts: e.target.value })}
-            placeholder="Who did what, when and where. Include dates, detention periods, decisions and refusals. Names can stay out."
+            placeholder="Who did what, when and where. Include dates, detention periods, decisions and refusals. Write in English. Names can stay out."
           />
           <div className="composer__meta">
             {draft.facts.length.toLocaleString('en-GB')} / {FACTS_LIMIT.toLocaleString('en-GB')} characters
+            {draft.facts.length >= FACTS_LIMIT && <b role="status"> · limit reached: any text beyond it was left out</b>}
           </div>
           <div className="composer__bar">
             <label className="mini-field mini-field--date">
               <span>Key date</span>
-              <input className="input" type="date" required aria-describedby="date-hint" value={draft.date} onChange={(e) => onChange({ ...draft, date: e.target.value })} />
+              <input className="input" type="date" required min={MIN_KEY_DATE} aria-describedby="date-hint" value={draft.date} onChange={(e) => onChange({ ...draft, date: e.target.value })} />
             </label>
             <div className="mini-field">
               <label className="sr" htmlFor="pack">

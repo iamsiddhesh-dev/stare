@@ -1,6 +1,9 @@
-import type { AnalyzeRequest, PackId, Provision } from '../../api/types'
+import type { AnalyzeRequest, AnalyzeResponse, PackId, Provision } from '../../api/types'
 
 export const FACTS_LIMIT = 16_000
+
+/** The day the Convention came into force: no key date before it can be answered. */
+export const MIN_KEY_DATE = '1953-09-03'
 
 export const KEY_DATE_HINT =
   'The date that decides which version of the law applies, e.g. the offence date (India) or the date of the final domestic decision (ECHR filing limit). Not the hearing date.'
@@ -35,4 +38,13 @@ export function headline(provisions: Provision[]): string {
   if (!review) return `${capital(word(likely))} ${applies}.`
   if (!likely) return `${capital(word(review))} ${review === 1 ? 'provision needs' : 'provisions need'} review.`
   return `${capital(word(likely))} ${applies}; ${word(review)} ${review === 1 ? 'needs' : 'need'} review.`
+}
+
+/** Gibberish or another language: the nearest past cases are not near, so their numbers mean little. */
+export function resemblesNothing(result: AnalyzeResponse): boolean {
+  const rows = result.provisions.flatMap((p) => [...p.precedents.supports, ...p.precedents.against])
+  const letters = result.facts.match(/\p{L}/gu)?.length ?? 0
+  const latin = result.facts.match(/\p{Script=Latin}/gu)?.length ?? 0
+  // real facts score about 0.05 and up; 0.01 is in effect no shared wording at all
+  return latin < letters / 2 || (rows.length > 0 && rows.every((row) => row.similarity < 0.01))
 }
