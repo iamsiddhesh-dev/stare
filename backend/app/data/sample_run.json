@@ -1,0 +1,696 @@
+{
+ "run_id": "run_ilyin_01",
+ "matter_id": null,
+ "created_at": "2026-12-14T09:04:45+05:30",
+ "facts": "The applicant, a journalist, was arrested on 3 March 2021 after publishing articles criticising the regional government. He was held in pre-trial detention for 14 months without a review of the lawfulness of his detention. His requests for release were rejected without reasons. During detention he was denied access to a lawyer for the first 48 hours.",
+ "date": "2021-03-03",
+ "pack": "echr",
+ "mode": "full",
+ "model": "Gemini 3.5 Flash-Lite",
+ "graph_snapshot": "2026-12-13",
+ "latency_ms": 4047,
+ "provisions": [
+  {
+   "id": "5",
+   "title": "Right to liberty and security",
+   "status": "likely",
+   "confidence": "strong",
+   "answer": "The applicant was held in pre-trial detention for 14 months without any review of its lawfulness, and his release requests were rejected without reasons [1][2][3]. Everyone deprived of liberty is entitled to speedy judicial proceedings to decide the lawfulness of detention and order release if unlawful [1].",
+   "review_reason": null,
+   "review_question": null,
+   "graph": {
+    "article": "5",
+    "title": "Right to liberty and security",
+    "score": 2.283,
+    "support": "strong",
+    "share_alleged": 0.8438,
+    "share_violated": 0.7424,
+    "prior": 0.1803,
+    "lift": 4.679,
+    "cases_alleging": 40,
+    "seeds": 50,
+    "path": "40 of 50 most similar past cases alleged it (weighted 84% vs 18% of all cases, lift 4.7x)",
+    "evidence": [
+     "case:8698",
+     "case:8244",
+     "case:2082"
+    ],
+    "routes": {
+     "precedent": [
+      {
+       "case": "case:8698",
+       "similarity": 0.0784
+      },
+      {
+       "case": "case:8244",
+       "similarity": 0.0738
+      },
+      {
+       "case": "case:2082",
+       "similarity": 0.0731
+      }
+     ],
+     "concepts": [],
+     "rules": []
+    }
+   },
+   "paths": [
+    {
+     "nodes": [
+      {
+       "id": "facts",
+       "kind": "facts",
+       "label": "Facts",
+       "caption": null,
+       "cites": [],
+       "weak": false
+      },
+      {
+       "id": "precedent:5",
+       "kind": "precedent",
+       "label": "40 of 50 similar cases",
+       "caption": "Precedent · lift 4.7×",
+       "cites": [
+        2,
+        3
+       ],
+       "weak": false
+      },
+      {
+       "id": "article:5",
+       "kind": "article",
+       "label": "Art. 5",
+       "caption": "strong support",
+       "cites": [],
+       "weak": false
+      }
+     ],
+     "edges": [
+      {
+       "from": "facts",
+       "to": "precedent:5",
+       "label": null,
+       "weak": false
+      },
+      {
+       "from": "precedent:5",
+       "to": "article:5",
+       "label": "alleged",
+       "weak": false
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "kind": "convention",
+     "id": "echr:5",
+     "label": "Convention text · Article 5 § 4",
+     "text": "“Everyone who is deprived of his liberty by arrest or detention shall be entitled to take proceedings by which the lawfulness of his detention shall be decided speedily by a court and his release ordered if the detention is not lawful.”",
+     "url": "https://www.echr.coe.int/documents/d/echr/convention_ENG",
+     "node": "source:echr:5",
+     "evidence": "evidence:370959eb5dc0f71446728215"
+    },
+    {
+     "n": 2,
+     "kind": "case",
+     "id": "case:8698",
+     "label": "Past case · LexGLUE #8698 · similarity 0.08 · alleged Article 5",
+     "text": "“The applicant unsuccessfully filed requests for release on 27 July and 30 September 2011. Moreover, on 14 November 2011, 9 January and 7 November 2012 and 1 March 2013 he unsuccessfully appealed against the court decisions prolonging the pre-trial detention or house arrest.”",
+     "url": "/cases/8698",
+     "node": "case:8698",
+     "evidence": "case:8698"
+    },
+    {
+     "n": 3,
+     "kind": "case",
+     "id": "case:8244",
+     "label": "Past case · LexGLUE #8244 · similarity 0.07 · alleged Article 5",
+     "text": "“On 25 January 2013 the investigating judge extended the applicant’s pre-trial detention until 27 February 2013.”",
+     "url": "/cases/8244",
+     "node": "case:8244",
+     "evidence": "case:8244"
+    },
+    {
+     "n": 4,
+     "kind": "protocol",
+     "id": "echr:P15-4",
+     "label": "Protocol No. 15, Article 4 · the filing limit",
+     "text": "“In Article 35, paragraph 1 of the Convention, the words “within a period of six months” shall be replaced by the words “within a period of four months”.”",
+     "url": "https://www.echr.coe.int/documents/d/echr/Protocol_15_ENG",
+     "node": "source:echr:P15-4",
+     "evidence": "evidence:200ba7cc90a59c50a6340a94"
+    }
+   ],
+   "precedents": {
+    "supports": [
+     {
+      "id": "case:8698",
+      "number": 8698,
+      "similarity": 0.0784,
+      "excerpt": "The applicant unsuccessfully filed requests for release on 27 July and 30 September 2011. Moreover, on 14 November 2011, 9 January and 7 November 2012 and 1 March 2013 he unsuccessfully appealed against the court …",
+      "violation": true,
+      "url": "/cases/8698"
+     },
+     {
+      "id": "case:8244",
+      "number": 8244,
+      "similarity": 0.0738,
+      "excerpt": "On 25 January 2013 the investigating judge extended the applicant’s pre-trial detention until 27 February 2013.",
+      "violation": true,
+      "url": "/cases/8244"
+     },
+     {
+      "id": "case:7383",
+      "number": 7383,
+      "similarity": 0.0703,
+      "excerpt": "By a final judgment of 10 October 2006 the Supreme Court of Cassation granted the request. The court held that the period in which the applicant had been held in pre-trial detention in case no. 46/04 had been wrongly …",
+      "violation": true,
+      "url": "/cases/7383"
+     }
+    ],
+    "against": [
+     {
+      "id": "case:2082",
+      "number": 2082,
+      "similarity": 0.0731,
+      "excerpt": "On 3 May 2002 the High Court rejected the applicant’s application. Mr Justice Kerr held: “There is nothing in the text of Article 5 nor in the jurisprudence of ECtHR which requires that the court before which an …",
+      "violation": false,
+      "url": "/cases/2082"
+     },
+     {
+      "id": "case:1426",
+      "number": 1426,
+      "similarity": 0.0641,
+      "excerpt": "On 20 July 2000 the applicant lodged another application for release. He stressed that there were no reasons to maintain his pre-trial detention.",
+      "violation": false,
+      "url": "/cases/1426"
+     },
+     {
+      "id": "case:5043",
+      "number": 5043,
+      "similarity": 0.0548,
+      "excerpt": "The applicant or his lawyer challenged a number of decisions to extend his detention. It appears that an interlocutory appeal was not brought against seven of those decisions. The interlocutory appeals lodged by the …",
+      "violation": false,
+      "url": "/cases/5043"
+     }
+    ],
+    "supports_total": 36,
+    "against_total": 4,
+    "seeds": 50,
+    "query": "MATCH (c:Entity)-[r:RELATES]->(a:Entity) WHERE c.id IN $ids AND r.etype = $t AND r.is_current = true RETURN c.sid AS case_id, a.sid AS article"
+   },
+   "citations": {
+    "verified": 4,
+    "hidden": []
+   },
+   "in_force": {
+    "version": "Convention as amended by Protocol No. 14",
+    "valid_from": "2010-06-01",
+    "valid_to": "2021-07-31",
+    "notes": "The four-month filing limit applies to final domestic decisions from 1 February 2022.",
+    "compare_date": "2022-03-01",
+    "rules": [
+     {
+      "id": "filing-limit",
+      "label": "Filing limit",
+      "provision": "Article 35 § 1",
+      "unit": "months",
+      "versions": [
+       {
+        "value": "6",
+        "valid_from": null,
+        "valid_to": "2022-01-31",
+        "note": "From the final domestic decision.",
+        "summary": "The original rule."
+       },
+       {
+        "value": "4",
+        "valid_from": "2022-02-01",
+        "valid_to": null,
+        "note": "Protocol No. 15, for final decisions from 1 Feb 2022.",
+        "summary": "For final decisions from 1 Feb 2022, Protocol No. 15."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "6",
+   "title": "Right to a fair trial",
+   "status": "needs_review",
+   "confidence": "moderate",
+   "answer": "The applicant was denied access to a lawyer for the first 48 hours during his detention, which impacts the fairness of proceedings [5][6][7]. It remains open whether this restriction caused an irretrievable prejudice to the overall defense rights of the applicant [5].",
+   "review_reason": "The model predicts Article 6, but the graph does not back it: similar past cases allege Article 6 less often than the average case. When the two disagree, Stare asks counsel to decide.",
+   "review_question": "Did the 48-hour denial of a lawyer permanently undermine the fairness of the subsequent criminal proceedings as a whole?",
+   "graph": {
+    "article": "6",
+    "title": "Right to a fair trial",
+    "score": 0.686,
+    "support": "moderate",
+    "share_alleged": 0.3432,
+    "share_violated": 0.1981,
+    "prior": 0.6041,
+    "lift": 0.568,
+    "cases_alleging": 17,
+    "seeds": 50,
+    "path": "17 of 50 most similar past cases alleged it (weighted 34% vs 60% of all cases, lift 0.6x)",
+    "evidence": [
+     "case:2082",
+     "case:6369",
+     "case:4433"
+    ],
+    "routes": {
+     "precedent": [
+      {
+       "case": "case:2082",
+       "similarity": 0.0731
+      },
+      {
+       "case": "case:6369",
+       "similarity": 0.0681
+      },
+      {
+       "case": "case:4433",
+       "similarity": 0.0665
+      }
+     ],
+     "concepts": [],
+     "rules": []
+    }
+   },
+   "paths": [
+    {
+     "nodes": [
+      {
+       "id": "facts",
+       "kind": "facts",
+       "label": "Facts",
+       "caption": null,
+       "cites": [],
+       "weak": false
+      },
+      {
+       "id": "precedent:6",
+       "kind": "precedent",
+       "label": "17 of 50 similar cases",
+       "caption": "Precedent · lift 0.6×",
+       "cites": [
+        6,
+        7
+       ],
+       "weak": true
+      },
+      {
+       "id": "article:6",
+       "kind": "article",
+       "label": "Art. 6",
+       "caption": "moderate support",
+       "cites": [],
+       "weak": false
+      }
+     ],
+     "edges": [
+      {
+       "from": "facts",
+       "to": "precedent:6",
+       "label": null,
+       "weak": false
+      },
+      {
+       "from": "precedent:6",
+       "to": "article:6",
+       "label": "alleged",
+       "weak": true
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 5,
+     "kind": "convention",
+     "id": "echr:6",
+     "label": "Convention text · Article 6 § 1",
+     "text": "“In the determination of his civil rights and obligations or of any criminal charge against him, everyone is entitled to a fair and public hearing within a reasonable time by an independent and impartial tribunal established by law. Judgment shall be pronounced publicly but the press and public may be excluded from all or part of the trial in the interests of morals, public order or national security in a democratic society, where the interests of juveniles or the protection of the private life of the parties so require, or to the extent strictly necessary in the opinion of the court in …”",
+     "url": "https://www.echr.coe.int/documents/d/echr/convention_ENG",
+     "node": "source:echr:6",
+     "evidence": "evidence:01e9bf88766cffb08fa95b87"
+    },
+    {
+     "n": 6,
+     "kind": "case",
+     "id": "case:2082",
+     "label": "Past case · LexGLUE #2082 · similarity 0.07 · alleged Articles 5 and 6",
+     "text": "“On 3 May 2002 the High Court rejected the applicant’s application. Mr Justice Kerr held: “There is nothing in the text of Article 5 nor in the jurisprudence of ECtHR which requires that the court before which an arrested person must be brought should be the same court that has power to grant him bail. He must be brought promptly before a court or an officer authorised to exercise judicial power. He must also have the opportunity to apply for bail. It is not necessarily the case, however, that …”",
+     "url": "/cases/2082",
+     "node": "case:2082",
+     "evidence": "case:2082"
+    },
+    {
+     "n": 7,
+     "kind": "case",
+     "id": "case:6369",
+     "label": "Past case · LexGLUE #6369 · similarity 0.07 · alleged Articles 5 and 6",
+     "text": "“On 3 October 2007 the Kostyantynivka Court examined the applicant’s and two other co-defendants’ requests for the release and rejected them on the ground of the gravity of charges.”",
+     "url": "/cases/6369",
+     "node": "case:6369",
+     "evidence": "case:6369"
+    },
+    {
+     "n": 4,
+     "kind": "protocol",
+     "id": "echr:P15-4",
+     "label": "Protocol No. 15, Article 4 · the filing limit",
+     "text": "“In Article 35, paragraph 1 of the Convention, the words “within a period of six months” shall be replaced by the words “within a period of four months”.”",
+     "url": "https://www.echr.coe.int/documents/d/echr/Protocol_15_ENG",
+     "node": "source:echr:P15-4",
+     "evidence": "evidence:200ba7cc90a59c50a6340a94"
+    }
+   ],
+   "precedents": {
+    "supports": [
+     {
+      "id": "case:4433",
+      "number": 4433,
+      "similarity": 0.0665,
+      "excerpt": "On 25 December 1997 the Prosecutor of the Kharkiv Region extended the applicant’s pre-trial detention until 14 April 1998. In doing so he referred to the gravity of the crimes with which the accused were charged and the …",
+      "violation": true,
+      "url": "/cases/4433"
+     },
+     {
+      "id": "case:656",
+      "number": 656,
+      "similarity": 0.0622,
+      "excerpt": "On 4 January 1994 the Vorarlberg Regional Government submitted their comments on the applicant's complaint (Gegenschrift).",
+      "violation": true,
+      "url": "/cases/656"
+     },
+     {
+      "id": "case:6708",
+      "number": 6708,
+      "similarity": 0.0611,
+      "excerpt": "By an interlocutory judgment of 17 June 2004 the Târgu‑Mureş Court of Appeal, in the absence of the applicant, who had been summoned, but in the presence of his chosen lawyer, suspended the appeal proceedings against …",
+      "violation": true,
+      "url": "/cases/6708"
+     }
+    ],
+    "against": [
+     {
+      "id": "case:2082",
+      "number": 2082,
+      "similarity": 0.0731,
+      "excerpt": "On 3 May 2002 the High Court rejected the applicant’s application. Mr Justice Kerr held: “There is nothing in the text of Article 5 nor in the jurisprudence of ECtHR which requires that the court before which an …",
+      "violation": false,
+      "url": "/cases/2082"
+     },
+     {
+      "id": "case:6369",
+      "number": 6369,
+      "similarity": 0.0681,
+      "excerpt": "On 3 October 2007 the Kostyantynivka Court examined the applicant’s and two other co-defendants’ requests for the release and rejected them on the ground of the gravity of charges.",
+      "violation": false,
+      "url": "/cases/6369"
+     },
+     {
+      "id": "case:1426",
+      "number": 1426,
+      "similarity": 0.0641,
+      "excerpt": "On 20 July 2000 the applicant lodged another application for release. He stressed that there were no reasons to maintain his pre-trial detention.",
+      "violation": false,
+      "url": "/cases/1426"
+     }
+    ],
+    "supports_total": 11,
+    "against_total": 6,
+    "seeds": 50,
+    "query": "MATCH (c:Entity)-[r:RELATES]->(a:Entity) WHERE c.id IN $ids AND r.etype = $t AND r.is_current = true RETURN c.sid AS case_id, a.sid AS article"
+   },
+   "citations": {
+    "verified": 4,
+    "hidden": []
+   },
+   "in_force": {
+    "version": "Convention as amended by Protocol No. 14",
+    "valid_from": "2010-06-01",
+    "valid_to": "2021-07-31",
+    "notes": "The four-month filing limit applies to final domestic decisions from 1 February 2022.",
+    "compare_date": "2022-03-01",
+    "rules": [
+     {
+      "id": "filing-limit",
+      "label": "Filing limit",
+      "provision": "Article 35 § 1",
+      "unit": "months",
+      "versions": [
+       {
+        "value": "6",
+        "valid_from": null,
+        "valid_to": "2022-01-31",
+        "note": "From the final domestic decision.",
+        "summary": "The original rule."
+       },
+       {
+        "value": "4",
+        "valid_from": "2022-02-01",
+        "valid_to": null,
+        "note": "Protocol No. 15, for final decisions from 1 Feb 2022.",
+        "summary": "For final decisions from 1 Feb 2022, Protocol No. 15."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "10",
+   "title": "Freedom of expression",
+   "status": "needs_review",
+   "confidence": "weak",
+   "answer": "The applicant was arrested after publishing articles criticising the regional government, which directly engages the right to freedom of expression [8]. It requires review to determine whether the arrest constituted a proportional interference necessary in a democratic society [8].",
+   "review_reason": "The model predicts Article 10, but the graph does not back it: no similar past case alleges it. When the two disagree, Stare asks counsel to decide.",
+   "review_question": "Was the arrest and subsequent detention of the journalist a proportionate measure prescribed by law for a legitimate aim?",
+   "graph": null,
+   "paths": [],
+   "sources": [
+    {
+     "n": 8,
+     "kind": "convention",
+     "id": "echr:10",
+     "label": "Convention text · Article 10 § 1",
+     "text": "“Everyone has the right to freedom of expression. This right shall include freedom to hold opinions and to receive and impart information and ideas without interference by public authority and regardless of frontiers. This Article shall not prevent States from requiring the licensing of broadcasting, television or cinema enterprises.”",
+     "url": "https://www.echr.coe.int/documents/d/echr/convention_ENG",
+     "node": "source:echr:10",
+     "evidence": "evidence:7e6868612ead765a1e6a5ef6"
+    },
+    {
+     "n": 4,
+     "kind": "protocol",
+     "id": "echr:P15-4",
+     "label": "Protocol No. 15, Article 4 · the filing limit",
+     "text": "“In Article 35, paragraph 1 of the Convention, the words “within a period of six months” shall be replaced by the words “within a period of four months”.”",
+     "url": "https://www.echr.coe.int/documents/d/echr/Protocol_15_ENG",
+     "node": "source:echr:P15-4",
+     "evidence": "evidence:200ba7cc90a59c50a6340a94"
+    }
+   ],
+   "precedents": {
+    "supports": [],
+    "against": [],
+    "supports_total": 0,
+    "against_total": 0,
+    "seeds": 50,
+    "query": "MATCH (c:Entity)-[r:RELATES]->(a:Entity) WHERE c.id IN $ids AND r.etype = $t AND r.is_current = true RETURN c.sid AS case_id, a.sid AS article"
+   },
+   "citations": {
+    "verified": 2,
+    "hidden": []
+   },
+   "in_force": {
+    "version": "Convention as amended by Protocol No. 14",
+    "valid_from": "2010-06-01",
+    "valid_to": "2021-07-31",
+    "notes": "The four-month filing limit applies to final domestic decisions from 1 February 2022.",
+    "compare_date": "2022-03-01",
+    "rules": [
+     {
+      "id": "filing-limit",
+      "label": "Filing limit",
+      "provision": "Article 35 § 1",
+      "unit": "months",
+      "versions": [
+       {
+        "value": "6",
+        "valid_from": null,
+        "valid_to": "2022-01-31",
+        "note": "From the final domestic decision.",
+        "summary": "The original rule."
+       },
+       {
+        "value": "4",
+        "valid_from": "2022-02-01",
+        "valid_to": null,
+        "note": "Protocol No. 15, for final decisions from 1 Feb 2022.",
+        "summary": "For final decisions from 1 Feb 2022, Protocol No. 15."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "out_of_scope": [
+  {
+   "id": "13",
+   "title": "Right to an effective remedy",
+   "note": "Counsel should verify if an effective domestic remedy was available to challenge the lawfulness of the prolonged pre-trial detention."
+  }
+ ],
+ "evidence_table": [
+  {
+   "article": "2",
+   "title": "Right to life",
+   "similar_alleging": 0,
+   "seeds": 50,
+   "share_alleged": 0.0,
+   "prior": 0.0692,
+   "lift": 0.0,
+   "violated_among_them": 0,
+   "concepts": [],
+   "evidence": []
+  },
+  {
+   "article": "3",
+   "title": "Prohibition of torture",
+   "similar_alleging": 3,
+   "seeds": 50,
+   "share_alleged": 0.0592,
+   "prior": 0.1933,
+   "lift": 0.306,
+   "violated_among_them": 3,
+   "concepts": [],
+   "evidence": [
+    "case:4433",
+    "case:7550",
+    "case:8590"
+   ]
+  },
+  {
+   "article": "5",
+   "title": "Right to liberty and security",
+   "similar_alleging": 40,
+   "seeds": 50,
+   "share_alleged": 0.8438,
+   "prior": 0.1803,
+   "lift": 4.679,
+   "violated_among_them": 36,
+   "concepts": [],
+   "evidence": [
+    "case:8698",
+    "case:8244",
+    "case:2082"
+   ]
+  },
+  {
+   "article": "6",
+   "title": "Right to a fair trial",
+   "similar_alleging": 17,
+   "seeds": 50,
+   "share_alleged": 0.3432,
+   "prior": 0.6041,
+   "lift": 0.568,
+   "violated_among_them": 11,
+   "concepts": [],
+   "evidence": [
+    "case:2082",
+    "case:6369",
+    "case:4433"
+   ]
+  },
+  {
+   "article": "8",
+   "title": "Right to respect for private and family life",
+   "similar_alleging": 5,
+   "seeds": 50,
+   "share_alleged": 0.0709,
+   "prior": 0.1173,
+   "lift": 0.604,
+   "violated_among_them": 5,
+   "concepts": [],
+   "evidence": [
+    "case:6645",
+    "case:7166",
+    "case:5418"
+   ]
+  },
+  {
+   "article": "9",
+   "title": "Freedom of thought, conscience and religion",
+   "similar_alleging": 0,
+   "seeds": 50,
+   "share_alleged": 0.0,
+   "prior": 0.009,
+   "lift": 0.0,
+   "violated_among_them": 0,
+   "concepts": [],
+   "evidence": []
+  },
+  {
+   "article": "10",
+   "title": "Freedom of expression",
+   "similar_alleging": 0,
+   "seeds": 50,
+   "share_alleged": 0.0,
+   "prior": 0.049,
+   "lift": 0.0,
+   "violated_among_them": 0,
+   "concepts": [],
+   "evidence": []
+  },
+  {
+   "article": "11",
+   "title": "Freedom of assembly and association",
+   "similar_alleging": 0,
+   "seeds": 50,
+   "share_alleged": 0.0,
+   "prior": 0.018,
+   "lift": 0.0,
+   "violated_among_them": 0,
+   "concepts": [],
+   "evidence": []
+  },
+  {
+   "article": "14",
+   "title": "Prohibition of discrimination",
+   "similar_alleging": 0,
+   "seeds": 50,
+   "share_alleged": 0.0,
+   "prior": 0.0493,
+   "lift": 0.0,
+   "violated_among_them": 0,
+   "concepts": [],
+   "evidence": []
+  },
+  {
+   "article": "P1-1",
+   "title": "Protection of property (Article 1 of Protocol No. 1)",
+   "similar_alleging": 0,
+   "seeds": 50,
+   "share_alleged": 0.0,
+   "prior": 0.1731,
+   "lift": 0.0,
+   "violated_among_them": 0,
+   "concepts": [],
+   "evidence": []
+  }
+ ],
+ "summary": {
+  "text": "The applicant, a journalist, was arrested following the publication of articles criticising the regional government [8]. He experienced a 14-month pre-trial detention without a review of its lawfulness, and his release applications were denied without reasons [1][2][3]. Furthermore, he was denied access to legal counsel for the initial 48 hours of his detention [5][6][7]. These circumstances raise significant issues concerning liberty, procedural fairness, and freedom of expression [1][5][8]. On 3 March 2021 the time limit to apply to the Court was six months from the final domestic decision; it became four months for decisions taken from 1 February 2022 [4].",
+  "hidden": []
+ },
+ "citations_verified": true,
+ "citation_count": 14,
+ "sample": false
+}

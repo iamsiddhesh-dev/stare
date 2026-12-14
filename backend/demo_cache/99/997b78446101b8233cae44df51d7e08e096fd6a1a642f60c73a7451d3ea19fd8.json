@@ -1,0 +1,13 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "params": {
+  "temperature": 0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "text": "{\"alleged\": [\"5\", \"6\", \"10\"], \"violated\": [\"5\", \"6\", \"10\"], \"rationale\": {\"5\": \"The applicant was held in pre-trial detention for 14 months without a speedy review of its lawfulness and his requests for release were ignored.\", \"6\": \"The applicant was denied access to a lawyer during the initial 48 hours of his detention.\", \"10\": \"The applicant was arrested and detained in retaliation for publishing articles criticising the regional government.\"}}",
+ "prompt_tokens": 1977,
+ "completion_tokens": 112,
+ "latency_s": 1.313
+}
