@@ -1,4 +1,4 @@
-# 0013: the test runs happen once, in interleaved and logged chunks
+# 0015: the test runs happen once, in interleaved and logged chunks
 
 status: accepted, 2026-12-14
 
