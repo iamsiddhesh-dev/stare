@@ -36,13 +36,17 @@ def write(path: Path, facts_by_case: Iterable[Sequence[str]]) -> int:
 
 
 class CaseDB:
-    """Looks like the dataset rows the retrievers read: ``rows[case_id]["text"]``."""
+    """Looks like the dataset rows: ``rows[case_id]["text"]``, or ``rows["text"]`` for all."""
 
     def __init__(self, path: Path = CASES_DB):
         self._db = sqlite3.connect(f"{path.as_uri()}?mode=ro", uri=True, check_same_thread=False)
         self._lock = threading.Lock()
 
-    def __getitem__(self, case_id: int) -> dict[str, list[str]]:
+    def __getitem__(self, case_id: int | str):
+        if case_id == "text":  # the whole column, as the graph build and the tf-idf fit read it
+            with self._lock:
+                ids = [r[0] for r in self._db.execute("SELECT id FROM cases ORDER BY id")]
+            return (self[i]["text"] for i in ids)
         with self._lock:
             row = self._db.execute(
                 "SELECT facts FROM cases WHERE id = ?", (int(case_id),)

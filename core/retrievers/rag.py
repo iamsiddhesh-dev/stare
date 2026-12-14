@@ -54,10 +54,7 @@ def tfidf_index():
         return joblib.load(TFIDF_PATH)
     from sklearn.feature_extraction.text import TfidfVectorizer
 
-    from core.data import ecthr
-
-    rows = ecthr._dataset("b", "train")["text"]  # fitting reads every case: use the dataset
-    docs = ["\n".join(clean_paragraph(p) for p in facts) for facts in rows]
+    docs = ["\n".join(clean_paragraph(p) for p in facts) for facts in _train_rows()["text"]]
     vectorizer = TfidfVectorizer(
         sublinear_tf=True,
         ngram_range=(1, 2),
