@@ -3,7 +3,7 @@
     uv run python scripts/seed_demo.py     # needs HydraDB + graph; 2 model calls if not cached
 
 Writes backend/app/data/sample_run.json (the seeded matter's analysis) and the two answers into
-backend/demo_cache/, so "Try a sample" replays with no key and no quota.
+backend/demo_cache/, so each example replays with no key and no quota.
 """
 
 import json

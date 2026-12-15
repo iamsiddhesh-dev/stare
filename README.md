@@ -6,7 +6,7 @@ From the facts of a matter, Stare finds the legal provisions that apply, reads t
 
 **Videos:** [technical walkthrough (4 min)](https://youtu.be/QQi6wRUt14Y) · [launch video (1 min)](https://youtu.be/LfVGdMiwkt8)
 
-The demo runs on a free server. If it has been asleep, the first request takes about 35 seconds, sometimes longer. Press "Try a sample" on the analyze screen. Please do not paste confidential facts: they go to Gemini's free tier.
+The demo runs on a free server. If it has been asleep, the first request takes about 35 seconds, sometimes longer. On the analyze screen, pick an example such as "Detention without review" and press Analyze. Please do not paste confidential facts: they go to Gemini's free tier.
 
 ![an analysis of the sample matter: article 5 likely applies, with its path and numbered sources](docs/img/analyze-result.jpg)
 
@@ -139,7 +139,7 @@ npm --prefix frontend ci
 npm --prefix frontend run dev     # set VITE_API_URL=http://127.0.0.1:8000 in frontend/.env.local
 ```
 
-The sample matter replays with no key. Other facts need `GEMINI_API_KEY`, or choose the graph-only result. Without `VITE_API_URL` the web app runs on sample data. API: [`docs/api.md`](docs/api.md). `make check` runs lint and tests.
+The six examples replay with no key. Other facts need `GEMINI_API_KEY`, or choose the graph-only result. Without `VITE_API_URL` the web app runs on sample data. API: [`docs/api.md`](docs/api.md). `make check` runs lint and tests.
 
 ## deploy
 
@@ -154,7 +154,7 @@ A free instance sleeps after 15 idle minutes and saved matters then reset to the
 ## limitations
 
 - **No accuracy gain.** On the test cases the graph did not improve on vector RAG or on the model alone.
-- **Ten articles.** LexGLUE labels Articles 2, 3, 5, 6, 8, 9, 10, 11, 14 and Protocol 1 Article 1. Anything else is shown as out of scope, not ranked.
+- **Ten articles.** LexGLUE labels Articles 2, 3, 5, 6, 8, 9, 10, 11, 14 and Protocol 1 Article 1. Other articles are not ranked; at most two are suggested under "Also check by hand".
 - **Labels are a record, not a ruling on your facts.** ECtHR-B is what each applicant alleged, ECtHR-A what the Court found.
 - **Past cases are anonymised.** The dataset has no case names, so they appear as "LexGLUE #n" with an excerpt and no link to HUDOC, the Court's database. Cases run from 2001 to 2016.
 - **A citation that resolves can still fail to support its sentence.** Read the source.
