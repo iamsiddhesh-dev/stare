@@ -31,7 +31,7 @@ hydradb's default block cache is 640 mb.
 
 ## rejected
 
-- hugging face docker space: needs a paid plan on the owner's account.
+- hugging face docker space: needs a paid plan.
 - railway: no card, but only a small trial credit; kept as the fallback.
 - dropping the query embedding: saves about 120 mb, but changes what the model is shown, so the
   product would no longer be the system that was measured.

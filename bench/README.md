@@ -31,7 +31,7 @@ hashed, and looked up in `bench/cache/`. A missing entry is an error, not a sile
 ## The test runs
 
 `bench/results/test.md` holds the final numbers. The frozen systems ran once on the frozen test
-ids, in alternating chunks of 25 (`docs/adr/0013`):
+ids, in alternating chunks of 25 (`docs/adr/0015`):
 
 ```
 uv run python -m bench.final_run                      # rag and graph_rag (needs GEMINI_API_KEY)
@@ -48,7 +48,7 @@ the completed systems.
 |---|---|
 | `config.yaml` | pinned model, fact budget, paid prices (with source), dev sample, system defaults, the eval suite |
 | `dev_ids.json` | the fixed 200-case dev sample (seed 42) and its 50-case tuning subset |
-| `test_ids.json` | the 300 frozen test ids (P0). Not used before the final runs |
+| `test_ids.json` | the 300 frozen test ids. Not used before the final runs |
 | `metrics.py` | micro/macro F1 exactly as the official LexGLUE scorer, bootstrap CI, paired bootstrap |
 | `run.py` | runs one system on a split; logs to `results/runs.jsonl` and `results/preds/` |
 | `cache/` | one JSON per LLM answer, keyed by sha256(model + messages + params). Committed |
